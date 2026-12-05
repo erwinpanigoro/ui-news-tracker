@@ -1,0 +1,43 @@
+{
+  "last_updated": "05 Dec 2026, 11:51 WIB",
+  "metrics": {
+    "total_berita": 0,
+    "per_bulan": {
+      "Jan": 0,
+      "Feb": 0,
+      "Mar": 0,
+      "Apr": 0,
+      "Mei": 0,
+      "Jun": 0,
+      "Jul": 0,
+      "Agu": 0,
+      "Sep": 0,
+      "Okt": 0,
+      "Nov": 0,
+      "Des": 0
+    },
+    "per_kategori": {
+      "Prestasi": 0,
+      "Akademik": 0,
+      "Internasionalisasi": 0,
+      "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya": 0,
+      "Kerjasama Internasional": 0,
+      "Dana Abadi": 0,
+      "Pengabdian Masyarakat": 0,
+      "Kehidupan Kampus": 0,
+      "Mahasiswa": 0,
+      "Transformasi Digital": 0,
+      "Fasilitas Kampus": 0,
+      "Rumah Sakit UI": 0,
+      "Riset": 0,
+      "Riset Berdampak Tinggi": 0,
+      "Peneliti": 0,
+      "Penelitian": 0
+    },
+    "per_media": {
+      "Media Berita Utama": 0,
+      "Homeless Media / Alternatif": 0
+    }
+  },
+  "articles": []
+}
