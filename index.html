@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard Berita Positif Universitas Indonesia (2026)</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+  <!-- Header -->
+  <header class="bg-[#003366] text-white shadow-md border-b-4 border-[#FFCC00]">
+    <div class="max-w-7xl mx-auto px-4 py-5 flex flex-col md:flex-row md:items-center md:justify-between gap-4">
+      <div>
+        <h1 class="text-xl md:text-2xl font-bold tracking-tight">DASHBOARD BERITA POSITIF UNIVERSITAS INDONESIA</h1>
+        <p class="text-sm text-blue-200 mt-1">Periode: 1 Januari 2026 – 1 Desember 2026 | Pembaruan terakhir: <span id="lastUpdated">-</span></p>
+      </div>
+      <div class="w-full md:w-80">
+        <input id="searchInput" type="text" placeholder="Cari judul berita atau media..." 
+          class="w-full px-4 py-2 rounded-lg text-slate-900 text-sm focus:outline-none focus:ring-2 focus:ring-[#FFCC00]" />
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 py-8 space-y-8">
+
+    <!-- Metrik Utama -->
+    <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+      <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
+        <p class="text-xs font-semibold uppercase text-slate-500">Total Berita Positif</p>
+        <p id="totalBerita" class="text-3xl font-bold text-[#003366] mt-2">0</p>
+      </div>
+      <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
+        <p class="text-xs font-semibold uppercase text-slate-500">Media Berita Utama</p>
+        <p id="totalMainstream" class="text-3xl font-bold text-blue-700 mt-2">0</p>
+      </div>
+      <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
+        <p class="text-xs font-semibold uppercase text-slate-500">Homeless Media / Alternatif</p>
+        <p id="totalHomeless" class="text-3xl font-bold text-amber-600 mt-2">0</p>
+      </div>
+      <div class="bg-white p-5 rounded-xl shadow-sm border border-slate-200">
+        <p class="text-xs font-semibold uppercase text-slate-500">Kategori Terbanyak</p>
+        <p id="topCategory" class="text-lg font-bold text-emerald-700 mt-2 truncate">-</p>
+      </div>
+    </section>
+
+    <!-- Grafik -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+      <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+        <h2 class="text-base font-bold text-slate-800 mb-4">Tren Berita Positif per Bulan (2026)</h2>
+        <canvas id="monthlyChart" height="140"></canvas>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+        <h2 class="text-base font-bold text-slate-800 mb-4">Distribusi Berdasarkan Kategori Berita</h2>
+        <canvas id="categoryChart" height="140"></canvas>
+      </div>
+    </section>
+
+    <!-- Filter & Daftar Berita -->
+    <section class="bg-white p-6 rounded-xl shadow-sm border border-slate-200">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
+        <h2 class="text-lg font-bold text-slate-800">Daftar Berita (<span id="filteredCount">0</span>)</h2>
+        <div class="flex flex-wrap gap-3">
+          <select id="categoryFilter" class="px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white">
+            <option value="">Semua Kategori</option>
+          </select>
+          <select id="mediaFilter" class="px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white">
+            <option value="">Semua Jenis Media</option>
+            <option value="Media Berita Utama">Media Berita Utama</option>
+            <option value="Homeless Media / Alternatif">Homeless Media / Alternatif</option>
+          </select>
+          <select id="monthFilter" class="px-3 py-2 border border-slate-300 rounded-lg text-sm bg-white">
+            <option value="">Semua Bulan</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="newsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <p class="text-slate-500 text-sm">Memuat data berita...</p>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const MONTHS = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"];
+    let allArticles = [];
+
+    async function loadDashboard() {
+      try {
+        const res = await fetch('data.json');
+        const data = await res.json();
+        allArticles = data.articles || [];
+
+        document.getElementById('lastUpdated').textContent = data.last_updated || '-';
+        document.getElementById('totalBerita').textContent = data.metrics.total_berita.toLocaleString('id-ID');
+        document.getElementById('totalMainstream').textContent = (data.metrics.per_media["Media Berita Utama"] || 0).toLocaleString('id-ID');
+        document.getElementById('totalHomeless').textContent = (data.metrics.per_media["Homeless Media / Alternatif"] || 0).toLocaleString('id-ID');
+
+        // Kategori terbanyak
+        const catEntries = Object.entries(data.metrics.per_kategori).sort((a, b) => b[1] - a[1]);
+        document.getElementById('topCategory').textContent = catEntries.length ? `${catEntries[0][0]} (${catEntries[0][1]})` : '-';
+
+        // Isi dropdown filter
+        const catSelect = document.getElementById('categoryFilter');
+        Object.keys(data.metrics.per_kategori).forEach(cat => {
+          const opt = document.createElement('option');
+          opt.value = cat;
+          opt.textContent = `${cat} (${data.metrics.per_kategori[cat]})`;
+          catSelect.appendChild(opt);
+        });
+
+        const monthSelect = document.getElementById('monthFilter');
+        MONTHS.forEach((m, idx) => {
+          const opt = document.createElement('option');
+          opt.value = idx + 1;
+          opt.textContent = `${m} 2026 (${data.metrics.per_bulan[m] || 0})`;
+          monthSelect.appendChild(opt);
+        });
+
+        renderCharts(data.metrics);
+        renderNews();
+      } catch (err) {
+        document.getElementById('newsGrid').innerHTML = 
+          '<p class="text-red-600 text-sm col-span-full">File data.json belum tersedia. Jalankan workflow di tab Actions terlebih dahulu.</p>';
+      }
+    }
+
+    function renderCharts(metrics) {
+      new Chart(document.getElementById('monthlyChart'), {
+        type: 'bar',
+        data: {
+          labels: Object.keys(metrics.per_bulan),
+          datasets: [{
+            label: 'Jumlah Berita',
+            data: Object.values(metrics.per_bulan),
+            backgroundColor: '#003366',
+            borderRadius: 6
+          }]
+        },
+        options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } }
+      });
+
+      new Chart(document.getElementById('categoryChart'), {
+        type: 'bar',
+        data: {
+          labels: Object.keys(metrics.per_kategori),
+          datasets: [{
+            label: 'Jumlah Berita',
+            data: Object.values(metrics.per_kategori),
+            backgroundColor: '#FFCC00',
+            borderRadius: 4
+          }]
+        },
+        options: { indexAxis: 'y', plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true } } }
+      });
+    }
+
+    function renderNews() {
+      const q = document.getElementById('searchInput').value.toLowerCase();
+      const cat = document.getElementById('categoryFilter').value;
+      const media = document.getElementById('mediaFilter').value;
+      const month = document.getElementById('monthFilter').value;
+
+      const filtered = allArticles.filter(a => {
+        const matchQ = a.title.toLowerCase().includes(q) || a.source.toLowerCase().includes(q);
+        const matchCat = !cat || a.category === cat;
+        const matchMedia = !media || a.media_type === media;
+        const matchMonth = !month || String(a.month) === month;
+        return matchQ && matchCat && matchMedia && matchMonth;
+      });
+
+      document.getElementById('filteredCount').textContent = filtered.length;
+      const grid = document.getElementById('newsGrid');
+
+      if (!filtered.length) {
+        grid.innerHTML = '<p class="text-slate-500 text-sm col-span-full">Tidak ada berita yang sesuai dengan filter.</p>';
+        return;
+      }
+
+      grid.innerHTML = filtered.map(a => `
+        <a href="${a.url}" target="_blank" rel="noopener noreferrer" 
+           class="block p-4 rounded-xl border border-slate-200 hover:border-[#003366] hover:shadow-md transition bg-slate-50/50">
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <span class="text-xs font-semibold px-2.5 py-1 rounded-full bg-[#FFCC00] text-[#003366] truncate max-w-[65%]">${a.category}</span>
+            <span class="text-xs text-slate-500">${a.date}</span>
+          </div>
+          <h3 class="font-bold text-slate-900 text-sm leading-snug mb-3 line-clamp-3">${a.title}</h3>
+          <div class="flex items-center justify-between text-xs text-slate-600 pt-2 border-t border-slate-200">
+            <span class="font-medium truncate max-w-[55%]">${a.source}</span>
+            <span class="px-2 py-0.5 rounded bg-blue-100 text-blue-800">${a.media_type === 'Media Berita Utama' ? 'Media Utama' : 'Homeless Media'}</span>
+          </div>
+        </a>
+      `).join('');
+    }
+
+    ['searchInput', 'categoryFilter', 'mediaFilter', 'monthFilter'].forEach(id => {
+      document.getElementById(id).addEventListener('input', renderNews);
+    });
+
+    loadDashboard();
+  </script>
+</body>
+</html>
