@@ -40,21 +40,21 @@ MAINSTREAM_MEDIA = [
     "beritasatu", "the jakarta post", "koran jakarta", "rri", "ui.ac.id"
 ]
 
-# Kata kunci penyaring cadangan (jika kuota API Gemini sedang habis)
 NEGATIVE_KEYWORDS = [
     "demo", "demonstrasi", "protes", "korupsi", "skandal", "tewas",
     "kecelakaan", "bunuh diri", "pelecehan", "kekerasan", "kriminal",
     "tersangka", "ditangkap", "bentrok", "ricuh", "kontroversi", "kecam",
     "gugat", "plagiat", "pembunuhan", "narkoba", "perundungan", "bullying",
-    "mogok", "kebakaran", "kritik keras", "dugaan suap", "dituntut"
+    "mogok", "kebakaran", "kritik keras", "dugaan suap", "dituntut",
+    "meninggal dunia karena kecelakaan", "ditahan polisi", "pencurian"
 ]
 
 CATEGORY_KEYWORDS = {
     "Rumah Sakit UI": ["rsui", "rumah sakit ui", "rumah sakit universitas indonesia", "klinik ui"],
     "Dana Abadi": ["dana abadi", "endowment", "wakaf", "donasi", "filantropi"],
     "Transformasi Digital": ["digital", "ai ", "kecerdasan buatan", "aplikasi", "teknologi informasi", "siber", "startup", "superapps", "smart campus"],
-    "Kerjasama Internasional": ["internasional", "luar negeri", "global", "dunia", "kedubes", "duta besar", "mou luar", "universitas asing", "eropa", "jepang", "amerika", "australia", "singapura", "malaysia", "tiongkok", "korea"],
-    "Internasionalisasi": ["world university", "qs ", "times higher", "the wur", "peringkat dunia", "kelas dunia", "mahasiswa asing", "pertukaran pelajar", "double degree"],
+    "Kerjasama Internasional": ["kerjasama internasional", "kerja sama internasional", "kedubes", "duta besar", "mou luar", "universitas asing", "eropa", "jepang", "amerika", "australia", "singapura", "malaysia", "tiongkok", "korea"],
+    "Internasionalisasi": ["internasional", "world university", "qs ", "times higher", "the wur", "peringkat dunia", "kelas dunia", "global", "mahasiswa asing", "pertukaran pelajar", "double degree"],
     "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya": ["kerjasama", "kerja sama", "mou", "kolaborasi", "sinergi", "kemitraan", "kementerian", "pemprov", "pemkot", "bumn", "swasta", "industri", "perusahaan", "bank", "stakeholder"],
     "Riset Berdampak Tinggi": ["inovasi", "paten", "hilirisasi", "vaksin", "temuan baru", "terobosan", "berdampak tinggi", "prototipe"],
     "Peneliti": ["peneliti", "guru besar", "profesor", "pakar ui", "ilmuwan", "doktor"],
@@ -77,8 +77,16 @@ def classify_media_type(source_name: str) -> str:
             return "Media Berita Utama"
     return "Homeless Media / Alternatif"
 
+def generate_date_ranges(start_date, end_date, step_days):
+    ranges = []
+    cur = start_date
+    while cur < end_date:
+        nxt = min(cur + timedelta(days=step_days), end_date)
+        ranges.append((cur.strftime("%Y-%m-%d"), nxt.strftime("%Y-%m-%d")))
+        cur = nxt
+    return ranges
+
 def fallback_classify_batch(batch):
-    """Penyaring cadangan otomatis jika API Gemini sedang terkena limit kuota."""
     results = []
     for a in batch:
         t = a["title"].lower()
@@ -95,77 +103,83 @@ def fallback_classify_batch(batch):
     return results
 
 def fetch_google_news_rss():
-    queries = [
-        '"Universitas Indonesia"',
-        '"Rektor Universitas Indonesia" OR "Rektor UI" OR "Rektor UI Prof Heri Hermansyah" OR "Prof Heri Hermansyah"'
-    ]
+    start_bound = datetime(2026, 1, 1)
+    end_bound = datetime(2026, 12, 1, 23, 59, 59)
+    end_query = datetime(2026, 12, 2)
 
-    date_ranges = [
-        ("2026-01-01", "2026-02-01"),
-        ("2026-02-01", "2026-03-01"),
-        ("2026-03-01", "2026-04-01"),
-        ("2026-04-01", "2026-05-01"),
-        ("2026-05-01", "2026-06-01"),
-        ("2026-06-01", "2026-07-01"),
-        ("2026-07-01", "2026-08-01"),
-        ("2026-08-01", "2026-09-01"),
-        ("2026-09-01", "2026-10-01"),
-        ("2026-10-01", "2026-11-01"),
-        ("2026-11-01", "2026-12-02"),
+    # 1. Tarik kata kunci utama per 10 hari agar tidak terpotong batas 100 hasil Google News
+    ten_day_ranges = generate_date_ranges(start_bound, end_query, 10)
+    # 2. Tarik kata kunci Rektor & tema spesifik per 30 hari
+    monthly_ranges = generate_date_ranges(start_bound, end_query, 30)
+
+    search_jobs = []
+    for s, e in ten_day_ranges:
+        search_jobs.append(('"Universitas Indonesia"', s, e))
+
+    specific_queries = [
+        '"Rektor Universitas Indonesia" OR "Rektor UI" OR "Rektor UI Prof Heri Hermansyah" OR "Prof Heri Hermansyah"',
+        '"Rumah Sakit UI" OR "RSUI"',
+        '"Universitas Indonesia" (prestasi OR juara OR peringkat OR penghargaan OR beasiswa)',
+        '"Universitas Indonesia" (riset OR penelitian OR peneliti OR inovasi OR "Dana Abadi" OR "Transformasi Digital")',
+        '"Universitas Indonesia" (kerjasama OR internasional OR pengabdian OR fasilitas OR mahasiswa)'
     ]
+    for s, e in monthly_ranges:
+        for q in specific_queries:
+            search_jobs.append((q, s, e))
 
     raw_articles = []
     seen_titles = set()
-    start_bound = datetime(2026, 1, 1)
-    end_bound = datetime(2026, 12, 1, 23, 59, 59)
-
     headers = {
         "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
     }
 
-    for start_str, end_str in date_ranges:
-        for q in queries:
-            full_q = f"{q} after:{start_str} before:{end_str}"
-            encoded_q = urllib.parse.quote(full_q)
-            url = f"https://news.google.com/rss/search?q={encoded_q}&hl=id&gl=ID&ceid=ID:id"
+    for q, start_str, end_str in search_jobs:
+        full_q = f"{q} after:{start_str} before:{end_str}"
+        encoded_q = urllib.parse.quote(full_q)
+        url = f"https://news.google.com/rss/search?q={encoded_q}&hl=id&gl=ID&ceid=ID:id"
 
-            try:
-                req = urllib.request.Request(url, headers=headers)
-                with urllib.request.urlopen(req, timeout=20) as resp:
-                    feed = feedparser.parse(resp.read())
-            except Exception as e:
-                print(f"Gagal ambil RSS ({start_str}): {e}")
+        try:
+            req = urllib.request.Request(url, headers=headers)
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                feed = feedparser.parse(resp.read())
+        except Exception as e:
+            print(f"Gagal ambil RSS ({start_str}): {e}")
+            continue
+
+        for entry in feed.entries:
+            title = entry.title.strip()
+            clean_title = title.rsplit(" - ", 1)[0] if " - " in title else title
+            norm_title = clean_title.lower()
+
+            if norm_title in seen_titles:
                 continue
 
-            for entry in feed.entries:
-                title = entry.title.strip()
-                norm_title = title.lower()
-                if norm_title in seen_titles:
-                    continue
+            # Pra-saring cepat berita yang jelas negatif sebelum masuk ke AI
+            if any(neg in norm_title for neg in NEGATIVE_KEYWORDS):
+                continue
 
-                try:
-                    pub_dt = date_parser.parse(entry.published).replace(tzinfo=None)
-                except Exception:
-                    continue
+            try:
+                pub_dt = date_parser.parse(entry.published).replace(tzinfo=None)
+            except Exception:
+                continue
 
-                if not (start_bound <= pub_dt <= end_bound):
-                    continue
+            if not (start_bound <= pub_dt <= end_bound):
+                continue
 
-                seen_titles.add(norm_title)
-                source_name = entry.source.title if hasattr(entry, "source") and hasattr(entry.source, "title") else "Media Online"
-                clean_title = title.rsplit(" - ", 1)[0] if " - " in title else title
+            seen_titles.add(norm_title)
+            source_name = entry.source.title if hasattr(entry, "source") and hasattr(entry.source, "title") else "Media Online"
 
-                raw_articles.append({
-                    "title": clean_title,
-                    "url": entry.link,
-                    "date": pub_dt.strftime("%Y-%m-%d"),
-                    "month": pub_dt.month,
-                    "source": source_name,
-                    "media_type": classify_media_type(source_name)
-                })
-            time.sleep(0.6)
+            raw_articles.append({
+                "title": clean_title,
+                "url": entry.link,
+                "date": pub_dt.strftime("%Y-%m-%d"),
+                "month": pub_dt.month,
+                "source": source_name,
+                "media_type": classify_media_type(source_name)
+            })
+        time.sleep(0.3)
 
-    print(f"Total berita mentah terkumpul: {len(raw_articles)}")
+    print(f"Total berita kandidat terkumpul (setelah pra-saring): {len(raw_articles)}")
     return raw_articles
 
 def clean_json_text(text: str) -> str:
@@ -200,9 +214,9 @@ def analyze_with_gemini(articles):
 
         items_text = "\n".join([f"{idx}. {a['title']}" for idx, a in enumerate(batch)])
 
-        prompt = f"""Evaluasi daftar judul berita terkait Universitas Indonesia / Rektor UI Prof Heri Hermansyah.
-Pilih semua berita yang bernada POSITIF, KONSTRUKTIF, atau NETRAL-INFORMATIF (prestasi, riset, kerjasama, kegiatan kampus, kuliah umum, pendaftaran, fasilitas, opini konstruktif).
-TOLAK berita negatif (kriminal, kecelakaan, skandal, demonstrasi, konflik, kritik keras) atau yang tidak relevan dengan UI.
+        prompt = f"""Evaluasi daftar judul berita terkait Universitas Indonesia / Rektor UI Prof Heri Hermansyah / RSUI.
+LOLOSKAN semua berita yang bernada POSITIF, KONSTRUKTIF, atau NETRAL-INFORMATIF (prestasi, riset, inovasi, kerjasama, kegiatan kampus, RSUI, kuliah umum, pendaftaran, fasilitas, opini/komentar pakar UI yang membangun).
+TOLAK HANYA berita yang jelas negatif (kriminal, kecelakaan, skandal, demonstrasi, konflik, kritik keras terhadap UI) atau sama sekali tidak menyebut/terkait UI.
 
 Untuk HANYA berita yang LOLOS, pilih TEPAT SATU kategori dari:
 {json.dumps(CATEGORIES, ensure_ascii=False)}
@@ -262,7 +276,7 @@ Daftar Berita:
                         print("Kuota API Gemini tercapai, beralih ke penyaring cadangan untuk sisa batch.")
                         quota_exhausted = True
                     else:
-                        time.sleep(25 * (attempt + 1))
+                        time.sleep(20 * (attempt + 1))
                 else:
                     time.sleep(5)
 
@@ -271,7 +285,7 @@ Daftar Berita:
             positive_articles.extend(fb)
             print(f"Batch {i}-{i+len(batch)} (Fallback): {len(fb)} berita lolos.")
 
-        time.sleep(4)
+        time.sleep(2.5)
 
     positive_articles.sort(key=lambda x: x["date"], reverse=True)
     return positive_articles
