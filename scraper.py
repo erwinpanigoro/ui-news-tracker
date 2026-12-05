@@ -14,14 +14,18 @@ CATEGORIES = [
     "Akademik",
     "Internasionalisasi",
     "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+    "Kerjasama Internasional",
     "Dana Abadi",
     "Pengabdian Masyarakat",
     "Kehidupan Kampus",
+    "Mahasiswa",
     "Transformasi Digital",
     "Fasilitas Kampus",
     "Rumah Sakit UI",
     "Riset",
-    "Riset Berdampak Tinggi"
+    "Riset Berdampak Tinggi",
+    "Peneliti",
+    "Penelitian"
 ]
 
 # Daftar media berita arus utama (selain ini akan diklasifikasikan sebagai Homeless Media / Media Alternatif & Lokal)
