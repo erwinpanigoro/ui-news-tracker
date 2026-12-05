@@ -141,15 +141,25 @@ def analyze_with_gemini(articles):
         items_text = "\n".join([f"{idx}. [{a['source']}] {a['title']}" for idx, a in enumerate(batch)])
 
         prompt = f"""
-Anda adalah analis media Universitas Indonesia. Evaluasi daftar judul berita berikut.
-Tugas:
-1. Tentukan apakah berita tersebut bernada POSITIF atau konstruktif terkait Universitas Indonesia atau Rektor UI Prof Heri Hermansyah (is_positive: true/false). Abaikan berita negatif, kontroversi, demonstrasi, atau yang tidak relevan dengan UI.
-2. Jika is_positive = true, pilih TEPAT SATU kategori paling sesuai dari daftar berikut:
+Anda adalah analis media Universitas Indonesia. Tugas Anda adalah menyaring berita yang bersifat netral, informatif, konstruktif, atau positif terkait Universitas Indonesia atau Rektor UI Prof Heri Hermansyah. 
+
+Kriteria inklusi (is_positive: true):
+- Semua berita positif (prestasi, riset, kerjasama, penghargaan, inovasi, dll).
+- Semua berita netral-informatif yang membangun (kegiatan kampus, acara diskusi, kuliah umum, pendaftaran mahasiswa baru, pengumuman fasilitas, dll).
+- Berita kunjungan, pertemuan, atau komentar akademis Rektor/tokoh UI.
+- Artikel opini atau liputan kegiatan mahasiswa/peneliti yang tidak mengandung kritik merusak/sentimen buruk.
+
+Kriteria eksklusi (is_positive: false):
+- Berita kriminal, kecelakaan, atau skandal di lingkungan kampus.
+- Demonstrasi, konflik, kontroversi politik, atau kritik keras yang berpotensi merusak citra kampus.
+- Berita yang sama sekali tidak ada hubungannya dengan UI.
+
+Berdasarkan judul-judul berikut, tentukan status "is_positive" (true/false) dan pilih TEPAT SATU kategori paling sesuai dari daftar berikut:
 {json.dumps(CATEGORIES, ensure_ascii=False)}
 
 Kembalikan HANYA array JSON valid dengan format:
 [
-  {{"index": 0, "is_positive": true, "category": "Prestasi"}}
+  {{"index": 0, "is_positive": true, "category": "Kategori Terpilih"}}
 ]
 
 Daftar Berita:
@@ -162,7 +172,7 @@ Daftar Berita:
                     contents=prompt,
                     config=types.GenerateContentConfig(
                         response_mime_type="application/json",
-                        temperature=0.1
+                        temperature=0.15
                     )
                 )
                 data = json.loads(response.text)
@@ -195,7 +205,7 @@ Daftar Berita:
                         positive_articles.append(article)
                         batch_pos += 1
 
-                print(f"Batch {i}-{i+len(batch)}: {batch_pos} berita positif ditemukan.")
+                print(f"Batch {i}-{i+len(batch)}: {batch_pos} berita positif/informatif ditemukan.")
                 break
             except Exception as e:
                 print(f"Error batch {i} (percobaan {attempt+1}/3): {e}")
