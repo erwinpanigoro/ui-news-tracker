@@ -1,4 +1,5 @@
 import os
+import re
 import json
 import time
 import urllib.parse
@@ -11,7 +12,6 @@ from google.genai import types
 
 WIB = timezone(timedelta(hours=7))
 
-# Konfigurasi Kategori & Kata Kunci
 CATEGORIES = [
     "Prestasi",
     "Akademik",
@@ -40,6 +40,34 @@ MAINSTREAM_MEDIA = [
     "beritasatu", "the jakarta post", "koran jakarta", "rri", "ui.ac.id"
 ]
 
+# Kata kunci penyaring cadangan (jika kuota API Gemini sedang habis)
+NEGATIVE_KEYWORDS = [
+    "demo", "demonstrasi", "protes", "korupsi", "skandal", "tewas",
+    "kecelakaan", "bunuh diri", "pelecehan", "kekerasan", "kriminal",
+    "tersangka", "ditangkap", "bentrok", "ricuh", "kontroversi", "kecam",
+    "gugat", "plagiat", "pembunuhan", "narkoba", "perundungan", "bullying",
+    "mogok", "kebakaran", "kritik keras", "dugaan suap", "dituntut"
+]
+
+CATEGORY_KEYWORDS = {
+    "Rumah Sakit UI": ["rsui", "rumah sakit ui", "rumah sakit universitas indonesia", "klinik ui"],
+    "Dana Abadi": ["dana abadi", "endowment", "wakaf", "donasi", "filantropi"],
+    "Transformasi Digital": ["digital", "ai ", "kecerdasan buatan", "aplikasi", "teknologi informasi", "siber", "startup", "superapps", "smart campus"],
+    "Kerjasama Internasional": ["internasional", "luar negeri", "global", "dunia", "kedubes", "duta besar", "mou luar", "universitas asing", "eropa", "jepang", "amerika", "australia", "singapura", "malaysia", "tiongkok", "korea"],
+    "Internasionalisasi": ["world university", "qs ", "times higher", "the wur", "peringkat dunia", "kelas dunia", "mahasiswa asing", "pertukaran pelajar", "double degree"],
+    "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya": ["kerjasama", "kerja sama", "mou", "kolaborasi", "sinergi", "kemitraan", "kementerian", "pemprov", "pemkot", "bumn", "swasta", "industri", "perusahaan", "bank", "stakeholder"],
+    "Riset Berdampak Tinggi": ["inovasi", "paten", "hilirisasi", "vaksin", "temuan baru", "terobosan", "berdampak tinggi", "prototipe"],
+    "Peneliti": ["peneliti", "guru besar", "profesor", "pakar ui", "ilmuwan", "doktor"],
+    "Penelitian": ["penelitian", "studi", "jurnal", "publikasi", "survei", "kajian"],
+    "Riset": ["riset", "laboratorium", "lab ", "eksperimen"],
+    "Pengabdian Masyarakat": ["pengabdian", "pengmas", "masyarakat", "desa", "baksos", "bakti sosial", "sosial", "pemberdayaan", "bantuan", "lingkungan", "kesehatan masyarakat"],
+    "Fasilitas Kampus": ["fasilitas", "gedung", "perpustakaan", "asrama", "bus kuning", "bikun", "infrastruktur", "taman", "stadion", "hutan ui", "danau ui"],
+    "Prestasi": ["prestasi", "juara", "penghargaan", "award", "terbaik", "peringkat", "medali", "menang", "unggul", "rekor", "apresiasi"],
+    "Mahasiswa": ["mahasiswa", "bem", "wisuda", "beasiswa", "ospek", "okk", "ukm", "lomba", "komunitas mahasiswa"],
+    "Kehidupan Kampus": ["kampus", "depok", "salemba", "festival", "dies natalis", "acara", "pameran", "olahraga", "seni", "budaya"],
+    "Akademik": ["akademik", "kuliah", "fakultas", "prodi", "kurikulum", "snbt", "snbp", "simak", "pendaftaran", "rektor", "seminar", "webinar", "pendidikan", "dosen"]
+}
+
 MONTH_LABELS = ["Jan", "Feb", "Mar", "Apr", "Mei", "Jun", "Jul", "Agu", "Sep", "Okt", "Nov", "Des"]
 
 def classify_media_type(source_name: str) -> str:
@@ -48,6 +76,23 @@ def classify_media_type(source_name: str) -> str:
         if m in s:
             return "Media Berita Utama"
     return "Homeless Media / Alternatif"
+
+def fallback_classify_batch(batch):
+    """Penyaring cadangan otomatis jika API Gemini sedang terkena limit kuota."""
+    results = []
+    for a in batch:
+        t = a["title"].lower()
+        if any(neg in t for neg in NEGATIVE_KEYWORDS):
+            continue
+        chosen_cat = "Akademik"
+        for cat, kws in CATEGORY_KEYWORDS.items():
+            if any(kw in t for kw in kws):
+                chosen_cat = cat
+                break
+        item = a.copy()
+        item["category"] = chosen_cat
+        results.append(item)
+    return results
 
 def fetch_google_news_rss():
     queries = [
@@ -118,10 +163,16 @@ def fetch_google_news_rss():
                     "source": source_name,
                     "media_type": classify_media_type(source_name)
                 })
-            time.sleep(0.5)
+            time.sleep(0.6)
 
     print(f"Total berita mentah terkumpul: {len(raw_articles)}")
     return raw_articles
+
+def clean_json_text(text: str) -> str:
+    text = text.strip()
+    text = re.sub(r"^```(?:json)?\s*", "", text)
+    text = re.sub(r"\s*```$", "", text)
+    return text.strip()
 
 def analyze_with_gemini(articles):
     if not articles:
@@ -130,41 +181,39 @@ def analyze_with_gemini(articles):
 
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
-        raise ValueError("GEMINI_API_KEY tidak ditemukan di GitHub Secrets.")
+        print("GEMINI_API_KEY tidak ditemukan, menggunakan penyaring cadangan.")
+        return fallback_classify_batch(articles)
 
     client = genai.Client(api_key=api_key)
     positive_articles = []
-    batch_size = 50
+    batch_size = 80
+    quota_exhausted = False
 
     for i in range(0, len(articles), batch_size):
         batch = articles[i:i + batch_size]
-        items_text = "\n".join([f"{idx}. [{a['source']}] {a['title']}" for idx, a in enumerate(batch)])
 
-        prompt = f"""
-Anda adalah analis media Universitas Indonesia. Tugas Anda adalah menyaring berita yang bersifat netral, informatif, konstruktif, atau positif terkait Universitas Indonesia atau Rektor UI Prof Heri Hermansyah. 
+        if quota_exhausted:
+            fb = fallback_classify_batch(batch)
+            positive_articles.extend(fb)
+            print(f"Batch {i}-{i+len(batch)} (Fallback): {len(fb)} berita lolos.")
+            continue
 
-Kriteria inklusi (is_positive: true):
-- Semua berita positif (prestasi, riset, kerjasama, penghargaan, inovasi, dll).
-- Semua berita netral-informatif yang membangun (kegiatan kampus, acara diskusi, kuliah umum, pendaftaran mahasiswa baru, pengumuman fasilitas, dll).
-- Berita kunjungan, pertemuan, atau komentar akademis Rektor/tokoh UI.
-- Artikel opini atau liputan kegiatan mahasiswa/peneliti yang tidak mengandung kritik merusak/sentimen buruk.
+        items_text = "\n".join([f"{idx}. {a['title']}" for idx, a in enumerate(batch)])
 
-Kriteria eksklusi (is_positive: false):
-- Berita kriminal, kecelakaan, atau skandal di lingkungan kampus.
-- Demonstrasi, konflik, kontroversi politik, atau kritik keras yang berpotensi merusak citra kampus.
-- Berita yang sama sekali tidak ada hubungannya dengan UI.
+        prompt = f"""Evaluasi daftar judul berita terkait Universitas Indonesia / Rektor UI Prof Heri Hermansyah.
+Pilih semua berita yang bernada POSITIF, KONSTRUKTIF, atau NETRAL-INFORMATIF (prestasi, riset, kerjasama, kegiatan kampus, kuliah umum, pendaftaran, fasilitas, opini konstruktif).
+TOLAK berita negatif (kriminal, kecelakaan, skandal, demonstrasi, konflik, kritik keras) atau yang tidak relevan dengan UI.
 
-Berdasarkan judul-judul berikut, tentukan status "is_positive" (true/false) dan pilih TEPAT SATU kategori paling sesuai dari daftar berikut:
+Untuk HANYA berita yang LOLOS, pilih TEPAT SATU kategori dari:
 {json.dumps(CATEGORIES, ensure_ascii=False)}
 
-Kembalikan HANYA array JSON valid dengan format:
-[
-  {{"index": 0, "is_positive": true, "category": "Kategori Terpilih"}}
-]
+Kembalikan HANYA array JSON ringkas (berisi berita yang lolos saja):
+[{{"i": 0, "c": "Prestasi"}}]
 
 Daftar Berita:
 {items_text}
 """
+        success = False
         for attempt in range(3):
             try:
                 response = client.models.generate_content(
@@ -172,10 +221,11 @@ Daftar Berita:
                     contents=prompt,
                     config=types.GenerateContentConfig(
                         response_mime_type="application/json",
-                        temperature=0.15
+                        temperature=0.1
                     )
                 )
-                data = json.loads(response.text)
+                raw_text = clean_json_text(response.text)
+                data = json.loads(raw_text)
                 if isinstance(data, dict):
                     results = next((v for v in data.values() if isinstance(v, list)), [])
                 elif isinstance(data, list):
@@ -187,32 +237,39 @@ Daftar Berita:
                 for res in results:
                     if not isinstance(res, dict):
                         continue
+                    idx_val = res.get("i", res.get("index"))
+                    cat_val = res.get("c", res.get("category", "Akademik"))
                     try:
-                        idx = int(res.get("index"))
+                        idx = int(idx_val)
                     except (TypeError, ValueError):
                         continue
 
-                    is_pos = res.get("is_positive")
-                    if isinstance(is_pos, str):
-                        is_pos = is_pos.lower() == "true"
-
-                    if 0 <= idx < len(batch) and is_pos is True:
-                        cat = res.get("category", "Akademik")
-                        if cat not in CATEGORIES:
-                            cat = "Akademik"
+                    if 0 <= idx < len(batch):
+                        cat = cat_val if cat_val in CATEGORIES else "Akademik"
                         article = batch[idx].copy()
                         article["category"] = cat
                         positive_articles.append(article)
                         batch_pos += 1
 
-                print(f"Batch {i}-{i+len(batch)}: {batch_pos} berita positif/informatif ditemukan.")
+                print(f"Batch {i}-{i+len(batch)} (AI): {batch_pos} berita lolos.")
+                success = True
                 break
             except Exception as e:
-                print(f"Error batch {i} (percobaan {attempt+1}/3): {e}")
-                if "429" in str(e) or "RESOURCE_EXHAUSTED" in str(e):
-                    time.sleep(20 * (attempt + 1))
+                err_msg = str(e)
+                print(f"Error batch {i} (percobaan {attempt+1}/3): {err_msg}")
+                if "429" in err_msg or "RESOURCE_EXHAUSTED" in err_msg:
+                    if attempt == 2:
+                        print("Kuota API Gemini tercapai, beralih ke penyaring cadangan untuk sisa batch.")
+                        quota_exhausted = True
+                    else:
+                        time.sleep(25 * (attempt + 1))
                 else:
                     time.sleep(5)
+
+        if not success:
+            fb = fallback_classify_batch(batch)
+            positive_articles.extend(fb)
+            print(f"Batch {i}-{i+len(batch)} (Fallback): {len(fb)} berita lolos.")
 
         time.sleep(4)
 
@@ -220,6 +277,10 @@ Daftar Berita:
     return positive_articles
 
 def build_metrics_and_save(articles):
+    if not articles and os.path.exists("data.json"):
+        print("Peringatan: 0 berita ditemukan. Mempertahankan data.json lama agar tidak tertimpa.")
+        return
+
     per_bulan = {m: 0 for m in MONTH_LABELS}
     per_kategori = {c: 0 for c in CATEGORIES}
     per_media = {"Media Berita Utama": 0, "Homeless Media / Alternatif": 0}
@@ -243,7 +304,7 @@ def build_metrics_and_save(articles):
 
     with open("data.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print(f"Selesai! {len(articles)} berita positif disimpan ke data.json.")
+    print(f"Selesai! {len(articles)} berita positif/informatif disimpan ke data.json.")
 
 if __name__ == "__main__":
     raw = fetch_google_news_rss()
