@@ -2,11 +2,14 @@ import os
 import json
 import time
 import urllib.parse
-from datetime import datetime
+import urllib.request
+from datetime import datetime, timedelta, timezone
 from dateutil import parser as date_parser
 import feedparser
 from google import genai
 from google.genai import types
+
+WIB = timezone(timedelta(hours=7))
 
 # Konfigurasi Kategori & Kata Kunci
 CATEGORIES = [
@@ -28,7 +31,6 @@ CATEGORIES = [
     "Penelitian"
 ]
 
-# Daftar media berita arus utama (selain ini akan diklasifikasikan sebagai Homeless Media / Media Alternatif & Lokal)
 MAINSTREAM_MEDIA = [
     "kompas", "detik", "tempo", "antara", "cnn indonesia", "cnbc indonesia",
     "republika", "liputan6", "tribun", "bisnis", "kontan", "sindonews",
@@ -52,8 +54,7 @@ def fetch_google_news_rss():
         '"Universitas Indonesia"',
         '"Rektor Universitas Indonesia" OR "Rektor UI" OR "Rektor UI Prof Heri Hermansyah" OR "Prof Heri Hermansyah"'
     ]
-    
-    # Rentang per bulan dari 1 Jan 2026 sampai 1 Des 2026
+
     date_ranges = [
         ("2026-01-01", "2026-02-01"),
         ("2026-02-01", "2026-03-01"),
@@ -73,20 +74,30 @@ def fetch_google_news_rss():
     start_bound = datetime(2026, 1, 1)
     end_bound = datetime(2026, 12, 1, 23, 59, 59)
 
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+    }
+
     for start_str, end_str in date_ranges:
         for q in queries:
             full_q = f"{q} after:{start_str} before:{end_str}"
             encoded_q = urllib.parse.quote(full_q)
             url = f"https://news.google.com/rss/search?q={encoded_q}&hl=id&gl=ID&ceid=ID:id"
-            
-            feed = feedparser.parse(url)
+
+            try:
+                req = urllib.request.Request(url, headers=headers)
+                with urllib.request.urlopen(req, timeout=20) as resp:
+                    feed = feedparser.parse(resp.read())
+            except Exception as e:
+                print(f"Gagal ambil RSS ({start_str}): {e}")
+                continue
+
             for entry in feed.entries:
                 title = entry.title.strip()
-                # Hapus duplikat berdasarkan judul
                 norm_title = title.lower()
                 if norm_title in seen_titles:
                     continue
-                
+
                 try:
                     pub_dt = date_parser.parse(entry.published).replace(tzinfo=None)
                 except Exception:
@@ -97,8 +108,6 @@ def fetch_google_news_rss():
 
                 seen_titles.add(norm_title)
                 source_name = entry.source.title if hasattr(entry, "source") and hasattr(entry.source, "title") else "Media Online"
-                
-                # Bersihkan nama media di akhir judul jika ada
                 clean_title = title.rsplit(" - ", 1)[0] if " - " in title else title
 
                 raw_articles.append({
@@ -115,13 +124,17 @@ def fetch_google_news_rss():
     return raw_articles
 
 def analyze_with_gemini(articles):
+    if not articles:
+        print("Tidak ada berita mentah untuk dianalisis.")
+        return []
+
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
         raise ValueError("GEMINI_API_KEY tidak ditemukan di GitHub Secrets.")
 
     client = genai.Client(api_key=api_key)
     positive_articles = []
-    batch_size = 20
+    batch_size = 50
 
     for i in range(0, len(articles), batch_size):
         batch = articles[i:i + batch_size]
@@ -134,7 +147,7 @@ Tugas:
 2. Jika is_positive = true, pilih TEPAT SATU kategori paling sesuai dari daftar berikut:
 {json.dumps(CATEGORIES, ensure_ascii=False)}
 
-Kembalikan HANYA array JSON dengan format:
+Kembalikan HANYA array JSON valid dengan format:
 [
   {{"index": 0, "is_positive": true, "category": "Prestasi"}}
 ]
@@ -142,31 +155,57 @@ Kembalikan HANYA array JSON dengan format:
 Daftar Berita:
 {items_text}
 """
-        try:
-            response = client.models.generate_content(
-                model="gemini-2.5-flash",
-                contents=prompt,
-                config=types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    temperature=0.1
+        for attempt in range(3):
+            try:
+                response = client.models.generate_content(
+                    model="gemini-3.5-flash-lite",
+                    contents=prompt,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        temperature=0.1
+                    )
                 )
-            )
-            results = json.loads(response.text)
-            for res in results:
-                idx = res.get("index")
-                if idx is not None and 0 <= idx < len(batch) and res.get("is_positive") is True:
-                    cat = res.get("category", "Akademik")
-                    if cat not in CATEGORIES:
-                        cat = "Akademik"
-                    article = batch[idx].copy()
-                    article["category"] = cat
-                    positive_articles.append(article)
-        except Exception as e:
-            print(f"Gagal memproses batch {i}: {e}")
-        
-        time.sleep(2)
+                data = json.loads(response.text)
+                if isinstance(data, dict):
+                    results = next((v for v in data.values() if isinstance(v, list)), [])
+                elif isinstance(data, list):
+                    results = data
+                else:
+                    results = []
 
-    # Urutkan dari tanggal terbaru
+                batch_pos = 0
+                for res in results:
+                    if not isinstance(res, dict):
+                        continue
+                    try:
+                        idx = int(res.get("index"))
+                    except (TypeError, ValueError):
+                        continue
+
+                    is_pos = res.get("is_positive")
+                    if isinstance(is_pos, str):
+                        is_pos = is_pos.lower() == "true"
+
+                    if 0 <= idx < len(batch) and is_pos is True:
+                        cat = res.get("category", "Akademik")
+                        if cat not in CATEGORIES:
+                            cat = "Akademik"
+                        article = batch[idx].copy()
+                        article["category"] = cat
+                        positive_articles.append(article)
+                        batch_pos += 1
+
+                print(f"Batch {i}-{i+len(batch)}: {batch_pos} berita positif ditemukan.")
+                break
+            except Exception as e:
+                print(f"Error batch {i} (percobaan {attempt+1}/3): {e}")
+                if "429" in str(e) or "RESOURCE_EXHAUSTED" in str(e):
+                    time.sleep(20 * (attempt + 1))
+                else:
+                    time.sleep(5)
+
+        time.sleep(4)
+
     positive_articles.sort(key=lambda x: x["date"], reverse=True)
     return positive_articles
 
@@ -182,7 +221,7 @@ def build_metrics_and_save(articles):
         per_media[a["media_type"]] = per_media.get(a["media_type"], 0) + 1
 
     output = {
-        "last_updated": datetime.now().strftime("%d %b %Y, %H:%M WIB"),
+        "last_updated": datetime.now(WIB).strftime("%d %b %Y, %H:%M WIB"),
         "metrics": {
             "total_berita": len(articles),
             "per_bulan": per_bulan,
