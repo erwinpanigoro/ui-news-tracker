@@ -1,15 +1,16 @@
 name: Update Berita Positif UI 2026
 
 on:
-  workflow_dispatch: # Agar bisa dijalankan manual kapan saja
+  workflow_dispatch:
   schedule:
     - cron: '0 1 * * *' # Otomatis berjalan setiap hari pukul 08:00 WIB
 
 permissions:
   contents: write
+  pull-requests: write
 
 jobs:
-  scrape-and-update:
+  scrape-and-preview:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
@@ -23,14 +24,22 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run news scraper & AI classifier
+      - name: Run news scraper & generate diff report
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: python scraper.py
 
-      - name: Commit and push data.json
-        run: |
-          git config --local user.email "action@github.com"
-          git config --local user.name "GitHub Action"
-          git add data.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update berita positif UI" && git push)
+      - name: Tampilkan selisih data di Job Summary
+        if: always() && hashFiles('diff_report.md') != ''
+        run: cat diff_report.md >> $GITHUB_STEP_SUMMARY
+
+      - name: Buat Pull Request pratinjau sebelum tayang
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: "Preview update berita positif UI (hingga Des 2026)"
+          branch: preview/update-news
+          delete-branch: true
+          title: "[Preview] Pembaruan Berita Positif UI 2026 — Cek Selisih Sebelum Tayang"
+          body-path: diff_report.md
+          add-paths: |
+            data.json
