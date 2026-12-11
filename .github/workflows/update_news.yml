@@ -36,6 +36,7 @@ jobs:
       - name: Buat Pull Request pratinjau sebelum tayang
         uses: peter-evans/create-pull-request@v6
         with:
+          token: ${{ secrets.GITHUB_TOKEN }}
           commit-message: "Preview update berita positif UI (hingga Des 2026)"
           branch: preview/update-news
           delete-branch: true
