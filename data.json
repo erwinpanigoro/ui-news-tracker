@@ -1,45 +1,545 @@
 {
-  "last_updated": "26 Dec 2026, 13:59 WIB",
+  "last_updated": "02 Jan 2027, 14:31 WIB",
   "metrics": {
-    "total_berita": 2594,
+    "total_berita": 2740,
     "per_bulan": {
-      "Jan": 213,
-      "Feb": 130,
-      "Mar": 117,
-      "Apr": 186,
-      "Mei": 193,
-      "Jun": 198,
-      "Jul": 254,
-      "Agu": 223,
-      "Sep": 199,
-      "Okt": 228,
-      "Nov": 319,
-      "Des": 334
+      "Jan": 216,
+      "Feb": 132,
+      "Mar": 123,
+      "Apr": 191,
+      "Mei": 198,
+      "Jun": 211,
+      "Jul": 258,
+      "Agu": 232,
+      "Sep": 202,
+      "Okt": 238,
+      "Nov": 335,
+      "Des": 404
     },
     "per_kategori": {
-      "Prestasi": 404,
-      "Akademik": 666,
-      "Internasionalisasi": 124,
-      "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya": 187,
-      "Kerjasama Internasional": 54,
+      "Prestasi": 414,
+      "Akademik": 685,
+      "Internasionalisasi": 134,
+      "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya": 205,
+      "Kerjasama Internasional": 66,
       "Dana Abadi": 22,
-      "Pengabdian Masyarakat": 118,
-      "Kehidupan Kampus": 254,
-      "Mahasiswa": 293,
-      "Transformasi Digital": 90,
-      "Fasilitas Kampus": 87,
-      "Rumah Sakit UI": 49,
-      "Riset": 105,
-      "Riset Berdampak Tinggi": 58,
-      "Peneliti": 55,
+      "Pengabdian Masyarakat": 138,
+      "Kehidupan Kampus": 264,
+      "Mahasiswa": 309,
+      "Transformasi Digital": 93,
+      "Fasilitas Kampus": 95,
+      "Rumah Sakit UI": 55,
+      "Riset": 115,
+      "Riset Berdampak Tinggi": 61,
+      "Peneliti": 56,
       "Penelitian": 28
     },
     "per_media": {
-      "Media Berita Utama": 1229,
-      "Homeless Media / Alternatif": 1365
+      "Media Berita Utama": 1285,
+      "Homeless Media / Alternatif": 1455
     }
   },
   "articles": [
+    {
+      "title": "Mutuagung Lestari (MUTU) Gandeng UI Perkuat Bisnis Laboratorium dan Ekonomi Hijau",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONlpXMHJkTC01a0hxSUhOcDFsWlBKZUhXekYtcHU0eExMWVJ1Smh3TUZJcmIxeUpJc2dXdTJYSms5NjVtM1o5blNaREZKTVlFS25PeG9SZ0s0VkpxMVpGeE50bUhKaHJRd05XTWR4THRRUE9zY0EtVE0xc1RUaGlCX0hjRjkzM2xqWXBCLWNPQUpNT0xWckNSSVZkYWhGNVBXUVZUY0VaNTh1ODlJOWUyMXJNYTZxdw?oc=5",
+      "date": "2026-12-31",
+      "month": 12,
+      "source": "InvestorTrust",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "Mahasiswa UI Juara Kompetisi Desain Internasional",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNT25jYkpydUN1dnZBX2EwTkNNbnc2SktPbXFyZUF4RUkzaXpJaHVkVmNQd19OTTF3cktyNno0TklGZm9xMVdSRmQ5NUQ4V2I4ODBGLThLeXJiVFFxUkd4SVZhNXJqSVhPX0YtVUQ0bTQ0WXFjMTN6dmlwbTdoOURzOW9R?oc=5",
+      "date": "2026-12-31",
+      "month": 12,
+      "source": "Pemerintah Kota Depok",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "Kombinasikan Gelatin Ikan Patin dan Kulit Delima, Doktor UI Kembangkan Gel Penyembuhan Luka Rongga Mulut",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQTnlXOFRvX2JWVWwxV0RndEV1WTVlZFN2WEw4QTB0d3ZwajNPLXNjRU9RZnQ5N0lTa21rVl96VG44VEhHb0dYQ3RRRFVDdmlQZGE4QVdwWjdyRWpxelVHTUhjOF9GQVB0WG5vcVA0SWdHTHVNZXlKRkFWb0VXa0NKa0FJa0ZXMnFmNHktOXVGSEh1OWVOS0dQXzVkNTQwZlF2VExhNjBBWHA2M1FVRFoxMV9kMmZrcUxlODZqcjdKQXVuTmM?oc=5",
+      "date": "2026-12-31",
+      "month": 12,
+      "source": "Prohealth.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Riset",
+      "reviewed": false
+    },
+    {
+      "title": "Nindya Karya dan FTUI Kembangkan PhaseBloc, Inovasi Blok Kaca yang Mampu Turunkan Suhu Ruangan",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPMF9qZjBVdjJmcEVYa3ItRllqVHJtOHVhMk9KWm9kTmZGY1dLOWlpdmtLQ0ljVTBNUG4yVWYydmJUb1Z3NzZGUDFMRnJKU01sYTNOVTdZbU1CMjVVd2pvc1RqVTd6SXdfaURlXy1NLVB1WUI2Y09YT2hIMXZIRFFpT2c0RWJ1X0ZQVnNqWnUtYmZxaW5vWG1ZTzRnVmkwVXo4bzc5X202aWM2VE5XbEV6RDMwcW00T25KcVVTMTdDQTUzTGs?oc=5",
+      "date": "2026-12-31",
+      "month": 12,
+      "source": "Info Ekonomi",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Riset",
+      "reviewed": false
+    },
+    {
+      "title": "Klaster Riset Hukum Kesehatan FH UI Kembali Mengabdi di Sekolah Bina Lansia Depok",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcC1YVEFTdXJxblphdk1lX3E0ZHVxWFFPb2MzWHBOS21wRjRIUmVpaHJsY2JGempkV01KY0pOZWc5Mi1RT3R4VG9xTDZOSlMtQzMwUUQzOUFUNWpLd1VJY3lnLV83RHNrNWRkT2NCX0s2ME50TFEzWWZiYnpmOG5VeGNpd1hLTm9TV3lpYWEwRUpoZmczMGxoNlQ1WGVxeFFvd25ZU1Nxc2g4RUk1cy11UEJmWDM5WDMtSU1Xa01GZUQwSEc1d0tV?oc=5",
+      "date": "2026-12-31",
+      "month": 12,
+      "source": "Siaran Depok",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "Pemkab Teluk Wondama Apresiasi Inovasi Hilirisasi Pala TEP UI - kumparan.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbEd6R3NQV2xBUnNJYmo2ek02M1haZlBoOGhzT2RGNXItZENlSWFFR0NhQTAyR3Z6RXVxRG5lOFFzaG5JUXNwSTgtNFc2MUdDM1lQWkNjOTVodEtJbnhRS1JjSF9BNUt0ZmowN1hPTV8xbGFwMGVfekdmQ01OM045VGFybnQ2allNTTVfSVlFVUUzaWpfSDZaaG9SNjYxc2thVnFtWEFFb0xoZDlkV2l5SdIBuAFBVV95cUxQU1hUZHNUR3FMM0xSNVY2aXBOTENZcFdURjFvb0dVSlgyUFdNMjNtNUZaUUhRU09IMTZIOG0ySHlVbzY1VmZCNURpQjJpWGUwRFViZkFzQ0NMeVBDMVA2T0hvaGUxNUlVblNBU1VPZ05pWE1OMHMwNko2OUtHNkkwM0phamN3RUV6eGNqQno4WEJCcm13Qndka0wzYTF3YlFnY21ERVBicUxsVU5RYldxMUJXOEtiT0VJ?oc=5",
+      "date": "2026-12-31",
+      "month": 12,
+      "source": "Kumparan.com",
+      "media_type": "Media Berita Utama",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "UI Buka Peluang bagi Lulusan Vokasi Jiangsu Raih Gelar Sarjana di Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOeFNnbUdzMXpPYmRUNGFvTE1EMXY0d2doU21fdENxQmJiYVd1NmFGNmpGZFpCSlkwVXNweHJwWE52M3Zlaktja2dsUlBsYjFBMUpTNk5wN3ZpSzk4OTZHLXFmWDlxN3hVZWs4dEtQVmFUYU9QZUh6T2hVVDhnaWVEWjVkbm05b1A1dVAwUHE3YzZObFJTckRqZThLUU04Nmhy?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "Niaga.Asia",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Internasionalisasi",
+      "reviewed": false
+    },
+    {
+      "title": "MUTU dan LST FMIPA UI Menjalin Kolaborasi untuk Mengakselerasi Ekonomi Hijau Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPS08ydU1uazY5aG9sRGUySi01ejY4VnJXNEM4VzYtbm5GbGpGSHZJLWgtNTRCRUxYZ0wzYThBRms4akFuNHdwTHdYOGpxWUpSaVBBdlN4Ulg3QzJRbnRtRS1OQjNRLXlScFl5Y21nbWpadE5ndjkzUnh4elhRNTRiakswcG1UaVhhRzJYc18tRm9Cc0RSSm5QTWxUNTYxZ2ZKTlprV3g0NzlDZXFycHRWeFpDcERmNWs?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "SWA.co.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "UI Jajaki Skema Pendidikan 5+2 bagi Lulusan Vokasi Jiangsu, Tiongkok",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPbGpoOS1aM1BUYjNydE13bnZKQ2VOaXFHbjB5S0xBREMzUWhBY1FtT1l1NEU0QndkM3pPWWJxZHFYMDJQcTBpeEdvV3Z6MTlOWjVJRl9oTXJSQmhqUjBrQjVCdzNYdFZYdFBmbWhPd3Q3amhoVDloVGdueENwWVI5UGJkMkRYZTBra0lXTU9URGlQSy1tVjk5MzBDeTNwUQ?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "Lintas Lampung",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Internasionalisasi",
+      "reviewed": false
+    },
+    {
+      "title": "Guru besar FHUI raih anugerah Srikandi politik, hukum dan HAM",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcmoxMHZfU3ZvSWZrU1JuUkxvdmNyTjM3enBuc0xlWVN1QXc0YmRJN3BLS0ZWeE1xYjJDcG9fYzZyaVZKcHRIQ3hsYnMxV2twNV9lWHBweElNeUpiRUtiazhleUNjS3Z1QWh6bTVXbUpVUGZuOS04c0EySnNjdHZNeUJuM0x4ZTUxZE5WeUJ6OGs0TjBnRUNnZGtDV29WMjBrUTRUWtIBpwFBVV95cUxQWlFlN0gtckp1TjRTckQxaGNiRjFudTNSMTVwb2VYRHRmT0lrc3JZZzdSeFBUTS1mTDZIV2p3RnBvQ0diYmgyMXYyQlU4TlRsVDc4aUNySDF3RDQxaDBZZ0d3LVlnMG5TaU5RcDdaWG5kdzR6eUItMUNrOS10bWI2Y0xzTm9IR0FqWmZycmV2R1hudmhNdU1nMjRWdlJoZlZzX3hPdXFxTQ?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "ANTARA News",
+      "media_type": "Media Berita Utama",
+      "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "FISIP UI dan RSUI Siapkan Sistem Perlindungan serta Layanan Sosial Terintegrasi",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOEQ0MU8xU09pc3l5NFloQXJyZ29vSk56Mm9MSERzVGFSVGJzdjZ0anB6c1cxTEJZdmtDYnBKQnctYUx2cGFlQjlvTy16UlNWejBITGxyeXFRMk52Z3o0U1J1SzVjLS1Cb2dXM2lpSllTdFdhZWktZVNKMkRJTzNFTnMxR3R0RVRhNGxfdklFa1hhVnJzOGoxdnFrTnl1d2VuTmRjaHZSU2NvSVVhX3IwclQ5WFduSndRSHpXdER5NzZvWjVRNVNn?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "Wartakotalive.com",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "UI Jajaki Program Pendidikan 5+2 bagi Lulusan Vokasi Jiangsu",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcG5qbEtfRmJxTE91REs2Rk1jTkRyREMwVW5mVThFU1hSY1VzbUhmY2poLTRIOXVqVmQwQndNTS1PekxJM3Y4VlRPMzFHQ0o0NHZmc2czR3lvd3dHejhORWtJTG5rUE9qYnREcmRpdXQ3eE1kM2RMblp4Y05QcGN3a09OZk9paDdDdVBlRnU0MFR5OUJsd0hhN2dibC1JWUly?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "NNC Netralnews",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Internasionalisasi",
+      "reviewed": false
+    },
+    {
+      "title": "Guru Besar FHUI Sulistyowati Irianto Raih Anugerah Srikandi Indonesia 2026",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMWNMYUpCS3M5a1NoMEpkczNISGxFT0VPVDE4ME1jUFVMWmJ2UktaZDZ2QzRBc1V4eHpTSEZnZXpSdURuX25ZWmZ5MzA3ZVY4MEplMW9QYUgtMHZObE11YmxfTDJscGkzaXhtZ1F2emZNWkFwcFZoNXhKWU5PWjhpZVF4SzctcDZtV1lwbm5qTGMxc2NQd3BUYXQ2QUNHbnNHSVF0TGVPM2lQQURKdk5HV04teDM?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "NNC Netralnews",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "Rektor UI Tawarkan Joint Institute dan Gelar Ganda untuk Pendidikan Vokasi Jiangsu",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX1BwYW9MWmdnM3lZZkZmdFR2bklPc3lpSVY3U0tnNzNzTHYzVE9nNGVvTFhOQ1h6M0JubkJ5TnRaaVhUbk1mVkxBcEw4VVJZajJwcXpNR2RfTk9UTGpvTHBsUXJMTnFBOHdFYVdhSXFXSG44bXJyV1ZrN2lCbngtQVZOZmNGcVdiVFpROTN5dVVkVVVXNjJvUmNTdjVwb2VZUDhuczRnemZ1U0tr0gGvAUFVX3lxTE9seUJ4UDYzMl9wZFRocFpkRXhUdXUzc1pwVUp5Y0ZBSU9jYWhQZk1pX2NKWThQQXU1MkVoM3RaSk04ZFFVUWptenJRTUFWRURNRko2QzY0Q1JwM0xJVk9uY2dVLVUxNFVKN19kNTNEcVNkSVV0VmJMWW5sYWw4QU03bGFBUHZoc3lYZFBxSmlnMWk3THRmMjVOMU9XZkZ5cVd4MjVjOXVkUld3c2ZvYm8?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "JPNN.com",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Internasional",
+      "reviewed": false
+    },
+    {
+      "title": "Rektor UI Heri Hermansyah Tawarkan Skema 5+2, Buka Jalur Sarjana bagi Vokasi Jiangsu",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQb0RKS3RFd1Q1VnJZS3kyWDRVamJiejRuWkFlTE1tcXVacEo5VVFfVkJjbzVhX0V4dEZ1WlVSZXF3R2JXenFvcFZvMGVXZEtDUk9Qck1qS1VmR3d4TWE2QWpjU0FEZS02azZ5SUVKMENVUEN5OERFdHlIMG9PdXpVaDU2UDB3N3kzbk5zUHBhYUUtR0xVX1JoMTRKa3g3RFVMRWh1RmN1WFpLdnZvMzZpZ0NqVFp0MXR6eDRqck80TDJ0NnM0RmV5TmpHTDZuTmtP0gHWAUFVX3lxTE5fZlZDcU1zdEptSDBsakxiY1VSSWE1Unl6Q1IydVJud0hqcF9nNFhVWXVEbUxKczd1Zy1QQ1dCWVdma05LcVFENkR6dmMyUmlZMGZnVnB0Y2hqMm9jcjJ4dkdQY2UyMVpWWDdyd3gycGxvWWZuMVl5c1pvSVZSSVlocjJhZFZCWkRxRUZEQUUwVlBWRkprMmFzTjZVd0hobXo4R252dC03VElwTUd2c0xFLVpUUFdHWW1nUzlWeG8yVUttWTAxQmNMaHBIcjU1VDU1Rzg0aXc?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "Radar Bogor",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
+      "title": "Nindya Karya Kembangkan PURIFA Brick, Inovasi Bata Roster yang Mampu Menyerap CO₂",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNamhHQ3B5SngyZzVNNkwxdVNFbkpaRThzRlprbGZIRWR3dTJTTzB0MFdTc0twbVVzNV93b21wU2FGU3owb1NfTlZvTzU4RHh3ckpFeTdKVUdPLXpZWmtBaXZPQkdkdWk3N1pnaXVIcDVoaWQ5QnV1MmwwLTdxZW42WlQ3ZlJZNFhDVUpVY0VpcXpKbG9BcE5uWDBuZmVnZHF2VmlkNUR5NkxnQU9udEJ0dWpxc19PendzWlVOTw?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "Info Ekonomi",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Riset",
+      "reviewed": false
+    },
+    {
+      "title": "Mahasiswa ITB dan UI Rancang Teknologi Pengurai Limbah Batik dari Sekam Padi, Raih Prestasi Nasional",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNS0VsdFJPaXZia1UwVDNmbTEzR1p1SmhiY2pHeWI3cUk0Q0RLa1l3NUdjdzVGc1c3SmJzTTdHVXdoVXNKcnBKUHZpckk3d2FhS2M3N1pUdkNKNGsxY05IQmNKODVBUHBQaGhNYWItVGoybHFwQmNSbTFfZXBCMHRqc21mdHRwX2ktcHI3UlQ3dUI0bFJvZnAyRjlOeFQ3c0tDU3NYZ1FISE0zZWt4ODAyTjdEc0VwWkZYS1dVc05neEtYZW5BcDFySDhB?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "Institut Teknologi Bandung",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Mahasiswa",
+      "reviewed": false
+    },
+    {
+      "title": "Mahasiswa UI berikan layanan kesehatan warga di Desa Talaga, Banten",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdlZuaGRBR21UeWdXUlRPQzc1VDRVSDhMNWJTZHc3ZGJZTi00Y3JSYW5YOTJSMU5Pbm8zc1FWcXhTQ2x1WDJIUnl5cGVYVUNubUdZRnd2YnFpTDFpa2M4OTFVQ1pZMUVnOVVEMzVJSGlFM2Z1d0ZfX2hSa1dETjhyT19ReWpReWpIYWlVNXE2ZTZBZ0xVbEJnNWpBTFREaVlRWDNyeWJLaGg2YlR4LTlNMEN5R216d9IBuwFBVV95cUxPSUdMQVlnR0NMRU9WWkF1REF5WFo4U0ZQMjR3d3ZPNG45OE1ldkZpLVU4cUdldWh2S3pXYW9HbTBYcDlUamV3MFFRR0d4WnNmdjdtQ0JOcFFNWGlFM1gtOFpGd2luYVRhdVM5YXNXXzlSNEgzaDFKcnZqUGxCZ3JiNzZXZUxQYUFXaEZza2dzLWpESmNwanM5d1A0YWEzY21OMnRFY3VJN0ZvcDZpQUYtLUxua0JQYVJuRmNB?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "ANTARA News Megapolitan",
+      "media_type": "Media Berita Utama",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "Mahasiswa UI Gelar Program \"Stress to Success\" untuk Perkuat Kesehatan Mental Siswa SMA 8 Jakarta",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNcldYNmFUMlFXXzNDYmpNZzZLWmJYM3h5aVJIYzJnb1NUVmtoWE5SNWs2c19wMlRNeVZPOXFHM3NldmhaN3BRSVYzN29Pb0dmOW1jdE10OWhpVnV3UmVLRUU1WUhvYTFPNXA2dTRUTzROZ3FVYjZjckNJTGlmaHAtcWgwamVBRWU5aVJyc3otZTBaTWh2clRHSlU5NlBFRGFsa1dLaEYxZnJvM2VUZWtZTUt5VG5GN2VYWGdFSUdydEI0QQ?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "Berita terbit",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "Kelas Internasional UI, Biaya Menjangkau Dunia",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOelBCaV83RGNCZmVWbGdpZzVlV1R3ZlhOcW84eS1FNEFEMlNEdWtXQWxqd0tiVS1xbVBaaF9NQW92Mms0M2M1aGlVemVWNWZfeWdpZ3pHUy1GamRDeGZmcXFrSFQ1RzM5SERtS2dXV044VmpsZlBRU21OOFhWT3Vnc2lTWTBJOGFUcklUNEFxWl85OVk?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "Askara.co",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Internasionalisasi",
+      "reviewed": false
+    },
+    {
+      "title": "Biaya Kuliah Kelas Internasional UI 2026/2027, UKT Tertinggi Rp64,5 Juta",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNaUotZHJfcFQ0Ql9PVEJhdXpDUUVsckdoS0pwd3JmMVZUdHJSalpFeWJhejl3ZWpELXpULURHakRhZURjdHZLdkg0cDZNblMtbm5Wb3lfbEhadkZXYXNXMnNYdzBFTFVwN1ZZUHVpeURZUUg3cTRwc3YzSmJuVWdOSktrcVY3cWhLSVQwNjhuM1BaejVZTWFTeVVxM190X2lXNzBBd1FhUHRTT0p1WVBweg?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "HARIAN MISTAR",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Internasionalisasi",
+      "reviewed": false
+    },
+    {
+      "title": "Mahasiswa UI Layani Kesehatan Warga Desa Talaga, Banten",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcmM4Um5Nb1FQWFZiN0ZudFZsWVhpOVd0Ul9EbDYtWnI3S1BOTi04bmNFZTdjRzZ5TW5KZHEyWEM2QmlUTFlBWEtScUQwcXZlQUdGQjdaVGhCd2xaNVBTZGduelVZOU04OUluYV9fRmE5cWQyc0lyX3dCWGlSSk5mS2tnalM0YzZ3Qm9kQjhoTTVsTmxUZlRTOGxta0rSAZgBQVVfeXFMUDRzOF9hQTVYN2kyRjYxSzExQmg5c2lNTWpKa3pOcERvQTByaDljR3JPMk1lbXpsc20tVTR4b1ZteG5mWU0yRkdXbFNPSDFlbVh4RDlENDlkNHJweFlLVzNxb3ZBN3pBeXZWN2l2Qkliald0QThNYjFwT2Fab19LTENfaGl4dU5qWHNGeXNPUHVuM3hwZk9UZ1A?oc=5",
+      "date": "2026-12-30",
+      "month": 12,
+      "source": "indikatorbisnis.com",
+      "media_type": "Media Berita Utama",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "Perkuat Kepemimpinan Masa Depan Kawasan, Dekan FISIP UI Hadiri Peluncuran CMK-ASEAN Partnership",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNV1JCRXIwVjFheEFKQU1MMm1sMFRnT2pURUZsWkUzTHhaWjNNYXRFUUJUVm9XeVNFazB6Mk1kZUtTbjdsWWdURGNwZjRYcXR3dG5SN0NfU3ZaN2lSUVA3Nktyb2lMWUFxLW9DSW8zSTdtYXI5dG44VTdib0VRME9CSDJtRDF4Z3owN05CdkllUjkzYWNSWVVfaFRjTG5QN0VGbDNJbnl1VDJhSnV2N2NzS2swRTFBY1Ryb3VINC1Yakt6dzhDM3lsWlk2aVRMYWxGSUE?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "Fakultas Ilmu Sosial dan Ilmu Politik – Universitas Indonesia",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "Jamin Keamanan Pangan Pasien, RSUI Raih Sertifikat Halal",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNzYwUHZlWVY4WXpCajBjd2xZUkhPbFplMGZoWHZWM19URlRobWpqbHhqbHE3Zm1pbDIyaHlGblpDVHlhUjF4TWxPNG5HaVJMQmZjbGRYNzZud1BudlRETE5FallfdVlHUWowMnZpbTBiQ3pMQkd3cVBfVGxHODFvYXM3STJLTzhDVkE?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "Pemerintah Kota Depok",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Rumah Sakit UI",
+      "reviewed": false
+    },
+    {
+      "title": "Program Kelas Khusus Internasional di UI: Biaya UKT dan Uang Pangkal",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNGlIXzNoX2IxOTNtaXU5WG82WmlVVU4yaGxrWkdOdG9aNlpJX29UTk5DSVJrT0F0U09SN0s5U0cxNm1yampULWFTa0pmWGwyZ2FWTmdCZW9OWkNMM2hHZVJlUExCTXNkaERtTEtxdkFiMVpydm9NTFNseFJpckNTdzBKRFZ6S0l6cFNvX2NuYjhQNGk5NERyTkU0UGRmSFVNbERTMk9xZG5RV0hrRnc?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "totabuan.news",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
+      "title": "Dorong Hilirisasi Riset, UI Jajaki Kerja Sama Dengan 3 Perusahaan Besar China",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNaS02OG1xYzZpcGxjS0dsY0dVUmpVTDZsZXR6Tlp0dFRSTXNXaENGQWRPUVEyUTZDaVdSTWlCT0IzeUw0a1hseHc2dUxmUkFBazZwVXh2aC1CUXpoSFREY1QtZ3RuMWpBeXUwOEhzbjlOLVI3ano0OXhoSzNKcHMtQ1NULXJDczlMcUg1eFpZR25uejl1TnB1bmt4Y0xlOGMxbXNzUU0ySVd5TXJQYm10a21FSkNGd2dSUDBV?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "RM.ID",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "Perkuat Kemitraan dan Perluas Layanan Kesehatan, DT Peduli Depok Jalin Sinergi dengan RSUI",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPUTR6c0xPajl4NDYxYzl1dWh3d1puZTZ4TEVUaW11TkxqNm9OSkw1YTQzcFplSzdsYkl6QlRLS05HS09Qcy1DTHZ0ZnRQVGVVaWxvSkdSOGYzbld1STRKeWVRNGhVVkJTVE5VUHRLMG12QXlXOFVRVm4yQXNrRmNjXzRvNWpQZDJub0ItU0VXcm9EdzNaU0VSQ2FSZXNkb2p0SW80UFU3SEc0Wmx2cmNrdHBsZEVqNjVPRVdVdTlyVXJqeElJeEE?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "DT Peduli",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Rumah Sakit UI",
+      "reviewed": false
+    },
+    {
+      "title": "Perkuat Terapi Medik Gizi, Unit Gizi RSUI Resmi Kantongi Sertifikat Halal BPJPH",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPamJIWGtDdVV2N0lvc1hzMW5PU0VoQmxNVTFzNTZISnhXOXY2cFBiS3lHREJIU0F1SUp2d0lzVjJOSkRkV2xRNkRMRnp0bnhsVmlQdUFRdzZSTnJUZkh0SFBwZ1l5N1lsd01PcDd0OXF0V01VZnNQMUNqNW5WelpEZEQwcmQwMHhZcmFIWlZPUHNYMjRJN2ZMd2pNTHg4U0VCUkNnWHBQR2dJQQ?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "Harian Depok",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Rumah Sakit UI",
+      "reviewed": false
+    },
+    {
+      "title": "Pasar Halal Makin Luas, Kini Merambah Bisnis Layanan Rumah Sakit",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ0ZjTEJ6ck1hSW94cXlldXg3QmNEVmdXNzNtLTY3bk1PX1lfRldwMG5FMV9YQTlac1N4a0JKZnF3cVg5ZDRMaVFyOFR5ME1nNFlfd2FuV25zX2JONURSRFJFX2FFOWR1TUtZZTJsUU9vcjBaMWtqOUhWMi1acWVUTENUZ0kxeXVfVV9WYzE0VUlDUzZMcFpQcmJGbkFNb3RzNWhhQkVxSjlHY0ZKVFd4SUdwRGdidHFwTzZUOF9R0gHDAUFVX3lxTE1nRXk3UjBPSkNMU2VFdjM5Xzkxd2ZhSi1pbDVOZDlaSWd0OGR3bEJkamw1cFJBVUR4bHhKTkJHbFB5VFB4WW5MbGh6Uzc1SzBKMzJvbFNzQlk5NHpaYWRxTnlFclAzVEZ5Y0FlTFJQZmhvaFNlVlpnN3p0THRfZmVWY3NWRjJROGc5ZGJzNUpTc2F0dDFCU0ItUkFKd1hXRklHUTJCczhPZjlzSURibzZvNjlaamVqejV3ZXhiNEg5RERPNA?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "detikFinance",
+      "media_type": "Media Berita Utama",
+      "category": "Rumah Sakit UI",
+      "reviewed": false
+    },
+    {
+      "title": "RSUI Kantongi Sertifikat Halal untuk Layanan Katering Pasien",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9na3JzYzdIZ1U5OTlwR0h0ZVhrWm9hOEdiX2RmZXI4bTE1QnU1QnMtenRzUDF3TTF3OUJQNFh0ejNaRnJFTWZsTzBBVXVsUkdILXRmZFVnbmd4NVBWYXVMeHBGTG9VOUFCRmRZWF9Wa01WUExw?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "BeritaJejaring.co.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Rumah Sakit UI",
+      "reviewed": false
+    },
+    {
+      "title": "RSUI Raih Sertifikat Halal untuk Layanan Katering Rumah Sakit",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tTy1xTnVTT0c3dVZuOV9mVlZrTmI4c1RYYUJGcVZDR3ZFdTRDYmotWHdqcXpuQk4wdG11dFdZbnhSWVhpTl9udXQwQzYxemZHb0VaWEFKS3dCOEpGVHlQRkx1VE5EZmVYWHJCMFA3ck1JbHBPOHc?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "Demokratis.co.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Rumah Sakit UI",
+      "reviewed": false
+    },
+    {
+      "title": "Akademisi Universitas UI Apresiasi Langkah Polri Berantas Mafia Tanah di Sejumlah Daerah",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaHlqak9PRmo0VTJHb0oyVWJsSHF4MnYtMzZyMm0tcGRYYnE3NkxrTWZrdVl5NFpvTjdBLVJZNTNuSWZsME9ZZ0JZczVNRlh1VUctdVpHRFJUQ2JhYndtUVQ4U19HR0xuekE5a3BVY1FBY3dWcFNGcENpWDZGQ3ROYTlRd2FGdElJWV9IMmliQnBhVFFRbVJHLUU2c2NpQmFQQmVPUm8tNGw0VkFBQldJLXd6WWNra0tydTdicGVBSGRxZWZCSFRhNA?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "Tribratanews",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "QS Subject 2026 Teknik: ITB Peringkat 1 Indonesia, Tapi Reputasi Pemberi Kerja Justru Diungguli UI - palpres.disway.id",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPU2tOVmRYUU1Hblhucmd1NXhnTW9UWG1sRWsySVhSZkF6TUpCQ2RZNGpxU05kXzRHNmxwM25GbGdBVndONlZ2OFhNdHZQRmdob0JMTFRCV3ZGbnNTa3piMzA5MzduNW9sbEpOVEp3NUNuU2p5aHlZWEVWRy03Z1hkYVRReU4yNGViaTg5U1hTcHdVQ1ZyUjFFcDZZNWE0LXFRZmVZQy1faEphR09lUllrR2VWSFBFejZDNFp0MjNvVnpXeEFnbEpBQVNqSVlVYnI3b25sc2V4ZXhUWWN4NkHSAc4BQVVfeXFMUGFodlUwWFl4WVF3SjRQMmw0aC1PaDI3RTBmWFdzckk2cF9RMFpkTkdXMlAzUl9ldTh4SWhHZFBJemd5RlUxMWJRZGtUSGY1bjJ3UWxaeDEtaFk3MkItTmJvNW9qYTMxTkc5MDMtZjZKemtIWGtHNUh3bEM3MmhjV1FGTDA4Ul91Mnh3YkdqVi1OVG9NTldpWUFoLVBLaUdoVzIzVndmSXJ6STZ5Mm16eWUtRU5RSThSZUFUNlNacjdIR2h0anRoUkxPUkpBTmc?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "PALPRES.COM",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "Riset UI Telusuri Paparan Ekstremisme pada Anak",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPaDRyS1JybmlheXRuNURwNVpLaVJNMzVLdWRqbW00aTJVWk5OMDJDYU85c3p2Q3lDaDhSRVliX2t5RFlqZ1FoWTFpWFctRHk0cHo5UUFRMk1zSmJQeFk3N090VWJaaDZXSm5veGpYYXdpRTVhZjRVdVNKM0VBS24zamhRMWFmNUFI?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "Zonautara",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Riset",
+      "reviewed": false
+    },
+    {
+      "title": "Kuliah di UI Bisa Masuk Jalur Internasional, Ini Biaya UKT dan Uang Pangkalnya",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQVlqSWhibzRCOFhCN2dtaXlDSkZndHZGTGZxLW84SVdmMW1wbHVKbE50eWRPZ1Ata2s3MDlLR1gzVldtTEZWemRlTG5EOUcwNkJwMG94SDNzT196SzAwOC1POWZENUxNQndjeEFFNVlFNE02bkJvd2VfdXF6QXU4QkYtbUJvTnJfNzF6b3hsbzJnS2FHTTJQbWoxTWVWUmdyZm12X3RVZUpWeGJGbGdzcExZYVBOQUZXMGJxS3NOQ0tQZ3AzdzhCa1dn0gHPAUFVX3lxTE1LbHhNdmFHMXlRRHZXQXlQdmdRU3JNeXR0SVhXa2tTME9IdmtMMTBYNU5uYkhIcGxqSHpxWV9lUFFtS2l2SVRHSTE4RHlTZ2E0R2c5QmFqclJXTktrN0UxM1ViVHVRVm9QQlc2cjdETFd3LXRYbS13Q3NENWZveGRRYUxKemx5dkE3TjFLRkdiOW9FbzVzWV9oRWpudzhtOEhHdk5lTGFaZHlwNmxVYkItSUFNY0JLcDNMSGhjOWYxZDNWeXo4aC16SDZTYlJ4cw?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "detikcom",
+      "media_type": "Media Berita Utama",
+      "category": "Internasionalisasi",
+      "reviewed": false
+    },
+    {
+      "title": "Atasi Masalah Sampah, Mahasiswa UI Kenalkan Biopori di Desa Banten",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLTd5eE50M1ZFMWdwLU9Ja3pTUUpacEwwaTlNbW9TcURMaWZEbEVlN19FcVJwUlBGWG92M2hoay1NdVNja2pQSDhOalJIT2I3OG8tWDlIRjZzZ3o5MHJMZnVmcS01V3NmSEh2TWU2LTlxUk05RGswMTFVellJbWx1cHo4amNVR0ljb0MxZWFtX0FiX1NIc19tSkxjRjZxMXRyZVNmLXdLQXJYdEU?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "BeritaSatu.com",
+      "media_type": "Media Berita Utama",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "UI Tawarkan Prodi KKI dan Rincian Biaya Kuliah 2026",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxdXdRRjRlNFREU0diQkg4MWdnZXB0TGpibkpJM19OeWxDaW03RE91amxaRGlXTTNYT0tPelkyeHpJZ0Frc0laaVdYeTVsT29jQlNYMHN4R3BYRjJaaW9v?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "Demokratis.co.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Internasionalisasi",
+      "reviewed": false
+    },
+    {
+      "title": "UI Buka 13 Prodi KKI dengan Rincian Biaya Kuliah 2026",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5nUnVjMmZmcDc2SHczZnR2YWVOMEEzOFlRZEUxUzJSazV6dlpjVXdCaF84bTFueVJlWHNNanFvT3BiVmU1TW1HcWVaa012Ty0zaC1vTGlXTjhmdnlIUXJHRGJBYWJESk0?oc=5",
+      "date": "2026-12-29",
+      "month": 12,
+      "source": "MediaKompeten",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Internasionalisasi",
+      "reviewed": false
+    },
+    {
+      "title": "Lewat Makara Hub UI Integrasikan 45 Unit Kepakaran dalam Satu Layanan",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTjhiQjBYdTNYT0N4ZnN0eXhyeTc5WThjNC1ENzZxLWItYXM4MHpkejFOV1FsZnpBMVpCTU9IQzU1bWw0MFdNbmVGOFNfMEFZdmJub3BCVS1RaWtxWXJySVo2aS1uNDQ3d1dfMEhMRzduZTZiVXhUZFVad1FJUkk2WVNuSHVsbEhIM1FtVS1lZFVRUGNDcEI3Uk5qeGE?oc=5",
+      "date": "2026-12-28",
+      "month": 12,
+      "source": "Pemerintah Kota Depok",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Transformasi Digital",
+      "reviewed": false
+    },
+    {
+      "title": "Dorong Hilirisasi Riset, Rektor UI Heri Hermansyah Jajaki Kolaborasi dengan Whale Cloud hingga Nanjing Steel",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNeDVSVm1wU0JlcEVQaGIwMi1wcjVRWWxTQXg0ekdvNDdwenJNTENFMTFCaXFGblptOEoxLWdMODJFWG5EX1ByUV9SblVLUGd4anNabDBKc3ZaUEhUWnRiQlJ1bmRubHRLUXZyZW9jRGFOQThveFFFNUt4UmlDcWN0MFNpelAwQlJJaTRGN25TNkZOeGlzR2V6Sm51enZsaEZqV0xVRDYxWGp0MEJPMVJjSmx6Qzlxb2FHRUlXMFRySFFKeWpKb2F3Yi1TbHJ5SnFOMXRUVDNjRQ?oc=5",
+      "date": "2026-12-28",
+      "month": 12,
+      "source": "Telusur.co.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "Rektor UI Sambangi Tiga Perusahaan Tiongkok, Buka Peluang Karier Global bagi Lulusan",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOU0h5MldOMG5yV2RQU01takkxdENsNEFfYUpHYVNRLU9QRXhueUp6LUdFZ2t2TC11dGlWcklVQTBla3VORVRLNThQSG1ubEVJdXNyOEpDdXBaQmVBZ2M2NzQtRFl1UHdHX1RRdExGMERsS21KMGQ3ODdHTmNaVy1XcG04dWlZZXotZ0hwWWs4eW9FUk9tMjl3cll1N01OQndSSFQ4VjJ4V3JURkxVdHfSAbABQVVfeXFMTTF6QzRLWWlNaHpac0pnSVZvbVlZUkU5eDRwR2w5T0hPSUdKVEp4bWhid1BiSzN1ZjFlUmJDdXBKYjk3eUFhNTNuLXVNT21Pcnc1Zjh4NEFUY2ozR1d1X1RqOGtwUG0tUWs1dzd5Ul82eUtpZldxV2pxa1ZWR25DSnkzdEgyZ3k0LUQ1elg3RXBueFZqVVVsMXdvMmdpWFp1dVhSRm1rbDlYWlF3UWQwTlE?oc=5",
+      "date": "2026-12-28",
+      "month": 12,
+      "source": "JPNN.com",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Internasional",
+      "reviewed": false
+    },
+    {
+      "title": "Rektor UI Bawa Pulang Peluang Magang dan Kerja",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQejhySFM1YmZtRmFjVDN0dklWWWkxWFdSaVQ2OUs2SzE5MllES2o2aHhGZ1ctY1ItZFBMN1hVVzFId3I3SDRvcmhrX2ZONWVSbW1wZGdJdXo4QWF3SHp6eU44X2lrR2hheS1aWURPM0JHbE9hOWoxNXJTU2h0dUtFdm8xeEJzcFdUbzIzUWYxRmkzYU1xX2c?oc=5",
+      "date": "2026-12-28",
+      "month": 12,
+      "source": "Rmol.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Internasional",
+      "reviewed": false
+    },
+    {
+      "title": "Rektor UI Temui 3 Perusahaan Besar China, Bidik Kerja Sama AI hingga Lapangan Kerja Global",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUUN2bzBDM1FlRU9iSlZvT3o3YXNUc1RCWUhSWmhNT1owY0JTSnBsUG5rOEo0YkExTzYtUnBsT0lRbXE1Ukp2bWRNTEJxRFFHV2NTLU1aSmlVTXdNUGRjQXdKQzFsMlNtRHdNOHdjUXF6d092TWRWNGx5Wk1Zdi16SF9EcmQwTmhKbTczWFJ2LXB4aG01QjRKejFuTHh2cThZbjREWkNvdEdWLXpGZmJsQ3ljN1BfalBxZXE1NFhQVVpHTm1faDNITzNOdmFPUm9rQUZ4UGw5SUJpQdIB3wFBVV95cUxQTC1ScGZhMmVzYnVXd1dwZWdZWTk4U05OLVZ5aFFLc08tTWVWMmhNdXhnNDhYWmo2RmxJTFhGTklDYzdKTmJFc1ROYzE0b3RRdEVNLVIzY3lPWVh1b001RFRwaEl4RFUyZ0JYbGVQaE5YQnpsMlROYmFJc1R6RjU5bEZZTWF1bTY5NXhGeS0yaUFaM3dJWTRCcEtaQUg2aEpEYWM3SkR1dTlwX3h6d3QxS3NuYVJrRXp3V3Y3MFZzVnB4TXlWUDBsTzBfdDYxV1hHMzFabldkMnlZNHJoQVB3?oc=5",
+      "date": "2026-12-28",
+      "month": 12,
+      "source": "Radar Bogor",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Internasional",
+      "reviewed": false
+    },
+    {
+      "title": "Rektor UI Gandeng 3 Raksasa Industri Tiongkok untuk Riset dan Magang Mahasiswa",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPREZwTTViNk9sejk4UW1hSDl3Smo3dFl5NG5kWk5OeEFvcDZqeU1hcGFKRG5DQ0VYMTYwN2trUkM1VHlQcUlLbHB1YWp2Ql9VTTRmSFBVejNZNk5CSGZPWTNhUWhoMm1jVnRMRHppX2NCYVlzV1BidlNkbXhIQjNMNDhaRGYwY09LR1hoUGotQm8ybExGcktERHNYckVuM210czh3aUdRdXNZOVRUamlTWmUxQzdyZFZrRFpJ?oc=5",
+      "date": "2026-12-28",
+      "month": 12,
+      "source": "Akurat Jakarta",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Internasional",
+      "reviewed": false
+    },
+    {
+      "title": "Peneliti Politik Asal Sumenep Masduri Amrawi Raih Gelar Doktor Filsafat UI, Kaji Persepsi Elektoral sebagai Basis Pilihan Politik - Sinergi Madura",
+      "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNbDNfX2RoUlgzV2dwWlhuSlN1X1RWUUVka3hlM0NNdUpCbU40VWFLM1BOVUM5YlFjN3h0SU5kTGg5SjdtTTFIejU3TXVyVlBRanhxbXFkSFZLakprQmpUTUNjd0lWTUxNb1N5YkM2b3BsM05VNUVUOXBOUGtMX001WTY1cnl3MmtrSnhKUkNDaFozZ19iRmM0aEl1MXZhOFltS0hzRi1YOFJoc0tJMHF6dVZXcVM4OV9VVkVQMDdvMWdBR1E4aU1zd0xIOF9SclU4Zk94VUFmUnZCYy01SGMyalVnRElDV1lTVm54cHRrTzVkZUp5cHBPaDBhb3A1SzRTQmhaTjBDa2JLRTDSAZACQVVfeXFMUEJDZzU1RjFZazVjVWVXSWNtOW1sTDNGckYzLUhua01TVXZOdTZzbkdvRXR6U0RYU0VTZUkxQXhoSUhVUHhOM0x0S0ZpbHRWQ1BYel8xVkNJbmNnTTIxZ240OEt0Tko3YU11V3hYMzBpeXloRE1wSVM1RTJMWVEyalo2OXJrNHA1Y3BfRTJJMnU1MTEwU0pHM3VuZjlkdklnNnhidVlwZkRfLW9jVWVVOHVONnBSWTkxSkhVaUtZckVKWVdKMEJJMWZyWjBKZVJOZTU0bWlkMjdBdEdMTXppYkJKV2huZzdsb0lIcjN0ZDNGX0xoSEpfTTdqMmJOYjN6c3pLdm0zTFdiUGZzOHUyYk0?oc=5",
+      "date": "2026-12-28",
+      "month": 12,
+      "source": "Sinergi Madura",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
+      "title": "UI Ajak Warga Depok Olah Sampah Lewat Program BAKMI SAOS KUAH",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObE5sNWJYZUdTbkV4YWlCMTJrZ2lVTEVOTlRhU2RxWmJDMWdlaVV0cC11bUVwM2ZMU1VXVllKUzQwQzZoelNJS1hxTWlOVUdJam0zb3pCR1hmdkVKS0g5SWJPMjRJRmZHaXIxWVV5V0I3bmt3V0V6anFXVGJ5U0ZFaVgxSVhwWDdsUUFOdVlBN3AwUQ?oc=5",
+      "date": "2026-12-28",
+      "month": 12,
+      "source": "Pemerintah Kota Depok",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "Mahasiswa UI Edukasi Warga Desa Talaga Banten, Praktik Biopori hingga Cek Kesehatan",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNWkdlUDRUQ0ZRZWViS3h4LUNxTUR0WjZ3VDFwT25ra01IWTVPNl9tSXNmSWdnM2xpSkFBNVpzbFhvY3R5cmxVVjNqYmhhSWJBNnFkTVpnRjJpeDJoMWxkZFhDQm9CNGROSHJON3otNjUzX05vSU5pMk1yaTVyTUx5dWU3Z3U2SDNFVXl3Q252WXRBMW5YUjQ1ZGZuVHBZYXpiQUN1cjZ4ODJBWDNX0gGvAUFVX3lxTE0xZGlGUVM0cVNNS28yRWJ5UGNvdUFuS2hnZ1diR1EwNlFnY0hrV01DUENNSmhNM29jOGNhWE5IZklHNDFVZmk1dnFzY29sUnlQSHlrcHdHRUlIRG9UZ1lyblFGcGhNMVVmaTQtaEl1X25VbDlLT3pONFRQbGFybWtaVC04SXdPX3QzM2xtNTZPNUNma0VISGFlOVNhRWFGY1ZfRUsxWkFqb19nVGlpajQ?oc=5",
+      "date": "2026-12-28",
+      "month": 12,
+      "source": "JPNN.com",
+      "media_type": "Media Berita Utama",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "Wajib Cek Sebelum Daftar! Ini 15 Prodi UI Jalur SNBP dengan Daya Tampung Terbanyak",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc1ZkaUFTLXRaYkZDOXh1ZmoyUFN5d0NDeGQyMWpmZWVSOEFkMmxvOWhGY0pvZkRHbG94RnVtM3M2eWs4RUl5ZF9PZDc5Rl84NEdWdUR1bHFQNVJzV2NlaU5oaTVzZVVyTHhaSi1kWGtiRG5sNmR2eDJpQ2RERnV6dmx4ajVXUQ?oc=5",
+      "date": "2026-12-28",
+      "month": 12,
+      "source": "Mamikos",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
+      "title": "Mahasiswa UI Bangun Kesadaran Lingkungan dan Berikan Layanan Kesehatan Warga di Desa Talaga Banten - disway.id",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQclltUlJ0SXVySS1YMUVXbTdUQWowT3lSQVU3Q2J4aVdVSWo0eTV0TUxYcFJZZDcyZU82cjc3VXU2eVFkNDQxcy1abDRnWmVmS1RJaW43cWZJSGNabjQ3WTR6MTlabHVsWGRBSXYzNkE0UWY0OVJDdjFkSVRaSTJLYmJHcXRSUVNRSUxEXzBaWTlXZGtWbEtjTzdGQU5HZnY3RzhlVmtIVERxaFlDZ2U3ZFpHeEw5YlZ5cVZ1Rk9aZzYxejFyMVpj0gHGAUFVX3lxTFBlVHU4Umw2b1NoUmZJTE1fb0U1M3JCNmV1MWlaNVNWVTRsQmxkRG54X2xZc1BmMUZoZGZzNWRiMzN3TnBBTlJENi1wNVo0VW01TngwSFFHVWhvUnltZ29PZUdhSDJOSlk3Rm40WTdmbk9uazVYcFkteDV2NlZ4WndaOVFwLXB3TFZNT3phMnVxdXBlbFU2NFZvb1hWZjAtZmVMeEdLRTVtNGhycGRqR1BNNUNOcTZmV2lRRVdVRUFsVndrMDR3UQ?oc=5",
+      "date": "2026-12-28",
+      "month": 12,
+      "source": "Disway",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "Sampah Menumpuk, Akses RS Jauh, Ini yang Dilakukan Mahasiswa UI",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSmdmY051UFk4bW00aHJFdndHcmwwNjdXa1k1TVgwcHg1UXhJaGxWcmktaGFxWjV3NElMMEt2UEktZTZFRFJqSUpkVFJfbzYtQXF4all3eHJxTG9oR0hDdk5DMGtmWmlXd0pEYVhZWXFYMVZXQUhVUmd0QTVvMjJXcHJWRWxhSXlBYTgxRDVLYUVORkxkNGJlX3pYTFZDQQ?oc=5",
+      "date": "2026-12-27",
+      "month": 12,
+      "source": "investor.id",
+      "media_type": "Media Berita Utama",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
     {
       "title": "Rangkaian Puncak BKUI 2026 Sukses Digelar Selama Dua Hari di Balairung UI Depok",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUTBjeXl4RVptMTVjNGVDbHJveFBQNHF0UGZNZWJjeElwU3ozMkxISmk4UmhMaDFJRmtHVTdWRWhwM1ZNZ2dMT25zRmk5bEJFVnVXMEt2QnRwRWQtTUo0bm8xZHlJS0FETFpQX1pZa3g2OXIxdFBSU0RlOE9jRGxCSnktY08xUkdYdHlETGxzOG52T1JqYXdBdXVBM2tDMFB1QlA0M2FhVl9KUUJNUnlKaTRB?oc=5",
@@ -91,6 +591,36 @@
       "reviewed": false
     },
     {
+      "title": "Patriot UI Bantu Usaha Warga Rempang Naik Kelas, 21 UMKM Kantongi NIB",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdUw3X1lQaWZEam9iUGZ5ajh6aGVTQ2w0OXg3RWpyLUdyRUVxTG14SkxrYl9qSHZVY3EwNHE2TGVzckpWekJFTGhDZW9tVHcwZGVEMDhIU2ZwcEttcWlLNG9IVl92RzQ2eXZKX3dETHM0OWV0U0o5R3JWeFI0Q0hYUGNXYjZYa2ZJZ19vSlVMZ1lpU3ZxbWdzUDhVSTE?oc=5",
+      "date": "2026-12-25",
+      "month": 12,
+      "source": "Batamtoday.com",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "Bawa Pulang 87 Medali Emas, Wushu Lampung Jadi Juara Umum Wugames Universitas Indonesia 2026",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOOWlubzBmLU14T3dNc18xdFF6TXZDRmlVVEw2d00zR2pUZWI3REI4c1FBaFZNQ25iWjVERUR6TTBsNEVvVEpVeksxWmM4QnZ2MEZNenFNcldLVkxyb0FhNWVSOXhpczVjYkhYYUdhSVJNYlIyUnAwNzNBNkpkTmdkLWx3UTNEZ0JPbEp6UGxUdVFVV09weW1ab0w3Zldrcmd1cmJnMEtLalRlX1dNaXR4b1FkVTNnOWU3b0JYNzd0SkMzMVU?oc=5",
+      "date": "2026-12-25",
+      "month": 12,
+      "source": "BE1Lampung.com",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Mahasiswa",
+      "reviewed": false
+    },
+    {
+      "title": "UI dan Southeast University China teken MoU pendirian institut insinyur",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTlBSNDUyRnEzOWYwTXUyTWpXMTZYMG90YXlBeU9hM0RMZm1YLUpGMFRuSWplYWhhbjgwX0x0MHUtRVBTanNsMnFHX0JpcVc0LVh0bUNBYW9vckdnZVZ4TTNlc3gwZEp1akdRcTZqTmV5a2Z1TkxxTVZoRW5TcGhjQUdaZG1sc1NPTmQ3OHRuNUs0YjVIeWpfSlh2X2pkeDZxdFdUck5WS3gtRTNMaTc2X1JVQzNPd1MzUGZDMdIBwgFBVV95cUxNWE8zWFJGWkN5bnJ0YnEwWnVXa0I4N3MyX3c1d2dSWk5BdlptdXcwV25yQVBGMklkczZfVkYtdU5aNGk0Sl8ya1FFYU5WUWYtemU5bWJObzJ1VnFST1VpTFVRb2VzM1FOZzFfRVUzLWxrNkRFNEFFRTl3cXBiRzZWcG9WYlJSOGgxWl9KUDZjNzFDdHZCTV9iS3U5dVpzT0NqX05LNXhRNUtTc2pZS2N4c3RpOUxZclBWbG15SGI5dHBndw?oc=5",
+      "date": "2026-12-25",
+      "month": 12,
+      "source": "ANTARA News Megapolitan",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Internasional",
+      "reviewed": false
+    },
+    {
       "title": "Gandeng Universitas Indonesia, Coway Indonesia Operasikan Fasilitas Laboratorium Pengujian Air untuk Perkuat Standar Kualitas Air Minum Rumah Tangga",
       "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxPNzJ5dlFRRkV3Um96d2xkUjlvaTJoeTVWR2h4OVBrZjIxZnpnenZqcFhDQWtBRHNaSDlyT01ReHlNUUE1ZDBnNGhpbVBZRHEzYXhhWGpuWEJCWThRQ0dUWnUtT1Q2RHpvb0pIdk1xWlgtcjhzMW1hNU9QaGdaMDQ1UXV3ZXUxeUVsMkJ2aGpGOW95dUhIMEtUWXRWVkg2TjJzWXdEOEt6TXdDZ1YzMjE1MWE1TEtuUnVvMDg2R2pZQjEyZHFYUTVIZ2huc2JQanFZNTF4OVFsTHVCa0M5cnM4emtSNncxdlVDUjNiT0lBcFlrR29xZHJJLXJNS2JNamhRYnY4eEJrTlV0N3Y3ZnJ2VkxR0gGXAkFVX3lxTE11aE82NVJDdkhfOFlFNEJhQ2NlZk9lQ2F2N1NmNUx0UmlJWnlxQmZtWDF2S19TZHZFemJGeWlKVFJaX2NUUWVGSHRlSl90emcyRXFvckNiZndYSk9uWXVTdnA2akJPYTREWDFLOFpTUGZMak44eHU1NkVFMHpHNFpJdG5KV09iR3pwWW9FZnBfX2xvZ0xOVEJhSzRjWXVZNXdzSlR3aGd4N3drRWNTTjFsVF9nMlAwSnVlbVNrWmQ2Z0dzU2hZbnNRRGM3d1hpNGtROGlmcXdqZlFGVU5GUkVpUzZBTXhjNGJOVzlZZ0ZucmMyZERpLUhTTXdYcnVUZDhuZWhhaGdsX0JWWUYzaHZLcDdJMjA3dw?oc=5",
       "date": "2026-12-24",
@@ -138,6 +668,26 @@
       "source": "NTVNews.id",
       "media_type": "Homeless Media / Alternatif",
       "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "UI dan Universitas Tiongkok Rintis Pendirian Institut Pendidikan Insinyur di Indonesia - Metronesia",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVVJzbnFUQVZnQ0lRYW8xdjl3cDB2WW81ZERIVnNtT3dVVkdBU0F3MHFBZTBJd2xrdnVHZ1ZIOFZFZUREalZSc0dZQi1yRXFlUnlTNk90dmtvMmxzY2VBXzd6UXZ6NlJQMHk4djhFaUN6XzRiNFowYjFRRGlUQ3NSLXBWcXpUaVEwYjJvblVxVW1XcldsNnR1aTNEVWFzWVZCYzVpdWhJcFpyd1lNeFI3ZThFTER4NFRmczNzell3MkpHd1c5WEh1NEpzSkNtZ9IB0wFBVV95cUxOUTBqbUx6eUJ4cTY5dkYxMy16VzY2dzVwOXB4Ym9RV2xKeUpFc193UXNqNVR1ZkJ3RWkxbGFpSS1tZDhYMFE2YjFSWWtGclFLcGJSSEJOVTVlSE1DYllTYjdid2NoOENlY3dhdHgtRzA5ZmpWUUdobWtyRkJKeUw5ZjZweHVjWlkzV2YzaWpwRVhRR0hBcXpNd2VvVk50T0lNYnhhdk9fSTNhdHJSQ3R0dmpMQkZSbFhOSGY4aVpuMU1rVGtDUjFZQkFVZENELXNVQUVN?oc=5",
+      "date": "2026-12-24",
+      "month": 12,
+      "source": "Metronesia",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Internasional",
+      "reviewed": false
+    },
+    {
+      "title": "Universitas Indonesia Raih Juara Umum Kompetisi IT Joints 2023 - kumparan.com",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbVVwS095TFIyTUpGbWdxMllzNVM5d3BiWjRPcVpzYzJ4TUg0cllEZzE4WXBuSlBMMWhOczFaSWlMWlBSUUJWTUJHYjdRZG1PWXJWelg0VEg3di1VYTRWa2dlM0hHLTZCTzdDNEYxUWJQQTZjZVJxRVBTcTQtQWR3MnRkVjYwR3czelU0ZzNHZ3BhT3RtS2Y3dm1ydHlMRXI3NURyTjEyV2Zra3lMdFFlbEtjMHBKd9IBvgFBVV95cUxPT3FrOE5zYUpRS3ZrRHV3QzBrdWJTQzM1bU4xX0ViUnBBRkZrUkhrQjBsbEU5dDNDZ2NXSmxIdUtEZDYwNFU1R05ESmNwcnJTTUd5WUU1QWhCVmYybU9YX0JLTDZFUlJmam1vamdoc3IzRmpGRzZaZ0o2eXNFTW42blVQM3ItekpDbzBYSlVwY2MtalVmWGNNZ0pMZFlNcGs4QXB2T3VuNjNwMXBpWE8tSmxUTkVvekdkYl9YYzJn?oc=5",
+      "date": "2026-12-24",
+      "month": 12,
+      "source": "Kumparan.com",
+      "media_type": "Media Berita Utama",
+      "category": "Prestasi",
       "reviewed": false
     },
     {
@@ -328,6 +878,26 @@
       "source": "NNC Netralnews",
       "media_type": "Homeless Media / Alternatif",
       "category": "Rumah Sakit UI",
+      "reviewed": false
+    },
+    {
+      "title": "Coway Indonesia dan SPPB UI Jalin Kemitraan, Dirikan Laboratorium Kualitas Air di Jakarta",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWUN0Z1d6M2x3X0lzWUNvX2ZOZWtKZDdKUmhzbzB2OHJOYzFIVGJrSmlBZC0tb1hZblJvM1dfaDVoY0hyWGVzOW5MWG5LSUVkVWo5N1lBekY4MUwwenJYYVZaWWRqWmNJcmdkU3hYSU9wemhHbEVWWTFXQ1dLQ0w3RGVOZkJhUFhWMXp0eFRsYnp2N1VSOEo4U3ljbjVsdVA0N05JREpMWHluaDItQ1B3elc3R3JqazlmMW4xSkFseWJjZw?oc=5",
+      "date": "2026-12-23",
+      "month": 12,
+      "source": "Bogor-today.com",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "Ini Sosok Pendiri Fakultas Ekonomi UI, Ternyata Lulusan Ahli Hukum Lulusan Leiden",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcHdHQUFVMWs2VVo2V01fdHl6ZHJFU0dJUlJSR2tUVV9wVjRrU1A2OHFsZVVhQzNfU3hDX05aVXVWdzVVV3NhemR0VnBOd0JhdWprdkVNMW9oRkxVZDB5VlBMZ1psNjd6c25kQWFHb1JPekpvdDBtM3VzS1NHNlFqYXdZS3Ixcm5IMlg4MWRzUkxyZDdlNjgtX2RtZFpIU1ZqUFp5YVBOS0hiamtzS3hMUEtyUDIyR2l1dHZTWGlvR2tqSEFuOGZUSUNwS0RUei1XZ0cxLUVnWdIB3AFBVV95cUxPSTlmWjc4RW9EN2JqajltWHJSalpXX3p6X3pKLUU2UFFGNkZtZjBmcUlIZFlqNnNZTHVNejJ6WGlISENKaEFIRlhoUS11VWFfbUJ1aGlCRnZNSkotajhveEQ4UGtta29sTjExZkcyTnhjdUVGdHVPcFdzeGM0Z0lfMnF4RHBPREdpSER6OUx2Q3psWk1CdXE5X2hqczZsb1h2enpoWEFjamR0Ukk3QWhuUk9KZW94YkRGaHo2TmVSTW8xSGhEQ2ZvUXBRb2d5cFlzZ3BfWDZMODhwOHNJ?oc=5",
+      "date": "2026-12-23",
+      "month": 12,
+      "source": "Haibunda",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Akademik",
       "reviewed": false
     },
     {
@@ -881,6 +1451,26 @@
       "reviewed": false
     },
     {
+      "title": "BELL10 UI-ITB Raih Emas Paris, Harapan Baru Terapi Depresi",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNTlNYbklvd2pkeTV1MmFYX0Q1N3RmMUI0MnJWUTlvdFhndWE5UkJiWTBRZTRlSVctUzcwalZLMllnQVJkREhNeGpEcFpGZTg3UDZSMEpvbFEtd0gySHhlMmtBOXQyTnVNTUFkQlF3OEs1MjJfaFZUaDlGRktfZFJiRmd0d0VDOEctakVwTkg0V3puNlV3Si1PM0N5MU43LVptc0p5b2xFeDRfQQ?oc=5",
+      "date": "2026-12-18",
+      "month": 12,
+      "source": "Rmol.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "Daftar 10 Prodi Terketat UI di SNBP Lengkap dengan Biaya Kuliah, Catat!",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTjBpMFE4TVZUckdUa3ltc2NZcU84cGJxRThjU2pxQmNSYUQwR1ZCbHBDU1NwYW4yQ09Xdi1zSmxOcnljMFpzc1QtTDJfcjJ1OEJEUUk2UjZHSGhGd3dvdk1QRGY3MDlEV3o3YXYyVDZIbjRKUV9QRVItWlZqTGxBcTIzQlBqQV9uZzF2VEZaNTRNcmF3VkNfX2dneW5EUmptREU5VU53dFZPaHpGRVNncHVuLWFCSEJ0T1Azb2w0b9IBxAFBVV95cUxPaXVlV3ZKUVlzM1RuSjNkQWpvMmxadEhEcHNMVTkwdElCc1lhMVBqS3lCamRVekFCU25zUFhMcElWXzdqQWRxc1RpVUxJUGRMTWR3Y20xYXR3aHc4b1kxRV9qWlhXQ3JtWXFMUTAtNElqdGZaZXJMZUFMU1pBQTRTSlVNZGVmLTFZeEtxOW5uQnVnbERWSjZIMmdOLUdjSWcwajZ4UGpUQ2tzNFlxTFZtSktGZ2tMUDRMSklxeDN1dk44aWFP?oc=5",
+      "date": "2026-12-18",
+      "month": 12,
+      "source": "detikcom",
+      "media_type": "Media Berita Utama",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
       "title": "Bangun Budaya Hidup Sehat, FISIP UI Hadirkan Edukasi Kesehatan",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVzdmS181MXUtd1JBWllVN3NMUHZXWHZrSDBLN040SHp3c1lqMVhOV3EzeG4tdUVlT1RvUjdsNFl4dFU5N3M5TVNFV1ZLbGliS2dJTGxhQzZERDQyWXllVnh2MWpTSTdkbTFzMGppUzMtZk5wMGdvYnR2Y1U5OEpKcm1JZmQ1Q3ZxcjdLRDV3?oc=5",
       "date": "2026-12-17",
@@ -1138,6 +1728,16 @@
       "source": "inijabar.com",
       "media_type": "Homeless Media / Alternatif",
       "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "Riset FEB UI Sebut KTR Masuk Peringkat 13 Prioritas Kesehatan Daerah, Anggaran Cuma untuk Brosur dan Stiker",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQZDhnS24wTnZaeXNJdEQyMzBxd3g0WC1zNmMxQ0RhNnh1RTlGb1hTWWxBX1VGV2VRZ0tWQk1sNVU2MTZWM214NUwycXpqUDBhbUxhRDB3N3NETjduZHotcWJVUnozTFdqVkFmUU1RQkZnUnVYNV9NQlVBa0VtaGhLRzlBX2dZTlAxUUd0WFFib2MzNmtzUkhaUzBUWnNyVVNVcm5QSkZVaTRMRmd0MDNnV0ZnVzdoOFFmaW9RR1dabHJjTC14R2g2RXZXVFlTRHluYzd2emtsbGs2YUNZbnRJMlhhRjExUQ?oc=5",
+      "date": "2026-12-17",
+      "month": 12,
+      "source": "AyoJakarta.com",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Riset",
       "reviewed": false
     },
     {
@@ -1811,6 +2411,26 @@
       "reviewed": false
     },
     {
+      "title": "FISIP UI Dorong Mahasiswa Kembangkan Gagasan Kreatif dan Inovatif melalui Program Kreativitas Mahasiswa",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPY3NMZWhJYWlYR2VUZTB4STJMektZbzQ5UThKU21zbjhyUkt1R1gzQXFNQTN5cjRJcUtPQ0xWZ19SVHJodUVhb2g4MnNjYjFPcWl3alNsUVRiMTl4MDItdHN6Sk90TFRueFBxbFktMERucXNwS05UcEVFVGc4cjN4X1NyOWlQbmsyMEZJQ05XZGlPSUtQSFRmbzhrOENlZkV3NFlTSnM4alRCNHVCNHc3UkpzZVBlOHRvdGVqMTItcWZyN1pzc3c?oc=5",
+      "date": "2026-12-15",
+      "month": 12,
+      "source": "Fakultas Ilmu Sosial dan Ilmu Politik – Universitas Indonesia",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Mahasiswa",
+      "reviewed": false
+    },
+    {
+      "title": "Tandai 25 Tahun Perjalanan, Bedah Kampus Universitas Indonesia (BKUI) 2026 Siap Digelar di Balairung UI pada 19–20 Desember",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQWGU3bVhtUUkxSEJES1BBQlU0bGpnWXB1MlphUlBRN1RfeGVSVFF4TktyeXNrUENwd0RPV1cyN1dfMjE1eFNob3Q4OWJmZXVTMml3V1dHbXRFQl9JTHdmMnFvQ3RBUkVzNGpLSnJyV0VhcnphNC1Ga0hCTS1rWnZaMnBlbXJwZDR4TTBKbDdQb2hwWm9vMWZkdFNQWkpmRVN4RjBZQWFkaUQ1R1M2aWd2cWxwdTBsVHB1VXpUaDI2aHo3SFZKUHRCZktLWm9sM3BTaTdyaWpraEIwTjdxOW9xZjcwNmNKVUpl?oc=5",
+      "date": "2026-12-15",
+      "month": 12,
+      "source": "Telusur.co.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kehidupan Kampus",
+      "reviewed": false
+    },
+    {
       "title": "Lebih dari sekadar video pemenang, tiga suara muda Indonesia untuk transisi energi yang berkeadilan",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdG1fOUx6eTVzMHRIZFcyR2lMd0M2aGJOMnR1QzJkeUg2U0ZmVW9DdjMtd3Y5MzhPSWRvLXYtOFlNemtUWkU2dzE2SXF3Xzl1QmRVeVlXN1c4SlRQRzhGUmhIVUViZkFVTHhfSFRCdlFMSzA1RDFXX0xTcmZoT1B0eEZGSVZaR3pOWm43LUJCLS1tam9WNnZNenNMMWpTR3J5dXdfUXNYV3FoeHl4NnB6UG56Zks?oc=5",
       "date": "2026-12-14",
@@ -1928,6 +2548,26 @@
       "source": "MOST 1058",
       "media_type": "Homeless Media / Alternatif",
       "category": "Mahasiswa",
+      "reviewed": false
+    },
+    {
+      "title": "UI dan KITECH Perkuat Kolaborasi Riset Biomedis melalui Forum Asia Tech-Bridge 2.0",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcF9vTi1XX3l1Z2tTRjNGeUFST3pMVEJ2QUlOZWR3eEhLMFZZeGFrMm5oOEJIMFlacHlkT3BEaGhiZGE4bXdjclpVeHFSNWMzZnVYaEFWcFdJbTZKUWppZUpYb1hIOXFKZWNKTjlfTXg2WFB4VjdZNU4zSlRMYjdsZEg3UzUyX0pZLVd0UE9sNEg2Q0tONHQyLVJSQnZ0cWJzdGVsZnBIb1FNZVpyRHFxaQ?oc=5",
+      "date": "2026-12-14",
+      "month": 12,
+      "source": "Universitas Indonesia",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Riset",
+      "reviewed": false
+    },
+    {
+      "title": "FIA Universitas Indonesia Buka Lowongan Kerja Terbaru, Simak Syarat, Posisi dan Link Pendaftarannya Segera",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPaDRrMDhEQUg4SllSQllUX1NRYk9PZWhLUGRnczA0bVZQWktqbDQwcm5BV2xmWUZwWHR2NWJ5SHFyWGFtNEJkZUpSVF8zdGt4YXFTU0JuMmx5VVJGVWdBNmVNWEZpYXZMbHNTV3pNQkZ0bmRKUzdRUFVlNDczT0Y3TFd5a3FraVRxTU1iZ3JMeXZzRHRuVlNIWnlfUVFoN2ZVT3Y0RlRBWTV6STBWOTF1Q1MxZUswNW5TUHd1dW1STndzR2NfZmEtWFFta2pwVFA4MzVBTW5ELXdSNGdfQ05WbXhEVG1aWEJOSDZSVmtlVlAtZ3FRTG9Sb2VxeWp3SUxw?oc=5",
+      "date": "2026-12-14",
+      "month": 12,
+      "source": "Portal Magetan",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kehidupan Kampus",
       "reviewed": false
     },
     {
@@ -2258,6 +2898,16 @@
       "source": "ANTARA News Megapolitan",
       "media_type": "Media Berita Utama",
       "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "UI Perkuat 35 Kader Kesehatan dan UMKM Desa Silawan",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPdHhuN0EwS3NsRFg4bVJBdUV3VkhVXzA4c295MVA4TTE4QTZhYW92TlZiTW9RbE16eDFFNE9KSTZxclo3elVyRHUtaEotak5KZFBQLWR6b0x2R0dpQkZhUlpPaDFScE1ieTdBMGVwWkNzTmVUckd5R0JOTDk0b3ZTVmJLa9IBhgFBVV95cUxPaEgtSGN6SDZDQUNNdm9MNm1rYldocDluM0h3Wm1qU042bk94a2NhNnZ5Y1hiNnJmTmhIVHRkX3pTZW5VT2pHcm5lOVJfdnVranpvbTdZQXZQZ2paeUNDd1ZFb0RUSnRDWGw4dEI3MVU5R2ZtM2d1cndNRm85UlprYVY0X1lwdw?oc=5",
+      "date": "2026-12-12",
+      "month": 12,
+      "source": "JPNN.com",
+      "media_type": "Media Berita Utama",
+      "category": "Pengabdian Masyarakat",
       "reviewed": false
     },
     {
@@ -3111,6 +3761,16 @@
       "reviewed": false
     },
     {
+      "title": "LPER Hadir Pada Bedah Buku \"Pariwisata Berbasis Budaya\" di Universitas Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaDVHdUs5bUJOME40MjBhaTYtbE5DWWFkNmREZlBLZmRELXptODl2dU5XRzVIV3Z3MXZCVHJrQnQ2M3I1QnVPUVAwbDdKZVcwdEVIMGZRaDMwWlFUX09hWXhQdnQyS1ZfQzVSRDJFX3J5RzBTcHFfZVRCb2hESW1QRVRiUmp2bHBfTDUzN1A3YXkwYXBnNUNrRzg3dTc2V0dYMUxZOU5DMURzOHZGZ19zVVlvWVk?oc=5",
+      "date": "2026-12-04",
+      "month": 12,
+      "source": "Indonews",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
       "title": "Kajian UI Perkirakan Karhutla Rugikan RI Rp440,45 T",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHlDMjVvRUhyYk5VRUFXUjhNMTliT3l0cnZlZzVCUUs5Z1RrRUd4U0RGNndpNzBfdS04d3pubVk0TUhZRWMybjg1MWVKdjV5cUNmYnBuZXpjLVVWVUdMeWhGU0tZRUlFS1lVT0EtblRBUUhVbVJzREtkNWJiOWJWdF9OZXliZWJyank5anByTl90cXluU3FlX2o3T0Jidk5rT0FPMnc4UDQ0TWxXbVA5NVp2WdIBuAFBVV95cUxNa2dZTnN5RzhobEladjBaOTZ1NjBISlhFRnpMM1lPVG95ZDNUSHYtNW5USzU3RXlnWG9NRkEtcDZfbnQ0S1p0ZE9rUDdHMEZvQmJZWXpraGZUMGxFVmdtZGVOUzRnZjVZTVlGOUxIeFd5dlNyOHY5YjZLQ1BDaUp3amlYRjRsNVR3TktEM1E2T05PLTlhYjcyWlhWRnBSdkY3TC1mRUxsYWRGanNfNURuX2FYSGdfX1Yx?oc=5",
       "date": "2026-12-03",
@@ -3198,6 +3858,26 @@
       "source": "Wartakotalive.com",
       "media_type": "Homeless Media / Alternatif",
       "category": "Kehidupan Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "Dekan FK UI: Periset Indonesia Tak Kalah, Kolaborasi Internasional Jadi Kunci Penguatan Riset",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQdVlaQm5BMXZSRXR4cW5Zc3J2OVZoOWlLVFVCaDFoU0FlXzRIdXEtS1JJeC1fdGJjOVg5NndLbHZRXzJNeFVtU1B3ZEdEeGVSaHRRRUQzRFpkS1JTMGcxalV4WVdNejZpNm80T2FMUlprdW9kOVYyNkpLWGZiNXBTNW9aMlZTa3JUcUhhU2xla0RtU1dMM0FfMEVPSjcwbXcyRDlxUl9lb2tndnFrN1FQSUxSbmhvMHhjSFBKTGhnM3h4VDdDbWc?oc=5",
+      "date": "2026-12-03",
+      "month": 12,
+      "source": "baliportalnews",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Riset Berdampak Tinggi",
+      "reviewed": false
+    },
+    {
+      "title": "Taruna Ikrar Gas Kolaborasi Kesehatan Indonesia-Australia, FKUI Gandeng Icon Cancer Centre di GHPRS Bali",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQb2VKeW9IcXpxV3NhMUJOZE5XdEV6NUZQOVhhZkNkdFUxUkFtR0tuT1NycW5kRDJ4T1lrb3NSZHgtU1o4NWpHbjNwdVIzbG9ybm5EbXBqblh6TkloazZhSGExOHdGSWpSQUk2dThGQi01dllBbklLWmpDUjYwSl9uMDBWV1U1MlhmV2hUdkJhSGFiM1AyVXlUUlZ0TUFSbmJ5cTdLRjRVc3Zual9VcTBmdVVCWW8yX3pKNUVfdk9FNWF0N3MzZUE0ZXpXUFN5UFJ5R01ydzZSRVZvUQ?oc=5",
+      "date": "2026-12-03",
+      "month": 12,
+      "source": "Menit Indonesia",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Internasional",
       "reviewed": false
     },
     {
@@ -3291,6 +3971,16 @@
       "reviewed": false
     },
     {
+      "title": "UI Buka Kursus Online Gratis untuk Umum, Ada Materi Bisnis-Kedokteran Gigi",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRWdDeTROVjhCeHRoM0pUM1NWenZsMklIWUFiNmxWSEtpY1FMSVFJWU5VS282NGdDVmgzeTl6amJxWU5NZmVWZGhZaFRLR2JVTHVYSDZvMWhOVEhIMG15bWtKQ2wwTWgyTjltOGFTSmNJTjJIenN5ZFNOaV93OTUxZ1MzZjM1dE9YbjNyRnFJN2FVUzUtd0VVZFk3bVdURlJTbWFQOGc5Y1ExakpfWTI5aHhPMEdKOFZMWDZoa01zSjI0YXkz0gHKAUFVX3lxTE96aGM0RF9xYXFmN2d1UktTTTR3bkJKOWpJdzN5WXpiVGdwQXhXcnRJYzhkZ0E2bTBjSklhdjJHOTF6OExCc2JNSzdfa2s2MnpsUGFqT3FSSHBJSzN4X18yaXpoRWVyTExWV2sxWF9meVNMTURFaXJFMmZjOTJtbUpnZzNiN0QwcTQzbzZQWDI5ODBIUkktVXBmVVExdU1BTC0yNUhRV0t2QXh4ZUg4ekphY3BDaUh3N2VldDAyUmtvRG5HWEt5TUhmVmc?oc=5",
+      "date": "2026-12-02",
+      "month": 12,
+      "source": "detikcom",
+      "media_type": "Media Berita Utama",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
       "title": "MS GLOW Gelar Glow to Campus di Universitas Indonesia, Ajak Generasi Z Bangun Kepercayaan Diri dan Kembangkan Potensi - Suara Merdeka Jakarta",
       "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPRDgwR1U3NjVQaUFQTzAyLVlfdEhwNE02VlNzQlQwNkpwbUQyanVFRmZJeWZtQlpkVEhnLXhJa3pkTU9EblhyRURoMXRXdjRlcS00WGx5bkotemJiV1djQWRLc3REeFc5TDBqYlNOOWsyNm9Za3NWajBHRUtnSzBzNmRVWnpDTHhrd3VmY19TMnc5LTE5b0twZzNaVWp4eTBMbmJ0U2V6eXJrMFRBUjhEZU1zUTBuQW00djBlY1RlYy1SV3AzaGdjemUxOTdreUZnaUJsZnFSTEx5bWNZUGxXTEs0MEs1aDJuQV9OQ2M3NnR2QWRCZnRfc0UzakNjT3ozQ1HSAYcCQVVfeXFMT0tDbkRFRzZldXd1Ym5WRi1HSEJkelJtOWlzTXNISjIxMHdlT2Mya2ktelV4MFJMNDBQVWlGQ2NteHg0Mi1lMmJ2aTdFZGI4X3ZPb09ILTYwYUxjNWlNbkp5dUgzNnR4SEh6LThNcDUxdE41SGJiOE1PSlBIMU9RODF5NzJwclVSMVZlTXM0NHRBZnlGQndNOFh0WlBqS29IX0ttYjJzMnRPX0NoM19NTE53YVpYdHcxUFEwMlR5QkNGVkxBYk5TamdmM3ZqNmJNVFk2SDM4Z2NnaW96OHh0dlRoOFczc1lTR1ZDVTlXcE80Rl9GVVhLRlRlV19raVhRSTlkRy1EMVk?oc=5",
       "date": "2026-12-01",
@@ -3372,6 +4062,16 @@
       "date": "2026-12-01",
       "month": 12,
       "source": "unnes.ac.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "Daftar 20 Universitas Terbaik Indonesia Versi QS World University Rankings 2027, UI Peringkat Teratas Nasional",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNzFlWFFFaklveDY1aG92NW1zWHpsNmx0TGp5M1NTRjQ1cC1wUUl2ckJ4UnBhZmpJT3Y4c0tQSUNkTWgtQWFkQUxaREdXdmptZzlLQ2VpNlJnMF9QQ29UeWJBSVpNVV9rekdsZjVNRElvMHRxNF94ajVGOFZRclVfZjAtaTV2R0hpQ2lWVlJTRjQzdDdBZWhtUUp2WC0zVGNiYkRqNnZ6b0Z4b1Y1cUVwWFJzZkJmQ0NNR0tsRkt3clk1NmRzYUxGd25Zaw?oc=5",
+      "date": "2026-12-01",
+      "month": 12,
+      "source": "Inipasti",
       "media_type": "Homeless Media / Alternatif",
       "category": "Prestasi",
       "reviewed": false
@@ -3919,6 +4619,16 @@
       "reviewed": false
     },
     {
+      "title": "Karang Taruna Depok Digembleng di UI, Siap Bawa Solusi untuk Warga",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPV3d3MkZYQThIZ2JIc3lTY2t3cW1LaXJJNnJpSUtzRkFJQW1JdzRzYUJENmUyT0FFOWJrR19yamZ4emtvTDhHY3Q0azMzcTh1RzUtd3lndXJiU2ZxZE03ZkFwRHQyWjFGWWo2dk51QWJYUWZ3bzhFUmd3V0dKOXkwM2NDUVowTko5RFg0T1B1M09acTFxQ1JNbXlxMk5NbUtjb2cyMy15aTl6bVBocVpuR3lR?oc=5",
+      "date": "2026-11-25",
+      "month": 11,
+      "source": "Siaran Depok",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
       "title": "Empat Universitas Indonesia Tembus 100 Besar Peringkat Global 2027",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOM3p2RlJOS0I0T2xqZHZOVElCOWNCZU14ZnpxSnB6TG13TUZySHFmc05zQVp0TUQ3TDZoUzRhY0FGaEhic29CbklhQkFEQUl2SS02cXl4TjBONFFLamcwcm9ZWUtfbG5mdlNsUUVoaFo2WXBUX3hmTnVHUUNjbUlJdUtSODRVc25GSmVDY1ppYlhIaFBMOTlueXhMeF9saThGbHVpYVNVWXNQeHN3TUU0QmVXMGswLTlycHJUSmF0dWVFUC05VUpQd29aUdIB0AFBVV95cUxOYUcyYlpLQTdBc01lUy1FdDVSOFhYTXg2dVpqaUZqX2gyRmJXbGhFbkZjLWo3eHBfanAxQXBPdnF4dzZ2TDQ2Z2Y4OWJWd1laVUdSWk84NDQ2dUFXTFdXOWhhU2t2eDByR3JNS0tqYy1ROVNZOTdpMEgzbjJNUGhzNExGTGZvQkU2VGVNUC05dVQzd25LUnIwLXZsaWwyV1pGUGF3azVNTWhpOHk3ckxjZFF5bGNNVUdjOWRIOUVCNzRRNDNqQXFIS2JELVVCbGx5?oc=5",
       "date": "2026-11-24",
@@ -4095,6 +4805,16 @@
       "reviewed": false
     },
     {
+      "title": "Kerja Sama UI dan Jinan University Makin Erat, Ini Program yang Disiapkan",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdHBCRUhQVzFMc2dmTEhWd3l2TG1LTFZ0TjBxdXF2SzczWERHQVF6bmgzWE1jOXpvSkoyUTA1ZXhDUmZIOXppaGRLbVBpbDBIMGt1RG9BNm1TbWNPOGQxTlR4NHZKZF9hZXo3dnowQlg3czA4NFpfMmN0SUk0ZWpPMjBVZG5uQU1BYjRvbWRMOTVJMk54bjYwd3BONnhmM2gwWEw1d2Q0TVdWOEXSAbABQVVfeXFMT3dMSWlIeXhNQmZvX3hkSzV2eUZUeXQ0dXVneUdTYkxlQnFUYms1bGtqMkVXSzFiSFZFMUtJZWNEX000dFgxNl9NeDVnZkxLMk8zOF93NDU5eWJyUFkwY0kzSHdFVWRVT1JMQjg2Ql9FOExuaE9lcUJ1VUN0OGhtVk9Ra3B3WjdKU0JjU2xwQ0RjYWNmOC0yTXI1NmVUUVpHeVMweFhGTXBta1hWZGFZYjE?oc=5",
+      "date": "2026-11-23",
+      "month": 11,
+      "source": "VIVA Siap",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Internasional",
+      "reviewed": false
+    },
+    {
       "title": "Daisy Indira Yasmine Istri Siapa? Ini Profil Biodata Dosen UI: Suami, Anak Siapa, Pendidikan",
       "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQbXV2ZndHdWgwRTZsV0VuN3E2OW9FX2hxNUQ2T19iX3dmdTZiTjZnaTlqcm41dXZjMThDMkhSSjRoOEFaWS1sVzdnSGI0elhQQnJGMktHZ3FNdDJncWRGaGxVUTMyUzFvNWExYjNGb1psMGI4S0lleEFzUUcyTGxzemtVRXVyeS10SElBUDUwRHNjaExzU2pTRWRudnlNckpmbDRHZlhaLXppdWhWbGgtbjVZRDJ0RWZvdXBnWmxFOWlRVmNyU1RYOVJfeHdVa2tsb1hqUE5OMmljaElwYkh5dDZkNWhyeTF2RVdNTg?oc=5",
       "date": "2026-11-22",
@@ -4121,6 +4841,16 @@
       "source": "JurnalPost",
       "media_type": "Homeless Media / Alternatif",
       "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "FISIP UI Kembangkan Aplikasi Digital untuk Kenalkan ASEAN kepada Generasi Muda",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNM0JBczcyZWU1al9RRXhrQXV0VGhJT0tWNEFtajdfa1JHbG9JTUtiUW1yR3RDT2FfOTFfU0l5YWplTXp1T2lBVUJ4WXk5NHRDeGpaNlprS3NvWnVqY2FxN2duMHI4eDFvMkEzQU1DUVFnYkRRYVZKbExENGhPZEMtUVptRFlyQ2tHUFFxS0dFdkkwOXoxeUQzUHAyempIUU1FQ2RIUTJvVEl1WWlBdDBYMk9lRnY0a3MxTkJwWWl2cTFDUQ?oc=5",
+      "date": "2026-11-22",
+      "month": 11,
+      "source": "republika.co.id",
+      "media_type": "Media Berita Utama",
+      "category": "Transformasi Digital",
       "reviewed": false
     },
     {
@@ -4430,6 +5160,26 @@
       "reviewed": false
     },
     {
+      "title": "Foto : 10 Universitas Terbaik di Indonesia Versi QS WUR 2027: UI Ungguli UGM dan Unair",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTloUFJrSHhlSV9hZm9qNHY1aVBJdWsxbnhGUEJ1SmZFMFFsdUhJS1Ftc3M4WFZjNlFqSEtlV2xPMkt6YjU3cGJ6NGlacTVUVDdxYUxUTnlkVmtXTG9hclJXMDNZSGNZX2dyMmQydHVmT2F4bWk0NHFDLXpZQmtYNTh2RXM0ZDdhbmxsWFVZOVJrd0Z5V0lSY2xDUGVvUndVdm1GUktBbjVoZFZGcGlMUDJ1NEhvZzE0dk9mTi1sYWlSal9PM2c?oc=5",
+      "date": "2026-11-20",
+      "month": 11,
+      "source": "Kompas.com",
+      "media_type": "Media Berita Utama",
+      "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "Sejarah Hutan Kota UI di Tengah Isu Alih Fungsi Sekolah Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSVFJa1Ytdk9GOHhVX0xZU3BlcFkyeWNjaVBYaFRsa0o5REYzcG1HdjhoWTg3RFFPNnFZcjhpa2FDZ3RmS1JCdW1lMTN5NFVkLWNHd3lWb1VoTjlXNl9CUkRHcG5vY0t1STQ5aHpacE5pVjJMWS0ybG5pV1paWFU5NUhiMUJ3N0xmMVdmMVFKZDUyZ3BiRlFkcjYwaEZUc1FCSXhIOFlKZE4?oc=5",
+      "date": "2026-11-20",
+      "month": 11,
+      "source": "Good News From Indonesia",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Fasilitas Kampus",
+      "reviewed": false
+    },
+    {
       "title": "FISIP UI Gelar Kuliah Diplomasi Australia dan Indonesia Bahas Tantangan Global dan Stabilitas Kawasan",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNU0JsR1publJmQXBPdWp6cFpTbXgwUEY3d1A1Q2JHc0l4bjctcVpRLXpxVnFaZGpwdWN4WDByWEhxTnZnRmtCc3Yta1djbnJPM2paVjJBMkQ4YzBUVlJnMkQwUWNPUUZEZ0FZZlI3eC1yOFB5M3ZscmtXcUh4TUxOWTh1Y2hTV2gwalI2cFNEQU5MUzFpZG5jWmpab0FUalRERWJrdDJVUmJ4S1lJa3FaZFJYLUtXUDJkY09fc1MzWmx0cG8?oc=5",
       "date": "2026-11-19",
@@ -4695,6 +5445,16 @@
       "month": 11,
       "source": "Kompas.id",
       "media_type": "Media Berita Utama",
+      "category": "Kehidupan Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "Hutan Kota UI yang Mau Dibangun Sekolah Rakyat Ternyata Jadi Habitat Beragam Spesies Burung",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOTV9YQVUzRkplQzgwRUExaUR2ZGdWX3E2OWU4eUg2dEJiZmI3V0c0SlFyLWJYX3pYWVZ2anpSNTZtNHEzTUJvajBMcmRFMVRCc0RTUDJpemJ5M25sSmJZX3l3eUM0dlB6a3c0QWFMN3Y0R3JLejB3RU5neVRWV28zWm92Snk2ckVtaDgyNU9DZjNfOGdWOGplVkdYV1dGenMxb21BM2FVNzhaQXppNmllaXBjejZkdHNJU1A5WG9yejAzRTd6dEREemJqZ2ZCdVZTek9pbWxzN1FTYS1RcFdYOVh4bVU1S0djTzVsMQ?oc=5",
+      "date": "2026-11-18",
+      "month": 11,
+      "source": "Good News From Indonesia",
+      "media_type": "Homeless Media / Alternatif",
       "category": "Kehidupan Kampus",
       "reviewed": false
     },
@@ -5154,6 +5914,76 @@
       "reviewed": false
     },
     {
+      "title": "Petisi · SELAMATKAN HUTAN KOTA UI! - Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RcDA5R1QyTE9zY0NsM25MNDFNVmFwNnNJUEFoeDZKeFhrVTlPRkxldU9NTUZVWXo3dElIOEZmOFZzNXJna1hlNHgzOE5GUDRGOUowdkRjMzVXdV83Unc?oc=5",
+      "date": "2026-11-17",
+      "month": 11,
+      "source": "Change.org",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Fasilitas Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "8 Hektar Kawasan Hutan Kota UI Bakal Dibangun Sekolah Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPXy02QmJJbDNheU92WGlhUW1RRnI5Zm9PMlpYMThMYkFlTm1zTndYb1ZiMUh3aXVsRlJxR1BwUzdYaXNIYmRpdE55RlJLVWlQT1lZNDVRSThZS1JxZGFNc3ltYlZPVmdyUG9RanV4QTR1WTVEWmt2UFJfV0xmLUM1OGVDU05YNWQ0cEx0VUQ3WHlLUnIyRHJmZ0w4NmVpZU1kQlJBV0VNT21xTUZFcmVfQ3FxNA?oc=5",
+      "date": "2026-11-17",
+      "month": 11,
+      "source": "Bisnis.com",
+      "media_type": "Media Berita Utama",
+      "category": "Fasilitas Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "Pramono Tegaskan Hutan Kota UI Tak Boleh Dialihfungsikan",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWVFEVFRkemllaWJtZGoydWRrWWpCN2dicmpJYVMtUmVXaExoX3ktd01hdlJhZEhjUFdobUpGTG9YQXhpUHZxUzJicjF2RU9Ub0JUZlFOc184ZEJKblNod3lZZzMydWh0RGtWMTNYS0ZiclBXZk5sZnNkMDYzQXhza3k4Y3JGNXBzcWV5RlY0cER2QjF4NUZrQjg1RmJUT0xaTGRzdS04TlVEb1lhV0E?oc=5",
+      "date": "2026-11-17",
+      "month": 11,
+      "source": "Bisnis.com",
+      "media_type": "Media Berita Utama",
+      "category": "Fasilitas Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "UI: Lokasi Sekolah Rakyat Wewenang Pemerintah, Diusulkan Tak Masuk Hutan Kota",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMGU3dkVjQXBJeVduZHo3cU5SbmRQdkpqTWgxbWRVMXJlUy1DRDh2SEthVlRjdDBsMDlJNFBwQXM5N05FV2FRMG9WQkN2M2NOMDRpNmRSWEFaNkZGbzJUNGZGSWdoVmF0c1NBQjRWTmVab0Jjamw1V0h1a0dLOWxudXNKdjk0SDZHTmp3YXZvc29oRmVqalk4cGJvemZGdVZ3MXhIMy1HQmFnVklBVTBQNkJMOTJacTd1WFdpOENEa0tyQ0Rab3AzYnlXbHNkc0cxREs5U0lVeF9WZ9IB4AFBVV95cUxPNWZaQ1dHc0VHdFpwMmFZMXMwTEk2RUwyc1JtUTlIcDhsQnhkYXRMemFzQk5WLWNNYjlnSDNVSFdGcW53LXpxcS1HNzlGdWJYYTJMYk13cXIwNW5tdWxaLV9vOEJIV0FVUFVLU1RkS2JjSGdYWG5LWWtGQWl4Qy1mMmhySXluTDZZanNYcXZ6bi1pM3hwUXVDRkhkZnRocjI3M0FHdS1FTko4aE9RWGZZbndvdUFkUHdHYU90R2VVd0NwdUVzcHc1bGpqcV85Z1BxcDd0ZG9kS2d2Y0VCd2tHaQ?oc=5",
+      "date": "2026-11-17",
+      "month": 11,
+      "source": "Katadata.co.id",
+      "media_type": "Media Berita Utama",
+      "category": "Fasilitas Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "5 Fakta Hutan Kota UI Seluas 8 Hektare yang Disiapkan untuk Sekolah Rakyat",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONzBsc3gtQW05MllZbHVkQ2g1ck51dm5JcFJsOWlBY1JFTVV5WmNRODRtU0RWNk1mSlgtRjc5UTNxeE8tMmtBQ0gybUF0TEhMZzd6elV4aUpPTlpkSEdjaFQ2M0N1aU5SWkN3Rnlna1h0LWxYMEtia3pDdEZWRFJzeko1T0VMeVktY3lfVVR0M0hudFFaSWdCeXFRXzB2S3pDQ3R6VURrd285UE9sM2VkcA?oc=5",
+      "date": "2026-11-17",
+      "month": 11,
+      "source": "NTVNews.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Fasilitas Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "Kemensos dan Pemprov DKI Kolaborasi Bangun Sekolah Rakyat di Lahan UI Seluas 8 Hektare",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZ3hIY19zYUlJaVZmd1VFMFRaS24tbE9qVzVMUkxDRndQeU96V2tJSEtEcW0zazZqeWtYR2JGR1Z6T051LTdHTmxVcFNtUW9tZVJmUkVyWjJzMEhiXzJhYldwX3Y2NzhTYVNwUUpzdF8zd3dwTGF6a3ZhTUJwOTktdlJpYndJdlBaQnVyRkNYZHRUcmZWZDItWWNVZUhzU2E2aGZhVWRlTEZNVEpQVHhReEZtaW5PZWd6bEoxcGUxci1VanRRQmxPdzFHQ0dycHdwd0JzcVd0X2V3Zw?oc=5",
+      "date": "2026-11-17",
+      "month": 11,
+      "source": "Jawa Pos",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "Mahasiswa UI Kritik Rencana Pembangunan Sekolah Rakyat di Hutan Kota",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYVBkek1Vb1JrX2NwdkxIUXZ6UWlrcU9EUWpXSXBoUXdCTTdSbFpIUlRtbHl2MzE4bnJVWXRoV0cwSE1BLXdVVURhZUZERTFUbFdtRnJVN1dvRzVxOG5VTUFycG9sOXc3MERXRmVvM2NNR2h2S1NHbzh4WnFnOFUxS1p6aEE5VWZ2RklNb3RJZ0ozREVqRnF5cnUtYWNoUnRhSTNEYXd4ZEFyU0p3MEJRbW13?oc=5",
+      "date": "2026-11-17",
+      "month": 11,
+      "source": "BeritaSatu.com",
+      "media_type": "Media Berita Utama",
+      "category": "Mahasiswa",
+      "reviewed": false
+    },
+    {
       "title": "Gus Ipul: Sekolah Rakyat Akan Dibangun di dalam Kawasan Kampus Universitas Indonesia",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX3p4czFrZWkyeXZKUWVaVmJLc1JIaXplTWNaWjJVUktQVlNiWERDX0R0N1RUYW80VWFUZi1wUFpGbVpCcjZwalJCbk15S2w3UmFmQ3NhWVI3V1o0TWxRdXVTMWdGdE5rUXhSbm1Oc0dLUHo4TjBfeGRBLW1RS3RoNjJvOFFlMjE3ZFUyZXh4bXktWUZ1QUFwbUEybTJnNmhlSjZVYldoaFhPQ0Rhc09fTG5xVlZRRkotODZjMHh3RlFaTm9q?oc=5",
       "date": "2026-11-16",
@@ -5370,6 +6200,16 @@
       "reviewed": false
     },
     {
+      "title": "Bukan di Puncak Bogor, Spot Olahraga Paling Sejuk Ini Berada di Kampus UI Depok",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQOFhGQ2J5cEtwY213RFctWFBVdTNnYWV1Qnh0NmRwMUUzT28xSEZzOElFd25rbTdsVjZCT05oU3JIdk9hVEVwX0xsNmlpblZKUkkzWWlyeHh6cU5lS0lJTkhLNWQwbzFmTXY2MTlsYW5xaWxNTWljQnNFWkgtV1p6TXVFNTJuLXlIZHozRjFuV0ZvVmNOTXhmVVB0a2R0V1JKbXBScDlBenNNbnV5bS1sNHZzZURoblpDRXJVYUpVWTkyZw?oc=5",
+      "date": "2026-11-15",
+      "month": 11,
+      "source": "Wartakotalive.com",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Fasilitas Kampus",
+      "reviewed": false
+    },
+    {
       "title": "10 Universitas Terbaik di Indonesia Versi THE WUR 2027, Kampus Impianmu Termasuk? Cek Daftar Lengkapnya - disway.id",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxONnRJSjBBalExYkh0WkJqOGFhVFNwdVV2M0p1aG04NllQWER6ZVJkbnBnVWNlVXI3YUcxU1Z5bGNBUnFkMEJ5enRyei1zV1RDcnJzMVJIa0FlOHNzMnU5cWhjd2hPVVQ4LUJDNXdpc3pNT3dkTE01TDMxV1FPZlBRdDVKLWJnaHVUZ0dQcmxBcGJDQ0R1dDQ3Z2RpQzc1RXpNUzc2c2hzcFNJSktUQm1XZzlWQm9YbUw0V21fYl9aYjlDangxaXNBUTJTVdIBygFBVV95cUxNTzNMaFFfSm9MOGJtRkM5b3I2NWhPdkZYQjYyaGUwRG16MXVJamxZaVZUQmxZU2djNFM3Vmpid3lBWF9uNlR3VUtiUWlIbWNTV2pCcEdUdzFGdXd0ZlJ2V3BkX2xtMnNsVVI3U0U4aDRVd0FaRWNJQ1hEYmJwODNTalBTZWtWMDlMalhyRV9VeUIxUDZDTjRrd3ZUVjlVbG5kd3A4Q2F4MUJ2bTlfMm9OV1lDTGFsZV9taTh3Vm9FdW9ybmctYzF5Szh3?oc=5",
       "date": "2026-11-14",
@@ -5433,6 +6273,16 @@
       "source": "detikNews",
       "media_type": "Media Berita Utama",
       "category": "Prestasi"
+    },
+    {
+      "title": "UI Raih 12 Penghargaan Diktisaintek 2026, dari Tata Kelola hingga Prestasi Ilmuwan",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdVhxT2dDWEVvdjJ4Uk05UEhnRVl3YVpMTkp0OG5NLWFKbUhRMWUtVzBwZUFFbWd5Q1dsZE1BWUFrT3B1bklOZzVqWDZ4c2dxSW94V1I0TjlXcGpMN0dOd0lBMHpNYTBiRFA2N3dvZ2M3UkJIRGVlaGVrekY0RndteXpBUmlXX1lsNVNBUzVBV0dhYnpmaDBfUWFMQlY1N1dLcFU4WEtyN0N5ZTM3RmZqeEhYWE5HOFllZkJyTmNjblVQREZx?oc=5",
+      "date": "2026-11-13",
+      "month": 11,
+      "source": "Kompas.com",
+      "media_type": "Media Berita Utama",
+      "category": "Prestasi",
+      "reviewed": false
     },
     {
       "title": "Kado Manis MUI dan UI untuk Kesehatan Publik, Menanti Komitmen Pemerintah",
@@ -5550,6 +6400,16 @@
       "source": "Wartakotalive.com",
       "media_type": "Homeless Media / Alternatif",
       "category": "Mahasiswa"
+    },
+    {
+      "title": "Foto : Panja DPR Mulai Bahas RUU Pemilu, Undang Rektor UI, UGM, hingga Unpad",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNY09jcndncjNXMTdQRldHdWc5eFplQk9iQ241TkZ5emNyT25SZGtkcTFpYWdEaG5PT1ByOC1tYjRwWGRuVG9RaEh3S2t0OEo1WWYySFFMUXFZS1BNcG84ZUl2bnJGRzJVaHJwVHFWdTc0enNHdmZkcG5RVk5iOGpFRW8zTVdWOGFWdlU4UHhQV1J3bkx0UjNTWEg2SExSQjc3R1R0TEo5eUVjZUlrZDJxS3kwRkUtakMxTDZCZg?oc=5",
+      "date": "2026-11-11",
+      "month": 11,
+      "source": "Kompas.com",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
     },
     {
       "title": "UI Larang Total Vape dan Rokok di Kampus",
@@ -6393,6 +7253,16 @@
       "reviewed": false
     },
     {
+      "title": "Mahasiswa Vokasi UI Kunjungi DDTC, Kenali Culture dan Peluang Karier",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMWNVMGVZRC1RVEVVejdUUlk2LUZIZlBGZ2lWYXV6M0JUVElmOVpmb0pScE8xY0Z6eEdQNm5Ua3JXMXN2VkpYS2RtUUF6b0FoaWtvdFc3cTQ3ZFM5UFhnZUxQSFpFb3M4VVg5OTZmN0FWRzByempuRUR2Z251Wi1YcmlEVUoxLUJUekp1S3VyTGdSSmowdjVXOU11ZDB6QVl0dlJRZGZRR1ZVUFB4bjBFMUxJZWZ1VTg?oc=5",
+      "date": "2026-10-31",
+      "month": 10,
+      "source": "DDTCNews",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Mahasiswa",
+      "reviewed": false
+    },
+    {
       "title": "Pintu Keluar Kampus Arah Kelapa Dua Ditutup Imbas Perbaikan Jalan Flyover UI",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWkxRZnFPckdOeXYyWXRsQV9LN3Q1X1ZMVTVxLUhlRWVDdVBodWw3UERxWkd0bHFONkhSYzBzc29tMXNfNWN3OTJrb1pGRVhlQVNpTlFXSXVicnBlcUpyT25yZEpVaWhxRG1EX1d4VWIyRGlFYWpuZUlMdmdSeWx3bTkzLWtqSFVINnZqMUs5cUMxRDJORURKZ0xTaTAxc0lJd1d6dmU5ZDRZRjhXVWxiTGdKVUVpa3Y3V2RXZFdDUGJYdHlMNWU0?oc=5",
       "date": "2026-10-30",
@@ -6410,6 +7280,46 @@
       "source": "Kompas.com",
       "media_type": "Media Berita Utama",
       "category": "Akademik",
+      "reviewed": false
+    },
+    {
+      "title": "Soal Konser Andrea Bocelli, Guru Besar UI Bicara Dampak Ekonomi dan Sosial",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOeV9HR0lON0c5LWpLcVRvS1JOM0ZHMkRDZVFqTzlrbmFFd1JvS1FyWmpxQWFhUmR6aVB2eE9CZzc3RUY5QlZ4X1M1alBNcFFtTEkzcWgwaW5DWUtnUjRfZ29rWUxJNUhkMlV3ODJLMG1IaVY1LVJyNGFnNlYzYzZfZDE2Uy03NzZVMzc4WHh3V19OOWVYZlFwZWFDUlFMUnZQeW5pTGNYU0daenFTRU1QM3RxRdIBuAFBVV95cUxQdUYzUE95eFF2YzB6R1ZienpqNm5tZTVqbFR4MmRUa20tTUI0REp0amR1R3pra1JMaG1HXzhsaUU0WUFVRjFUTTBhQmlKYjdYUG9FM2t6c2JUZnc0TnhKZFpVaXFMa3V2Q2R0TVRLNWk3MTVyc0FtNHRuWXhMU045UTM1NWExTzFZSGE3dFN4bW5EaEpYdmttZkxyWHBDZGlBRndDUVA4eUhhN3lkWHlNTmFoSnUxMXdU?oc=5",
+      "date": "2026-10-30",
+      "month": 10,
+      "source": "detikNews",
+      "media_type": "Media Berita Utama",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
+      "title": "BNPB dan Universitas Indonesia Salurkan Bantuan Stimulan Pemulihan Sosial dan Lingkungan Pascabencana di Sukabumi",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeFNrV1J0cWVTaHlxaUllME81V2s1RjR6V28tanRxZ2NBTHBHQXlEUHBybGhLTXYyclhoRFhZUU5TMkxjQUhHTnZhVVRGQ01iT2FVUzMtZnFGMFBXR010Umt6THAwNmFVUEJJejAwS1UtYTBNVzFFaUJud0Q3Um85UkV1Q0kya3VkTG5YY0Y2cW50RjdLRl9lalRlZlBwR0t0RWlkOGJlY0E4YnhOWnBocWRQREZiNDZ6Rk9HTGtfcG5OM2NDTGNoRm1xdWZ5WGVNbUU3a2NLNks5bnM?oc=5",
+      "date": "2026-10-29",
+      "month": 10,
+      "source": "Badan Nasional Penanggulangan Bencana",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "Dari Ruang Kelas ke Kementerian, Mahasiswa Ilmu Politik FISIP UI Belajar Melihat Cara Kebijakan Dibentuk",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMllLUlctbmhSMFBKSnBpX0lyVDVxLUhIbmlQZlM0VkgwZlJORVYyeF90WkpjZnd0Vmg5Uy1fa2JpbUlyMWFaRkVzV0JwS3RnbDlLQ1JZNmhyOVE5Y01uUHVodmttajhpQ3ZSS0M3NGlYTXVFT3hqbXpxOEZfc3JaR3F2NW5qYjM2SUxoWnBMeEd4bGNYYVU5bFp3MkZZeDQxaGZRZjJiUnFHM29obURjZ3VmOXlteW9kWGJ2ZEZ3THdrd1BFOWc?oc=5",
+      "date": "2026-10-29",
+      "month": 10,
+      "source": "Fakultas Ilmu Sosial dan Ilmu Politik – Universitas Indonesia",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
+      "title": "Usai Pengakuan Profesor Jerman, Gubes UI Ungkap Namanya Juga Dicatut",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQX2lyRFFScHlpSUJ6ZFhfeF95R2ZHMWdmajZUTWRDcU9NYlR3X256UV9WRHpYWUF1dThLVk40Z3pONHJHSTEyUnAyTWcxVjVJUmNnb09XUVlGN0xlLWFYOHdTUk1MX3VLd1pFblV3NnNvck9UYUtfYTJlWm16bVhxakdYVGFJenNfOUJYTXA1bm05TWdGSXNFQ0RBSHM0WXRwLW5IampBNk5JYi1obC04R1VLN0t0UVlOU1hzONIBwgFBVV95cUxPY1lrSk9zV2c2c3ljVWE0cy02WVFsd1ZraFlSMDFJSXp4X1lSZklabEY1TWdwWnBUSEVoWV8zZXFPdGoxT2JDLWNWekViUFlFcHhqUjRmNzVjeXZPcWNsM3E0OTJRWE1jaHhnY1Q2OVFRNlRCalNibTdHWnV2QkswbzFGR1ZBanBwS0xlaC1iZkpBT1d0ZXBDdGNVVkptdmJmRktJWkdhb2FoYmhzc0ZoSG8zNDV5TnhucVg1ckFOVm1TUQ?oc=5",
+      "date": "2026-10-29",
+      "month": 10,
+      "source": "detikcom",
+      "media_type": "Media Berita Utama",
+      "category": "Peneliti",
       "reviewed": false
     },
     {
@@ -6549,6 +7459,26 @@
       "source": "beritanasionalupdate.com",
       "media_type": "Homeless Media / Alternatif",
       "category": "Kehidupan Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "ILUNI PPIM FEB UI Bakal Gelar Indonesia Management Summit 2026, Forum Dorong Daya Saing Nasional",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNcUxsQ1hxejBJQ244b0ZGY0Q2bTFjYm9ZY1RhSXl2eDNjR1hZR3dNZ005dHo4czIwUU9kY3htU2ZlRlk1NTdqRXVlNkVxZmRkRkM3cnpCRnpmNWJTZDk2ZmFCUEV5VVV6Ri1QOGRzNDExYnNGTE45b2p2blVSbnZUSWRsNVExcEFFbXRPUG5UcVV2RDFWbUlpUWR1TldTeDZCeXhWZEM0OEhEdEpzYUlCTVRxZk1Lb1JYc0Rpd3lwNkRGMVEzTUtwMmVSd1RjY2JEYW96cDRiV2xGcUhQU0tEbQ?oc=5",
+      "date": "2026-10-28",
+      "month": 10,
+      "source": "Kabar24",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "Mahasiswa PNJ, UP, dan UI Saling Dorong dengan Aparat, Barikade Polisi-TNI Halangi Jalan ke Bundaran HI",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOdVk5OXRGczF3My0taDY1SUVMdVdTcnd4Z1dHMXczR3hMelNLV1p1Y2lXbTZITDE0YmwyTVRwOFNFQlUzVHhvcU1nWHhEVUFVMndXM1FzY0daUXBGYVB6OVZNSkVmQ2M4UmJJWHRSVFA3X0JxdU5QcVdjTE44SUhjcF96emlYZF9aSV94M1NLY1pvZ3Nob1lSX2xBLVg0NDJmLWNVMkxTWlRzUWF5LXV4Z0dqNUY1WWprMVJYajNzTHZnZ2s4ckE?oc=5",
+      "date": "2026-10-28",
+      "month": 10,
+      "source": "Kompas.com",
+      "media_type": "Media Berita Utama",
+      "category": "Mahasiswa",
       "reviewed": false
     },
     {
@@ -6707,6 +7637,16 @@
       "month": 10,
       "source": "Medcom.id",
       "media_type": "Homeless Media / Alternatif",
+      "category": "Mahasiswa",
+      "reviewed": false
+    },
+    {
+      "title": "UI dampingi mahasiswa korban penipuan berkedok aparat penegak hukum ke Polda",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOejFKQ2g4RzhQQ0JCZnpBVVRKQWw2Y18wa3RjaC1XYTZxYVdCZ1VpSDJsWXQ2NEFQVnpMVzZmRDVCY1hkVmRnN1c2S29UYkJoRzFBcnZCR3VBNlpyVUh4OEdWVnI0TWVkMXBqTWJic0prSlFuNlJPVmZPTDBQaHJNckRUTk83VjhJZl9MNE1CWExtS1E1dkpiME5rWEt0eXQzZGFGUXhFYlZ0RGxndDd1MHY5bXpyMFlOOVoyLThsSkZGZHPSAcgBQVVfeXFMTTdZYUJfX05fd2ZJMW9MbF9zZDBubFJaREFVR3dfMWc5NHJiV2NwME5IcUs3Si1PTVhSWlFkN1VHTGw3eW54anhYdk51RkdSbjVZVlZLSUtvZ1kwdWtqck5sVkFyQUExOW1KbklOR2lMWG9xVXJFSTk4WnR5enZhYlZCTjZHc0Y0T0ZQZ0J5TUFjOTBsY1Q2QmFKMDNMMmk3NjQxRkx1X3YwR3dKd1c2b2lBdXJyRk1vVDJHWHFZVmRYU0lkWVhDYTc?oc=5",
+      "date": "2026-10-27",
+      "month": 10,
+      "source": "ANTARA News Megapolitan",
+      "media_type": "Media Berita Utama",
       "category": "Mahasiswa",
       "reviewed": false
     },
@@ -7248,6 +8188,16 @@
       "category": "Rumah Sakit UI"
     },
     {
+      "title": "Rektor UI Pimpin Akademisi Indonesia Pelajari Inovasi Industri dan Teknologi Terbarukan Tiongkok",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQMVVpOEwycHMwNkNwRUc0VGZGcW8yVk0tT25wZ1lPLUliV1BhcmRoOGQ1T2FGeWZLekNRTDEzei1RR0R2aWVkcjlYZnpETzdIZ3VSX1pQUE1DZU00ZXQ5THdFY3lUQ2EwUEdQczVIc05YbUQxZjlOb1VhaUtoT1IwcXVrZ2tMMFNweHN6ekZuVU1QN1dlckR3YUo4clZ1WklSVEpwMlNCOTZINXF6eEgwUXdsYjd5NjlVUDJUN09mZzVZNnVGQ0pkZUgyNmo0X3pkckdqSjRuTDU?oc=5",
+      "date": "2026-10-16",
+      "month": 10,
+      "source": "Wartakotalive.com",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Internasional",
+      "reviewed": false
+    },
+    {
       "title": "Ketika Kepercayaan Publik Tergerus, Dosen Politik FISIP UI Soroti Tantangan Komunikasi Pemerintah",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWktMMEdEYU1vOHJNeUZPWXNhdmdHTUV6LTl2RENpamxFa1lxOURSSGM0SU9kanctbGM5VE5RTW5pNzlSTWZRNWdSam9HSWlwRFI1NWNNc3BtZDZjVEZHWktpZlFzWk9QcGZVNmx2V1RKWFh2aTVjYkVGbE9LdDMxSTJOOC13by1OWXVJMTVrbWhlV29vZ0ZWZl9YcG5Yd242NWtyYXRKSWIyYUJyOF9jTjR2R0FtZ1hoV08ySg?oc=5",
       "date": "2026-10-15",
@@ -7668,6 +8618,16 @@
       "source": "ANTARA News Papua Tengah",
       "media_type": "Media Berita Utama",
       "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "Akademisi UI Apresiasi Fondasi Baru Pembangunan Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSVBMZFZCclM0bHEzcHRhSEZwdU0tX2JhSjNwZGFUTEI0WEx0c3dIS1BsMC1Xck03eFNnX2pkSWludUh1eVBSSGNlRF83N3JPOGFpclg4QkxiQzc5Y3VTQS1zRVZxMHlYYWdBQmt1Q0JMREpNTXlWTlBlbWlxbjlZd0pxSUtCUTEtZUV2S0ctZllNU3FmQUVualdibUdCVUY1NzVwWFhQeDBFWmtXWXBMbjBzNHBoaWMxSUpMcnFLX1RpOUxnR0NCTA?oc=5",
+      "date": "2026-10-13",
+      "month": 10,
+      "source": "RM.ID",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Riset Berdampak Tinggi",
       "reviewed": false
     },
     {
@@ -9335,6 +10295,16 @@
       "reviewed": false
     },
     {
+      "title": "Kampus PTKIN Borong Penghargaan Kampus Hijau UI GreenMetric 2026",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOc0VCLTFBTEl1dmNsUjM3MHprSFJBaHdQTmd0UFB2d1pzLUxfdnZMbWxZOHE3aUhES2JEaEQ2RFQ5R3ZWM1M2TVl5N3JCQ0NTblpINFEtUE95YmZiVXgxdG5CMjdSZmstNmFscm10UFhRdXFUY2V3akY2S2ZHcVdzNWg1WTJzVWhESjRzQ3NKX3ZSWUk2bDQ1RGM3bzVPU2xYTWlLd0ZkTFZjbEM5bldSSEJUczUxakRBem5yNWNGcw?oc=5",
+      "date": "2026-09-18",
+      "month": 9,
+      "source": "Medcom.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kehidupan Kampus",
+      "reviewed": false
+    },
+    {
       "title": "Raja Muda Perlis Jadi Canselor UMAM, Tonggak Baru Universitas Indonesia Pertama di Luar Negeri",
       "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVlVYVlh4bzhBdzRLVzJ5Y25sMDRnYzlVbm14bE02ZHVyWEtrY291eG9aeG1NcER2WG9QelpURUExUGd6SHN5NXNHNVdWZVpadFRENnk0bzFHSXE5amNJY3ZOX2FZRUlIbjNMZmJjZUVleW03UWp3S0ZDeEFidEh3aW9ZenA4S2xjUW42bnp5SFVIdUMzY3RDRVVqRHY5OUVpT0U2cEQwN2gxdG9zT3NZTmVjSGJaZklkTmxpYXVMSkNPdVZESHpiZGRBTQ?oc=5",
       "date": "2026-09-17",
@@ -9493,6 +10463,16 @@
       "source": "detikcom",
       "media_type": "Media Berita Utama",
       "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "Belajar Kelola Keuangan Sejak Muda, AIA Silabus Hadir di Universitas Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxObEgwRThUTXRxT3lPcjVGdkhLN0pmQWd6T0Ixcldwa284NDJId2EwSS1qSktQNk9ZYllqT3FpblVLUU5OOE9YNUhPSjVqYjBlVks3NldWNzUtOG5od1g1VWMtRFBuaEpyUVFGUDhoU2tVVkhHVldwcW50Z2FJN2hUNUlFbVFFUndKNXExVXZ3MzIzV21kUEd6a1ZVVF9KbllMXzBfVkV1S1RRb3BtRDJGVlp6TFpXNWlIeWxz?oc=5",
+      "date": "2026-09-16",
+      "month": 9,
+      "source": "InvestorTrust",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
       "reviewed": false
     },
     {
@@ -9723,6 +10703,16 @@
       "source": "KalderaNews",
       "media_type": "Homeless Media / Alternatif",
       "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "Kolaborasi UNIQLO dan Universitas Indonesia Luncurkan Talent Development Program",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQakI0ZW5pUnZmODNzYm9kVWVKRGxIQngydi16VDY3QXZVQ29kUGhSaVNoWE9aMzhlNmk4S3JXRXBxWUtFZnUxMmFiWHJaS0MyZTd5QTBuMkQzY2UzZF9iV1RUYmYtelVsb3IwSEJ0ejJFeFVuRGE5TzJzbUt0X2pCd2N2eTNyVU5SZGpKUHBVSklBektPT3U0RFo2NG9pMVHSAaQBQVVfeXFMTnJKYnlnUkRXMllyTXVySlg1U0JWT3FhMzBMa0lPT3ZfTmx2WXIyMnliOE1wQXVwbWlrQzN4WGhubEdGZGE5YUR5MEk4SlpfakhnZktsNUl5UFZoRDBraU1tRHM2VnNmOFZudHZ0Q3ZXcFUzenBOTFRhSlhyNnVsRWx2SzUtZXVSMW80b1c3czkwWnA1Nkg2MDVSZ2U5SnR0eElQbVo?oc=5",
+      "date": "2026-09-11",
+      "month": 9,
+      "source": "Olenka",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
       "reviewed": false
     },
     {
@@ -10417,6 +11407,16 @@
       "reviewed": false
     },
     {
+      "title": "Mahasiswa UI, Gempa NTT, dan Etika Pengabdian Halaman 1",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQVjhKSF9veEZpazBnNXZmQWJXVW41VFpNc1NVOFRlaWpXeEZYNFlzc0hPN1VLektpNDktT3VsWHN3UlFjUkpKbEsweUkyaVNZazhsMldOSGM3U3FkNjdCZDBKNUx3MEpNN3FPajNFbnZja3ZpUmcyWGNBbzZQdWVVUVNSNDZvbFFtbmpGMlVTNkx2bm9peTBZWHRCWkI4YkZZWTl2cHBpN1R5VVRjMmdJ?oc=5",
+      "date": "2026-08-30",
+      "month": 8,
+      "source": "Kompasiana.com",
+      "media_type": "Media Berita Utama",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
       "title": "Alumni FEB UI-86 Gelar Seminar dan Beri Beasiswa kepada Mahasiswa",
       "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1lDZ3lUOGtaUVBvcTNUa3JWbEltYldBdFlXRVVYc1dHSWthal9HRDhvM2lpdW03ZlNKek5oNmVjbnpaeWhTeXN0RjlHRDl2VC1MMm9OV3hwU2hkdXUwNGxBcFNrSmlpY216SW5wLWd6b0tsYnhEY1daTTFFNW5YZVRRMVNlRFZ3YmZnSVJZazhSR1Nxb2htUGpiQ3lCV0duTG1PaGdYbUZyeEZ0NFE?oc=5",
       "date": "2026-08-29",
@@ -10469,6 +11469,16 @@
       "source": "Dataloka.id",
       "media_type": "Homeless Media / Alternatif",
       "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "Alumni FEB UI-86 Jembatani Kesenjangan Pendidikan dan Dunia Kerja",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPamdVaHI5S3BOc29OeGc4d3VRdnRKbmE3cW5ubFlyb1VGM3JlR1BCcTFYWmpCTTRVZ1FHLTItSFFyMFFqYUJ6T2k4LS10LUUwSVpvZDc3dXZLeW8wZjdJU1RWeFhJU1RvTjV0QVRncjBWem9SWVBwdk1QU3JNZG5ZZEFBZzZGWVV6ZWZEQ2toLThZZkRzNm1uemY5NVc0aVk4QjRoU1NXRFZNdw?oc=5",
+      "date": "2026-08-29",
+      "month": 8,
+      "source": "InvestorTrust",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
       "reviewed": false
     },
     {
@@ -10662,6 +11672,16 @@
       "source": "ANTARA News",
       "media_type": "Media Berita Utama",
       "category": "Internasionalisasi"
+    },
+    {
+      "title": "Puteri Anggota DPRD Labuhanbatu Raih Predikat Cumlaude Dari Fakultas Hukum UI Jakarta",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPaWpjOWdaZmhFYzFZYzZqbS1sU2NleFMwNXZuNXdBRXZVV3hwVnN3aWNwR2M4Y2xPVzZpOGVSX3dVdXNKMlpjYm10NnUzcFlSMFVDejhiMjV5NUp1dUZKbFNIeVB6elRRcWNkMjdrVEt3OUdtczZ4Q1NfQ3R5akduZElGQnA2MnBGZEFWOUYycjFLeG9fRHhlY2d5czNsYjUxbUtnYzJNLWdneUFaeUxfVjdfWUlUZUxleEhrSW9pMm42QjZPZnVXRXEyUmV6eHfSAc8BQVVfeXFMUFpQUndjdHRTQnljX19MNmJuTTRad0FWRnZWZm9ZLTc0MHROV2luY0NOWnVJVGZ2YldUanRWTXdkNS13RFBjWTQ2eTFFNTdpdWxrQjJiSlNrY2hSNGlqcThZYllIYUE1MjNpODFxNzdCWHkwamJ4X0dyNDJLaW9sb1AyS3ZUSkJLZlBIZFRPZXNXWGkwS0hBdi10VzU5WHowTGlBNVYyaTJ4TFM5Zl83ZXNLMHFuaGM5bXNvTVZMWE9sUHFLQ0J6MHlJd1FSenBF?oc=5",
+      "date": "2026-08-25",
+      "month": 8,
+      "source": "MataTelinga",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Mahasiswa",
+      "reviewed": false
     },
     {
       "title": "Universitas Indonesia Sapu Bersih Tiga Babak LCC Nasional IKPI 2026, Pemenang Ditentukan di Puncak HUT ke-61",
@@ -10966,6 +11986,26 @@
       "source": "Medcom.id",
       "media_type": "Homeless Media / Alternatif",
       "category": "Prestasi",
+      "reviewed": false
+    },
+    {
+      "title": "Pesan Rektor UI Kepada Wisudawan: Beri Solusi dan Manfaat Bagi Masyarakat",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQS3ozeTBVTzBtdkpQbGFad005U1BOSDRyalNhX0lKUTlWQ0JZQkpsYUdLMkppb1Jid092bjBRV1BuVjRJNWNCZkpJb3R3MmhRS1dESkdBTFBRR285OWdVWkNZeU42ZTVTS0xMOTRDNmF6LWp3UERxVEJFZkdabVNzN2phYVBsSzFRcTRqbVZOU0NmQ0hIbF93Y3dob2RpZ3h5YW1adkh4U1o?oc=5",
+      "date": "2026-08-21",
+      "month": 8,
+      "source": "NusantaraTV",
+      "media_type": "Media Berita Utama",
+      "category": "Kehidupan Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "Wapres Gibran Puji Aksi Mahasiswa UI Dampingi Anak-Anak Korban Gempa NTT",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZDNpdHg2NktlOEtNcTI1X0ZMYXRwc2ZqLUdwN1RUT1RvUVBfMFhkTFRqZkVkbG94Yy1hSnNtcDJ6b0VWRGJKbWF3RUNtZFRHaVhZcXRPdHQ0U2VuLVE2c2xvenkyVS1PYi1BNkpCSG9hd3RkdVdtZlFDcVRvUmtSbUhuSk9TcjdIMFcya3NMS2wwd3dZTGxDc2dzSUpCbnUwNXJIWTY3bjUxS0tLRExJSHozSQ?oc=5",
+      "date": "2026-08-21",
+      "month": 8,
+      "source": "InvestorTrust",
+      "media_type": "Media Berita Utama",
+      "category": "Mahasiswa",
       "reviewed": false
     },
     {
@@ -11429,6 +12469,16 @@
       "category": "Kehidupan Kampus"
     },
     {
+      "title": "Kabar Gembira dari Wali Kota Pematangsiantar: Paskibraka 2026 Lolos UI Bakal Dapat Beasiswa - Mitra News",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZDNJdG1BaTkwb2VJVF9OWkJpZ01MYlNUOGIxN0hhRGN3dkpMaXFiSENSOUVmNjN0b1hEaUFOTUVoRkVpQk1qY3dUMUJRQzNyV1B6N2VXNThidDAybzBBeHZWMzc5TkpKc2xDZTIyXzc3YTdTbEQxOUcwRzhxRVZGZlE0NUZtcnBnTU5FbVVQTkYxTTZGN3EzMFNNSXdaanJVVWtrMWhsYUxRM3hROFdUUm1rdUU3UnY4Vk4xalVZWWN1SkdNQmQ3WkZ3WW03NlFBeVdv0gHYAUFVX3lxTFA1VkFvcExoV3F5RnNpT1ROOXJqR3plMzR0cjFxMDlxZW03eER4QndlUFpGLXNMZ3I3cE5na1VwWGVQdEJPY2F2X1dqejVNX1F4SkhPNVBrWHFEQ2ZKc1BnVHdvLU9vNnRrQk91c3l5c254R3ZBUjI1eTN3YktsalhxQWdjcGZrUlpQbDZ5M3oyMS1NQmhBd0szSU5yQUUtbG8xLTY0YjR3MXZKNE5Yclo5QnJGSkFOd2NoMFlzdGVqYThEem14dUJSczNtdk1rcTVnQldncG0teg?oc=5",
+      "date": "2026-08-15",
+      "month": 8,
+      "source": "Mitra News",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Mahasiswa",
+      "reviewed": false
+    },
+    {
       "title": "12 Nomine Delegasi Indonesia Bersiap Ikuti Seleksi Internasional Program China–ASEAN 2026",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRHlKMXNTR2ZrOWtMZ2VGbW5fYU5QTFpVWjh3ay01UW1JOGJPWEZoMTZHQ0hkYVFacTlVZFZpYjVPVWZENkNpMVNycDNaVDg5YlJWc2N4RU9Bd0I5OVkxTF9jVk5ZZThSeDNHWUFkd0FlYlctX09acVhobkZLNC03ME5mbXpUZVJ0UE0zRGV1WlRUOVFwNmQtUVhvWV9talVid3pFUlpXMA?oc=5",
       "date": "2026-08-14",
@@ -11704,6 +12754,16 @@
       "category": "Riset"
     },
     {
+      "title": "Akademisi UI Kembangkan Sistem Peringatan Dini Gempabumi Berbasis Hybrid",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOQ0tKU2IxU1hxRXJPWVBNems3bEhVU1F2VG9HWWYxS21kd1J4dElxQ0tSOGdXb3hZeFJfTW44RE0zTjNZZmJocy1xWk9HYWdSa3dwLW1GYVBHV1N3TmlmUWEzQWh6UkhMbUQ4ZVFCM1dtXzRpaWszdWlZdDFxT2NPS09zV3NRTDZkdnl1VUlCTEFESldhbzUxa24wTGxtT1l2MkZTQWZ6MDJTTlVKQnFRZVNoY21DcThMeXFNWXc1aHg0VmZYckx3Y0JONA?oc=5",
+      "date": "2026-08-11",
+      "month": 8,
+      "source": "Pikiran Rakyat Koran",
+      "media_type": "Media Berita Utama",
+      "category": "Riset",
+      "reviewed": false
+    },
+    {
       "title": "Ulas Artikel Riset : Variasi Bahasa dalam Penilaian Terstandarisasi: Bukti dari Indonesia",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcXRtWXJEaHJYZTdTajdIbHFUT2ZYRGlETmlORk1sUFhaQUlhT29SMFB5TUU3WnN0V1lDTEFMbVZOUS1qNmVwSDZ5T3VyeFZrTE5zU3h3RTI1c1ZvX3dLb1UzdXYxdmU3ODNrdS1KMldfR2RJYml5eDVacDVxd2dwRmtaZmtRcjdjbWtpVzFuRVFZZWJ1d3RlYnhIbThPSDRZblIzM2o1d2NOVml3QnB5ZWJOMGI?oc=5",
       "date": "2026-08-10",
@@ -11767,6 +12827,16 @@
       "source": "Mojok.co",
       "media_type": "Homeless Media / Alternatif",
       "category": "Mahasiswa",
+      "reviewed": false
+    },
+    {
+      "title": "Diikuti 3.500 Peserta, BTN UI Green Marathon 2026 Sukses Padukan Olahraga dan Edukasi Lingkungan",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNMTFLLVM5LWg0dmhvUGJ0MVZ2aS12NzByb3J5LWs5OGkwUzdHSWdvTlhjZFRsMGN6ellnRlMxR0hUZ1BOZGFLRUtMNVJ5ZjhrUWFXVThTNnlpeWZYaWd2Q2RTdUF3b1RYdGpVVjhCS1dBazdPOG1mNWlvUHY4QmxyejdoVWlRVUdPZDVUQ2FlSjl4NUJJMFhscGEwWkJDNlhuMHhST2xfQkI1ek1CSkdZM0s1QXhSU1RqRzR2SS1ETzNxVldMbFFHQUoyUzhHUV9BYVdrQy1FcmsySVVJWFUxXzNfRXg4TExT?oc=5",
+      "date": "2026-08-10",
+      "month": 8,
+      "source": "Medcom.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kehidupan Kampus",
       "reviewed": false
     },
     {
@@ -12029,6 +13099,16 @@
       "source": "Newscorner.id",
       "media_type": "Homeless Media / Alternatif",
       "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "Kolaborasi UI–UPI Raih Pendanaan Inovasi, Kembangkan AMIGO Menuju Hilirisasi dan Komersialisasi",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbXVuXzBKdVNEVnZfM3J3QmQwME9xVGhvWTBJTk1ueFVvRkJzekIzanBUOWNCV2lGQm5WU1hYdVp0aW12VWFnX0pMcDJLQzVTaWhzM0NlRHI4OXBrUkYyczRJUFRxNWRmSzNsZTU5VjY0Q0hwRGhuVjlWWVFKMFRMQjF4ZXo4WXlsZUR1ZkFxSXV4b0Q0NnhVRnA3dE5HU3NCc1F3V1JGX0tCZTQxM2k0VkdRRFdtcEFw?oc=5",
+      "date": "2026-08-07",
+      "month": 8,
+      "source": "Universitas Pendidikan Indonesia",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Akademik",
       "reviewed": false
     },
     {
@@ -12883,6 +13963,16 @@
       "reviewed": false
     },
     {
+      "title": "UI Buka Rekrutmen Staf Direktorat Internasionalisasi Pendidikan, Simak Kualifikasinya!",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONjBhUmJBWGFVVG94dWZPYUJzTl9aTjJ2OTJxVEVFSGVROU85N1pMOUVqaW1YYnllSzV3OVZvTEttUFppN21WSkplYXVpMmlKMWJibnJyc0h0dmp1WFFaaFp0amMwUk0wRi1fMU5fUlBmREN3UlZsR2RFQ2otYXJ6SGtaZW96WFJYNTNoblFHMkV4dTNPQTAyMUhBSVhobnZ2NUpUb1Z0Z2pxQ25wZXhwUFEzWGdJbUVhVGRzX0pVR0s2V1HSAaoBQVVfeXFMT3RHbXpyMnBpdHhfSExWclJFcjdCTEl6ZTFINmtNSXBQckJuQ3d5eXgxSHFQWXNqVE95VUptUXNfbGpyVkNmUVBLU0RLcWR5djN5TDJCcXlsV1NLbnIyblQ3bVhLbjc1emd6d3BUZmlKMDQxRW1DNkhZN1pKTDR3MTF4NUFwSk5tbTlGRFdrR2I0a2Q2MDc4VU5EZkp5V0ROWkFBblFJbnRVWUE?oc=5",
+      "date": "2026-07-25",
+      "month": 7,
+      "source": "Ketik",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Internasionalisasi",
+      "reviewed": false
+    },
+    {
       "title": "Tim mahasiswa UI rancang bangunan tahan gempa di Amerika",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVXgzNGlUeDFNbnMtMVktNmpYb2MydU5FWE9NVWFZYzZMS0U3RHhvdWVyQzRMWkJrbXp3ZXdyUmt4eFVmcnkzZGZ5N0N1T19NZWltcVU1OUJYbmxoNlA4ejFfWlJXVDN3c0NIemRDU1JXT3JKY05SWXpVeDJNdXlVcmFadWJNMjVDV2tUUnFwRGFrZThsT0xwZkZiVDN6NmPSAaIBQVVfeXFMTnY4VlJNWk1xWEh2Yzk2T1N5UHEtSUVVRW1GS0hzZXVjazFvYWtjODhCU0kzWndNLXhxMFUteVZxUm9VWENmSldaRTJYc0lIMlBBN082b01EU0hLVlhSeDhuRXNNT19VVHFRUnhBZUtFZFFuSi1TWUlEazA0bnlMN3oxbTIwSURvRFNqb3Nva2k1SGo4VHByVHNFd0hqWUU2cl9n?oc=5",
       "date": "2026-07-24",
@@ -13129,6 +14219,26 @@
       "date": "2026-07-22",
       "month": 7,
       "source": "Humas Indonesia",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
+      "title": "UI dan UQ lahirkan 62 talenta global",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb01LSXE5cTl6bzFYbGJtblZtUjgxNUVySjEtR2RNY2JrMVRUdWk2RWNKbHVyVWg3Wi1PX1YwbzJ2SDdkbTYtUHllN0RIbUpVdHNHeXlrdUNPQ0tIN3B3UkFTd01kaGNISTdNX2NIUm9Ea1l4bzk0S1c1OFUxTmRWUGdxVWF1bnJ4NTBRZlBB0gGTAUFVX3lxTE5vMDFYZGxPU0t2WDNEeV9yNURqWU9YN284c3lrOU1vMnZkM3FKOWVkYWZEd2FoV1F0QXlRaVFqSGZSYVJPVnVZOW5PQWlMd041bE5sRFA4R2dJcFh2eWsxNUROMVBjeGxGal9TczRMd3B2bGJfNHVoVERyelVMWVctak9YZDlPTGFRN2UwRUx3MDRiNA?oc=5",
+      "date": "2026-07-22",
+      "month": 7,
+      "source": "ANTARA News Megapolitan",
+      "media_type": "Media Berita Utama",
+      "category": "Internasionalisasi",
+      "reviewed": false
+    },
+    {
+      "title": "Rektor UKI dan Pengamat Intelijen UI: Indonesia Perlu Regulasi Anti-Spionase Asing",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQakp3dklxNFh4ZkJEVHFaYVFGYUExWnVxcHBoMk14TFk2dWhOWW15SE5xWXpZRVlxLV9zZ3ZobF81THgtSHlyeHYtNXEtblN5a3daeVFEUWdJRWh4eVUwNm9HaEpnUlJTZHZUc25jU0p4QWt2dGJmU3pJSVktTHVMcWJqSXRKaGtCYnJINGllLTVxWGI1QmFmNXVhUl8tVDZDUjMxVEhKOXVqTGp0VG5CMFdaYUFlU210eUxiMVIzVDVYTm5UU0xjNQ?oc=5",
+      "date": "2026-07-22",
+      "month": 7,
+      "source": "PT Suara Dewata Media",
       "media_type": "Homeless Media / Alternatif",
       "category": "Akademik",
       "reviewed": false
@@ -14014,6 +15124,16 @@
       "source": "Inforadar.id",
       "media_type": "Homeless Media / Alternatif",
       "category": "Mahasiswa",
+      "reviewed": false
+    },
+    {
+      "title": "UI kolaborasi dengan Universiti Sains Malaysia kembangkan ekonomi biru",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSllDeksyVGIzSDdDWXhNRU8tUmpET3FqRWJEWUZHVEU2dzExWFhnVU5sWWpuTFRBVTNpNkZnQ25mT0xWTDYyYVlILVRocFlQVkI5a2VVX1VIV3ktYVExTXF2dlgxZzg4TVloOURUeE8wejNXSUwxNGt3MTM5TlVWdW93eEtiU1ZWRWxZaUNjNHRncUdGdDJfM2VtU3M3VXZnMWJVSXhRNHZLLTRKOHc?oc=5",
+      "date": "2026-07-08",
+      "month": 7,
+      "source": "ANTARA News",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Internasional",
       "reviewed": false
     },
     {
@@ -15084,6 +16204,16 @@
       "reviewed": false
     },
     {
+      "title": "Dua Keuchik Abdya Ikuti Program \"Kepala Desa Masuk Kampus\" Kemendagri di Universitas Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQME1WRzBMV1V5RXB2ZmNPTmVMckNlZmpRSUpsbXgybFFnWW1TNmVKVFFzVGV6c3VscHlBTnY1YmlnU3NobG1WQk9WZU9oMVlhYmdsbmhSQXA0YXA4eWFvVlRpTUFMUmhsbmRDRHAwRXVPYlFnQ0hfX0cyZGxOOFREdTRtZnJzaGxDdEtPQ1dzQVRLMzVtRWt3bEJFZjV2NXlXUGQ2VkFYQUJCb0JoaUdoaFpET2VsWXA2RFg0UGNUZm9ESE1VckRBa3hsZkVkaGRr?oc=5",
+      "date": "2026-06-29",
+      "month": 6,
+      "source": "ACEH BISNIS",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
       "title": "UI Larang Konferensi Republik usai Sarasehan Prabowo-Rektor",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQczFWRGpnNVBwTHhxUE92ekV2ZDNRSFV0WVE4Z2ZPRWZfYnBwc2FpRklPQk5lSHBrMW5fUFAxYU1pYzExWGgzUjBMaFJKRkNVMF9NWmxpNVl6MjA3SHJfZGM0MXFyMkpGbU5qQ3Z0TkpKYkxDSEh1TENYVTR3VkRBd3Z2c0J2N0pMbzlSQmZTSFItaVVhREZJZ2ZLQTA?oc=5",
       "date": "2026-06-28",
@@ -15174,6 +16304,16 @@
       "source": "harianrakyataceh.com",
       "media_type": "Homeless Media / Alternatif",
       "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "Rektor UI soal Disertasi Bahlil: Kalau Jelek, Perbaiki Dong",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZjhGSThrUl9GWGNEV1dabXI0RTNpWW1oYUJNYldsaE9vZFNQcXdqbDlXdkVYRWxpbHpfb0ZZbEFCYkE4VEF2RlBURGhBWndralZ6V0pQaXBsalVJT2NqdnFzTTBmWEJHcnRsTXVfc2dFSklmaFVueDhGOGVNVkh6RA?oc=5",
+      "date": "2026-06-28",
+      "month": 6,
+      "source": "Tempo.co",
+      "media_type": "Media Berita Utama",
+      "category": "Akademik",
       "reviewed": false
     },
     {
@@ -15458,6 +16598,26 @@
       "source": "Wartakotalive.com",
       "media_type": "Homeless Media / Alternatif",
       "category": "Fasilitas Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "Nindya Karya bersama UI Riset Material Konstruksi Berkelanjutan",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSWlmeE5BaGkwZmlEeXNDRnBRUUxrbXVjX0p0OXQwVkNEelZLS25KTUhNS2hYaFZ2YjlJVDljY0pLUmxCaVNrRTZQWlVxUk5ZMWhjak84SVJWRllTVjQwcmViNUxVTW9OYXh0cXN4bGtoV2hNYkNzQk5DNENVZHZLTGR6TTdxSkxkMk9CSVhHbEhKczR1MGhV?oc=5",
+      "date": "2026-06-25",
+      "month": 6,
+      "source": "konstruksimedia.com",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
+    },
+    {
+      "title": "Nindya Karya Gandeng UI, Kembangkan Material Konstruksi Berkelanjutan",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPWkE5NVFwU0ZZMHJpSnlqR2hzVFZRMEJ5a2ZGSF8wdVFMejBvVlJtR09Ncldad2t2YzloQVNSWnQ1Y3MxRkpDSVJ2X1ItUEhUMFJlMEpueW1TQ010QmxuekhtWHE1SmJKYlpEREkyZkU4eWxDZmpWWjlZVDRCLUtuUFRtSkVYamgtUHQ5WlFhQ1dueUJKaWlkX0xNRmpfUQ?oc=5",
+      "date": "2026-06-25",
+      "month": 6,
+      "source": "konstruksimedia.com",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
       "reviewed": false
     },
     {
@@ -15828,6 +16988,26 @@
       "reviewed": false
     },
     {
+      "title": "IKM FIB UI Respons Mahasiswa Ikut Kunjungan Kerja Gibran",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMjYwUjRVVFF6dEVVOFNiWml5SEloQVBRNmNhMmpxNUMzQ0U3YXlqSXJkWVZyY1JpYkhUNzZJTnhqd2VteVNCWWVSQXZNZk1RRHI2OU9MQUhYanVPWldrU01DZVhWV0J2R3ZSRXhZaENWX0dNQV92SUY5NWd6dVU1Ukk2ajFGc0ZVZk1RUmdreW5vVGtKbDJ6UDFTc2I5UFBkUWdsSjNIc3JYTFVmZmRNTTJ5THpMbkZad2pCStIBwgFBVV95cUxOdTFGa1doMFdUS2IzT29HWER2dlJUR0RfOURRNURVQWRULTc2ZlMzczJIdlpxLWJUemxBZ1BQVmFvWXBoQnRkTkk2eV9ldnRRekRJdk1vMkhVUjZLcGN1d3REZTUzUENCa3Q0ZHpZelZ0RlgxaU1vM1Rid3ptY3FlbFU4dG9KYmpSRlZXZ2psWDRTNE1qREdTajNlQ3d2REhkNjU1YWx4a2RjNlgwSDNSRHp0NXdpMko1MXIyRzlURjFhZw?oc=5",
+      "date": "2026-06-20",
+      "month": 6,
+      "source": "CNN Indonesia",
+      "media_type": "Media Berita Utama",
+      "category": "Mahasiswa",
+      "reviewed": false
+    },
+    {
+      "title": "Rektor UI Tak Pernah Tugasi Daffa Ulhaq Ikut Kunker Gibran",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaVU1djJZNUlweFY1YnNjZW9qODNCN0ZqMjFNUlJLbTJxS05CdEk0dzhrN1N2UWt6VGx1TzEyM2pBcmwxTEdEV08wQ0loN3FXOUJfeHZ6V0Y1eHVYdHJkQ3Mybm10a2dkaDNNUkJFckxBaEsxZW1ja0h2QV9PUy1SRzBGNng0WXlzb1pWZC1ZTDNqNGNoOGk3NFE4SQ?oc=5",
+      "date": "2026-06-20",
+      "month": 6,
+      "source": "Tempo.co",
+      "media_type": "Media Berita Utama",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
       "title": "Pendaftaran PPI 2026 Batch 2 Diperpanjang, DIRBT UI Siapkan Pendanaan Inovasi hingga Rp60 Miliar",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNLXhsck03WUFOMUszZVJsQmI3NmJWTl8wZkZoV3ZyUGJETVZrbzRjZG83dldqUUxXQXJGRkxBNV83dk5ES1BiUEFMU09paTJMeHNqRVNSejIzY2JDcThmS2swZ2ZTUFpZc1FSYkdMLWVidGxyR0ZZUVhpZzFCQ2s4Y0FtaFVLOFpZbEhTSzkxSHdxZE1TcG9kaE5jUGVVWDRJemlPd1dFdF9VZFlhREVqcy1ra01RUkoxTVc5WXFrRzdDdw?oc=5",
       "date": "2026-06-19",
@@ -15974,6 +17154,16 @@
       "source": "Tempo.co",
       "media_type": "Media Berita Utama",
       "category": "Riset Berdampak Tinggi",
+      "reviewed": false
+    },
+    {
+      "title": "Gojek Beri Beasiswa S1 Untuk 150 Mitra Driver Dan Keluarga, Ke UI Hingga UGM",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWGIxR2FWUzNkRmVmbS1iVm50UkhOdEZYTGt2bzBOVWFtN3ZONUhYa0VCOE5FczEyRlVBVzBCeGNzLTQ4dGZoVTByVm5aTGpqdXYteGd2OW1EdDRRVnRvdmt3OTNzUTFGbnh5UFlLNEdjSGs4NUxqeFZaTkhHenpRd3kzeXAwbVEzZ0NSdnJ3OURORF9YbkZtOVIxTzhzbnROMS05U2ZZTXBsUVhBU2V6eU84aVdBeVhGU3c?oc=5",
+      "date": "2026-06-18",
+      "month": 6,
+      "source": "RM.ID",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Mahasiswa",
       "reviewed": false
     },
     {
@@ -16151,6 +17341,36 @@
       "reviewed": false
     },
     {
+      "title": "UI Angkat Bicara Tanggapi Viral SUMA UI yang Diduga Kampanyekan LGBT - MUI",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVjliN0VtZ2kzWTUzWWNSd1lyRHpfUmU2RDB5d2ZBUHhEaTd4RDJrQ1ducU1BTkQzSUlESTJHTUpTd1N6VjFaY1gxU2NZV1NqaENNWmdaMFczWnc4U2JzRFZ1T2N3WUZoSFJ5UExzSThZYTlVd0cyLXlJTU5ydHJUbkl5cnNlTkc4bkVBZ0NzMHcxZ2w4QmVkUkswUlEzM2c?oc=5",
+      "date": "2026-06-14",
+      "month": 6,
+      "source": "MUI - Majelis Ulama Indonesia",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kehidupan Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "Kapolres: Mahasiswa UI Kirim Surat PDF, tapi Tak Merespons",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOeVhERExrU3lDd01XX0YyUlRlRWtaZEN3d0ZGSmduX2d1NDF6WDBwMmhfX0dIc3oyV2Z4eGpnRUg4NUREOUJXQU1wbGV4YnFoTjFURGxSdnU4R2Vxa3pydFlrVlpvRUdtUFRjYnBSeTRvVGJZRWhMZWRfaXpfYUVPZDg1bWRwaTl6N2NrM3ZTYTJZR3pKc2c?oc=5",
+      "date": "2026-06-14",
+      "month": 6,
+      "source": "Tempo.co",
+      "media_type": "Media Berita Utama",
+      "category": "Kehidupan Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "SEMA UI Unggah Konten Dukung LGBT, Kampus Turun Tangan",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdVZWdnB5SWJ2NU52bUdLNUFlenhrZkVnblpNNGM3Vk5PMW43TzBQM29CVE5fcEN0LUpxVzNpVGtUdDhUZTNQWjZMMzdZNTZHbGlRd0dUMmRYNUVZQ3d6YWtnY01tUDBYREZoMzA1Z0RTX211Qkl2SUVDck94UTBxd21rUGJ0U2ktUTZIZU9qdDhDRmpzRDIwYmpLRE9BQdIBowFBVV95cUxOaXF4eEF4VzBaTEZ1ZnhyUU9PZEtiMHFYbUdkSjlzZHlnby1vN1NyRlNpU1lYWjR6YXFFOU1iMFMyQnRLM253bmpzbFdveDRqenFKSDUxeXM5V0VNUmhjbnYzWE1NZVEzVy1IaDh4bV81b25pWVhPSzBKZmZicHduNmVaNWdVUl95YlFuR3poRURjUlFTOURlaC0wb1ZTUTNuNW9r?oc=5",
+      "date": "2026-06-14",
+      "month": 6,
+      "source": "detikcom",
+      "media_type": "Media Berita Utama",
+      "category": "Kehidupan Kampus",
+      "reviewed": false
+    },
+    {
       "title": "Cara Daftar Asrama UI untuk Mahasiswa Perantau, Tahap Pertama Dibuka sampai 30 Juni 2026",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaVRUbXd2M1draVpCR2VESFo0Y2VydEpmQ0xLVUk3NC1FeERMZnJNSEw5dGtfTXk1a1BDT0VrODdRVGxtU095WkJpZ2VXUjE0LTYtT3lUU2hXTVhqbTNIb1NERFNvY2JnY2Z4UnZVa1o1cklaSUduUkdrSHNkaTNfLUV3VGJfMkcyME9SOFViMGNvLWFzTFhFdkRSLWY2LWNJYlNyZUJlZU1lejJTN3JRNHhJdUVNU09BWnZLMXFIZFpHT2FVVHc?oc=5",
       "date": "2026-06-12",
@@ -16199,6 +17419,16 @@
       "reviewed": false
     },
     {
+      "title": "1.000 Mahasiswa UI Ikut Aksi Menuju Indonesia Bangkrut",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOZGRKQ1J5UkxLaTRvUXNzR0lRMVltTlhYei1pOXpVUjdWXzlySEttWTFreXR3TXlITVRldGFab3NvWmpaUGdHU1ZsMF9pbzl4VVIydmVEWEdOQ19JSElVQ0lvQU1BdkdRWkQ4Vk55UXJvYUFsWDV6V1ZOeEdlSHloZ29pUlBxUnNoeV9TSW44NGx6TVFzRmc?oc=5",
+      "date": "2026-06-12",
+      "month": 6,
+      "source": "Tempo.co",
+      "media_type": "Media Berita Utama",
+      "category": "Mahasiswa",
+      "reviewed": false
+    },
+    {
       "title": "Mendikdasmen: Ada Penelitian UI dan Lembaga Lain Ungkap Dampak Positif MBG",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ0FsMFNhbTY5S1k1Znh0b1c5WU4tbW5VVEZNYldlM1FOdmpRV0VRZ192dFlvcHBzNWRuVE10cHFsWVJsZVk1YUc5Szl3ZU95ZDB4RUh0akdxUDR4VFJZTGM3WTd0VU9zVkd4WmdXYjhmMFc0cHpFQkxEU3JtVEtBU1Yyc1g4TFpsbWVScEpsakFVcThLd2x6WU9kTlRFVktTcEpjZlhzUk1ueHZBcFk2R0hTUdIBuAFBVV95cUxNa29uanpVME5OV2VNX1Zic0FHQTAyM1FZUjhyLXlpZHcwYkFwY3BhekNtM2NLcEQwcm9xWUJlLTdydnRoVWZCbWtpXzBCZlBsXzZfSURlZXREd2pkZ1E3WEdQaWE4OElEbVRfcHlDVW51d05XU21tQkN3MU9DRkhpMDFkaVBEbmdzWm1ZdlJ0VDg0alJkUEV5TlRJSWNLd3dydVBOVzRWb3lUdVM3TmNFMTJNSUVzS1pF?oc=5",
       "date": "2026-06-11",
@@ -16215,6 +17445,16 @@
       "source": "ANTARA News",
       "media_type": "Media Berita Utama",
       "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
+      "title": "Reza Rahadian Pernah Mengajar di UI, Jadi Praktisi Vokasi",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0tGU1FJTlNUdm1OdUZCLUtOQ3RwSEVsQXNuUzF2SHFJbHcyS21CMjNSM0F6cjc0aTQ5d0M3cXRORVJndjgzTmh0ZTlxSTljd013OVk4S1I1ZWRWa0d6TTZ2MzBHWS1YU0NLbmJlOUVaT3ExMmljcUU2ZXZfSzIwdEphZmo?oc=5",
+      "date": "2026-06-11",
+      "month": 6,
+      "source": "www.ruang.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Mahasiswa",
       "reviewed": false
     },
     {
@@ -16623,6 +17863,16 @@
       "reviewed": false
     },
     {
+      "title": "Masuk UI Tanpa Tes! Ini Syarat, Dokumen, dan Jadwal PPKB UI 2026",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQUDFmUFctLVdHSTBaa2JoeGNFTEktM1hRZkRFMnB1SGJMeDBSTHpNUl9seTlET0ZNd2V3Q290N3Z2b21kMW1YWEcyNmVlc2hubnA2WkZWVzIydUhTd0k3SUpXeUNNaTh1X3oyd3VfZVQ4dWNUalhjenJXRTZaNG9OeFhGcXhqcWdFVzJMZF9aVU85Ylh6enlaSEtKVWVjUEhlN2VIcnZ6c0NvMksyZF9sT2RYdXNMQmhIUEs0?oc=5",
+      "date": "2026-06-01",
+      "month": 6,
+      "source": "Medcom.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
       "title": "Dr. Muhammad Nasrum, S.Sos., M.Sc.",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ub29TOElDYU1OZlZNakhpSWRoLXE0QkczcnQ3YThXTzRhMWMwMGgzMDA3UWJYQUhZOVUyWVBFSm0wY3pKWk1kVXNDTGZSRjlVX1Z4dHg5WGRCVnBYTTVmWGVlQjlmdV9WZ0FNX3E2WjNjV2N2aWh6T0tRQjgxQm8?oc=5",
       "date": "2026-05-31",
@@ -16823,6 +18073,16 @@
       "source": "Mitra News",
       "media_type": "Homeless Media / Alternatif",
       "category": "Akademik"
+    },
+    {
+      "title": "Tembus UI ITB UGM Hingga IPB, 92 Siswa SMA Negeri 4 Pematangsiantar Lulus PTN 2026",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNSGJDOVJWY3dfTG5adldJczd2VmZfY1pOcWlXYWRJWVVaTV9pR3FadzZMUGtiOW5HQVdTak9ObDM5M3BCT3d2cF9LZnVHdl9BUWVyNkZwMktITGxKUTJtWjJjVkdzd18ya0l4alFKbHB5cngwYVREc0hXbDFMX09tWnBZX3o2MENXOEZzTnpmU3BTTVJtQkVyRUo2cHBseFZiU3FXS01tQ2Rpai1nU1RiTnEzLUZiV1lFY1dXUA?oc=5",
+      "date": "2026-05-28",
+      "month": 5,
+      "source": "RadarOnline.id",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Mahasiswa",
+      "reviewed": false
     },
     {
       "title": "UI dan KITECH Bahas Kerja Sama Global Scholarship, Joint Research, dan Internship Mahasiswa",
@@ -17116,6 +18376,16 @@
       "category": "Akademik"
     },
     {
+      "title": "Pusat Studi FK UI Integrasikan Hasil Penelitian Terkait Cakupan Imunisasi Anak yang Rendah ke dalam Kebijakan Pemkab Pidie",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOck1KSTl6bkgyVjFwNFhsdnFycTZWSFVDQ2JRYXVTeTFKRDU0RTNqNkUtcTJjTHRFWE9sNXN3RWZxTzlqQ3oteXFUZmNUVG9nbTgtUURMbHdjSTBKOEIzTUp2VWFSTklucjU5bGV5VzhiODlHZ0NvSFpKODRDUE5CTXhqa2NXei1FWVpnNlVVVFMyb0VnOUxyQ3dvakNMek5xWFNqS045TTRnREZnNFRIdHUyMHk1eXhyTDUybXVwOWN4NEtxQVRJRDJfYlFfemFLTld5dFRQRWNJQ20xNFpDMmhGcUVLZmQ2UEJtOFFkaGREZw?oc=5",
+      "date": "2026-05-25",
+      "month": 5,
+      "source": "sinarpidie.co",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
       "title": "Universitas Budi Luhur Jakarta vs Universitas Indonesia Depok (Grup E | Putri) - CL Basketball 2026 - Full Match | Campus League Basketball 2026",
       "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQeGkxMEFGZHhMZlF6S1VfMHBnek1aZzkwaXRUZ0hvNVByMmNteHlHZWtzajZ1UlFyVzJIRjJYVmtEWFRDQ1RYQzFvNzVtSmdlcTBHekVwZUN1TzB1YkZ1VGRkN0gtVzhLM1RSeUdETDNIdzM1NklWTEJzc24zRXBQT2JKMUxqNjM4VFJGU2hTWGZncFotT01nUDRzV2VtRzg5aHl0RkppeFdBS3RIRnlXTzZONzhXX0ZJQl9wcjFoYVhYZ3k4WUNRZWxsb3ZzR3R2TjNfc2xKejdhVmdiejNFaEtTRk9JaW40bU9XXzNDOEExV2M1aGxlUVhMZlhwR28?oc=5",
       "date": "2026-05-24",
@@ -17214,6 +18484,16 @@
       "source": "Warta Depok",
       "media_type": "Homeless Media / Alternatif",
       "category": "Mahasiswa"
+    },
+    {
+      "title": "Mahasiswa UI dan Krisis Moral Generasi Muda di Era Digital",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPUmdha3FrY0Z1OUV0V0xYbXo5VmVaWjdUMnRScGNEd3N1ZnhWOWlMbmRMeFNHTGEyb3p4RVdZbDMwRk1vXzdyVU5xb084STMxczlLY3ZnWU9vcVN3MHdUODdaTGxXUHhMWnRXWGxWdHpfVENxTFItOGxBNEs2NTFtYjJhTzBrU0VucWdGUmVlbTYtSl8zb1dXenFQUFJlTHlFUUNnNUhwblJQc21rRVRNNXdzUzl3bGJMSEFRSHlzMmlrS0E?oc=5",
+      "date": "2026-05-23",
+      "month": 5,
+      "source": "Kompasiana.com",
+      "media_type": "Media Berita Utama",
+      "category": "Mahasiswa",
+      "reviewed": false
     },
     {
       "title": "Bawaslu Tulang Bawang Ucapkan Selamat kepada Sekjen Bawaslu RI atas Raihan Gelar Doktor Ilmu Komunikasi Universitas Indonesia | Bawaslu",
@@ -17898,6 +19178,16 @@
       "category": "Kehidupan Kampus"
     },
     {
+      "title": "LPEM UI Ragukan Validitas Pertumbuhan Ekonomi 5,61% Versi BPS, Ini Penjelasannya",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcURSV2IzZG9xaFVkeUpyVlBYc2xWeklfNUdnWV9yYXNRUHVISDBRa1RpLWprcnN3b2gwNTlqTUNPcFl4eS04NzBJWG9veC1VeVJmQjlMRG5va1pWbU1yajdtbFZkOFBrd3dQcFJVb1RXZ2Vic1F4M0RfbDRZbzQwZU94LUJ5N2VjVjRMc05QZjhrQU5SaXNMcnBScHRWLUgwTGgzdXNmR3JHOHZqT2x4NzF30gGrAUFVX3lxTFBkek1DNThHNE9ISi14TEtWTzBZeVBMVWFacGVTRXdobVpoanJjblMwQ2FYTnYzZjBLalpqM3ZFdEhnTi05enBlOURpMzY0S0N1ZU04V1BFXzE0ODl5UzlDNGFKaW1DTkF2MWNwdDNUN3d5ZS1CRjRkY0hJUWFhTmNqTE5rc3R2WFJ4V0ZLWkp3UEMwYkVPWE9YeEZGYmUwek9rQ3oxZ2w5YWliTQ?oc=5",
+      "date": "2026-05-12",
+      "month": 5,
+      "source": "kontan.co.id",
+      "media_type": "Media Berita Utama",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
       "title": "Kriminolog UI: Markas Judi Online Jaringan Internasional Bergeser ke Indonesia",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaEJWd203aS1Jb2M4RVJGQ212eW5vTmw1aGdSQXVqM3RnMHhFbnNUbWFLd3VtcjQzaTVzOGd0T2dOSUplZUNqazBEWHNQMFc0R0p5TTEzSGpBMmM4MVB5YXJkamFpMFNMSFhCbkhjWDBSazBlemwxMGh6anVuYUs4NDJqQmsySXNtdGU0cU4xU3V6MHV5NWhnQTZuTjVRd3VKUF9uQXV6NHlOTlRVVGtnNG9NRDh4ckw0Yk0zZg?oc=5",
       "date": "2026-05-11",
@@ -18159,6 +19449,16 @@
       "source": "Channel9.id",
       "media_type": "Homeless Media / Alternatif",
       "category": "Kehidupan Kampus"
+    },
+    {
+      "title": "DPRD Hadiri Pengukuhan Firdaus Ali sebagai Guru Besar Universitas Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdWlKS21zX3FaN3JFS1RZeTBkeEl1TW56NVBtblJJQVhJM1RFTi1UbUotTkRNeUFzNGE3M2YtSnFiSzdzbkdnX1dqRFd4cnRzQW45czZZc0xaNHhKLTNBZHlGV2Qxdm0wRVd1dVlqQXdVVHM5aDRTc3F2WkpXYjlITVVkVXVvT3RyellQNmNwM2VsRFBCaldKTnB2WXlLSnJMTVFyVGh4RVU3R0NoVDRN?oc=5",
+      "date": "2026-05-06",
+      "month": 5,
+      "source": "DPRD Provinsi DKI Jakarta",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Prestasi",
+      "reviewed": false
     },
     {
       "title": "UI Open Days 2026 Tarik Ribuan Pengunjung, FISIP UI Jadi Sorotan Antusiasme Calon Mahasiswa",
@@ -18642,6 +19942,16 @@
       "category": "Akademik"
     },
     {
+      "title": "Passing Grade UI dan Daya Tampung 2026",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNenpVVUU1TzVSaVA3eVBxOGFMa1RieFlwcHlCd2RJTXBpZC1xOW9CZW4xN1M3TUU3QzY5NkIwS0dCYVdnTzBlVDlKYTlubzM0QWl4TXhpa0RGUHZWMVBwZFpMMGluSFFmd1ljcWlqR3htY1FqQ2tHT1lnazVQTnBtTFk0WDY?oc=5",
+      "date": "2026-04-23",
+      "month": 4,
+      "source": "Universitas Nusa Mandiri",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
       "title": "Mahasiswa FK UM Ini Langganan Borong Penghargaan Nasional",
       "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ELUF6cm9nMG9CRlVBbHc1bnVnVVV4TG1fSlVGbkhMUHIzc3JSNm90RWRtT184ZWpjRjN0a1BwWTZWYndiNkp3OUx6TllDM3lKem5JWXkyajZXRUlmUmE4Q2lTMWdidWpsRGdreFl6UUhKb3pSd0xIQzMtdw?oc=5",
       "date": "2026-04-22",
@@ -18786,6 +20096,16 @@
       "source": "detikcom",
       "media_type": "Media Berita Utama",
       "category": "Kehidupan Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "Imbas Kasus FH UI, Seleksi Mahasiswa Baru Diperketat",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMW9pdW9HMHU2aGlfVk5obkJPMjkwRVg3S0EyUENyWm5HZ0lZaTJ6Y2xGYmctNGk2YVBlV2hJUkZyN3BXdGdZWHBORlBhY0xNYXdWTWREUlNWOW8zUUhjQmVTWVV6dEFqQ1Z6RmZ6WmFSX05vSXVYN3RqVXQybUg1QVBVb0RzS1A5dmg5MUtJMkFxRUhVYlVJ?oc=5",
+      "date": "2026-04-21",
+      "month": 4,
+      "source": "BeritaSatu.com",
+      "media_type": "Media Berita Utama",
+      "category": "Akademik",
       "reviewed": false
     },
     {
@@ -19045,6 +20365,16 @@
       "reviewed": false
     },
     {
+      "title": "UI Terapkan Tarif Sewa Fasilitas, Kegiatan Tridharma Dikecualikan",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaTIzYVZIVmVBT0tqNGVHVHBVMzlDV1hBRGdfaDRUYlZ0OENuZVNzNGJKSVlwN0NIdUdNT0pMSm1ScGRQZnBkalAzYUNOUUJlQm94eUhHeTFsS0QzQ19iNF84RWVMZ3dnenZ4anZUUHFnTWoyazhENDFxTGFZTnkteFVLZkJiOHoyZF9JemF1V0Iwb3ZaMHc?oc=5",
+      "date": "2026-04-16",
+      "month": 4,
+      "source": "Suara Mahasiswa UI",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Fasilitas Kampus",
+      "reviewed": false
+    },
+    {
       "title": "Peringkat 4 dunia, FEB UI jadi sekolah ekonomi Islam terbaik Indonesia",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNQmRGcHRCdmR5d0F5bERxLWxnQUh0YTBKa29rYlRaVDI0Y0RUODB3dWFybU1jMUxiN29HTGl5N3FVc1JqRHRTcC1LSVEwUG1sVmp3OVdiYnZmN0RnUzFvVkI0X056cldHM3pWVjZmVHdwWFlQcXZCaTJ2bFJJSnJKYTlYY3EySGFyNDZzMTNzRGVmdmRGN0dTUEhKU0ZIVUYyNEZqcW1lY2x2aERhNkJQM9IBswFBVV95cUxPdEwtZWR6LV9SWElfRzdSSktocnZYLXhkbEMxR0g2WjRDQ2lJbXU3Q1RxZkItek9ZYmtwY0Z3RHh2aFlBNG4xTmlfMTlkTF8yckpPa1NuWHp2eWswMEtPblRFdDhHd1h5cEo4T0FBeWs4VGVKQWlpbmZNRGNnT3k0Z3VkOWxOc0xpQ0hzWGNDWERlWC0yb2Rlcnc4TDRRdHdXM0d0YTRYQWJ2bzNoUnBjRnR3VQ?oc=5",
       "date": "2026-04-15",
@@ -19216,6 +20546,16 @@
       "source": "palopopos",
       "media_type": "Homeless Media / Alternatif",
       "category": "Mahasiswa"
+    },
+    {
+      "title": "Riset UI: 73,3 Persen Sekolah Temui Kendala Dapur MBG",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTHBnVXFXUFNhb05XbnEycFFtUE83SkJXNXFBTEkxR3RUejkwUktTQjFHRXA3ZHhMekJueS03MTRuTGhkcUwzOHRUcF9SUnNGd3ZKTzZTbGVWQlpvTW9GSE9XMFZhRzczbjdiblpqdjR3ekQ5MEw2ajdxSkVoNUdCS3huczFYVkxKeTE1VWdFWUQ1S1N3Y2p2SUUxSm5tZ1k5U1dfVUhqQnlpXzFY0gGyAUFVX3lxTE5TbXB2d0ZySzFreEhzWWZNb09BMjM2RmRJd2FELVBMU1lFSEI4YXlUa0pReW9iekhnRklYZ0doa21zbXkwYi1vcERFS3ZSbXd5UXFITTcySHViRXFtdWFRRTlPRXpYanM2b2NpNlREVGo1M3QyWmVsT0JSSm5sYW0xT2RidWJRMFVjWHd4X2phZHJyX0JObG94ak1XMjRUYWplVTdSWlQtU2pzM3RkTWREd0E?oc=5",
+      "date": "2026-04-14",
+      "month": 4,
+      "source": "IDN Times",
+      "media_type": "Media Berita Utama",
+      "category": "Riset",
+      "reviewed": false
     },
     {
       "title": "Rektor: Jalur PPKB UI Jaring Siswa dari Seluruh Indonesia",
@@ -19696,6 +21036,16 @@
       "source": "Lombok Post",
       "media_type": "Homeless Media / Alternatif",
       "category": "Akademik"
+    },
+    {
+      "title": "Sinergi UI dan HKU, Dorong Inovasi dan Publikasi Global",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORnFDVUJkTnBWN2pIa0xRWk05M1UyUGY1TnVCSjFfOHpoRkZqT0FZbjNsY2VlWkJWU0pyMld5aVQ1X1hwX1ctdzdMS0dkbmNRTlJsUFM3b3pPTVRQX1ZUY0Z0RzJpUzZBVXV4c1ZhWkx3VWpkSUlqcHJZR1ROMzBDd3BTRTVhSWREMGpBMmRKaGVMdXdPZXUzZXQzRW14eEE2S1FfX2g1cXdWUdIBrwFBVV95cUxPQUc1YlJLZFBqT0xhZlplcE91UmVaTWFYdkpmSm85Q0s1N0N4MzZ6c195cUpUX0M2Ukp0LS1UeU1jSEk5SkVNeWNkRURQa2tYREdYeDdxYlpoaHRoS0E1N29TcEVtM2tMSWU4ME9LUXlUZmRHaE1TYk9ja3Z5a296SHhBQXpmcUZBY0U4OEZTM1d2cDFKd05LdWRRbHlIWW9EcFFIa2tIb25NZ3FYMVVz?oc=5",
+      "date": "2026-04-06",
+      "month": 4,
+      "source": "detikcom",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Internasional",
+      "reviewed": false
     },
     {
       "title": "67 Siswa SMAN 1 Soppeng Lolos SNBP 2026, Dominasi PTN Favorit di Indonesia",
@@ -20352,6 +21702,16 @@
       "category": "Internasionalisasi"
     },
     {
+      "title": "Kembangkan Kurma, UI Bantu Pemda KLU Susun Peta Jalan",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWUZmR2RzYWgzNks3M2h4Ml9qbkhISDVVMXZIdUNhSjVQcGc0dEpGVnNKbWR4cl84WWNLVzdhYVgtb2V1SmF6R0JBbGlpamF0MFo2bjl4aVhBMjFNbWFEYWd6WFE5T3JqZHZjSXJXYVl6OUd0eWx5MjRHUS1vMHFvZGpqZGRFaURiUV80Ry1n?oc=5",
+      "date": "2026-03-26",
+      "month": 3,
+      "source": "SUARANTB.com",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
       "title": "20 Universitas Terbaik di Indonesia Versi EduRank 2026, UI Nomor 1",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMjQ1QkpBTGJXYzhhRmtoSFRxZXJYb0VmVW81Tl9sczZsVHlqemVBMlIwRmlCMkZOUXEycUZMbXdUUlNuR1lCaW5jaDF1ai1HT3BuN0RQU0hTYVJZU3hpQWxTMGRqSzdZaDFFUmlocS04N3RZYnhvNEpzSnNTZk83NlZ4Q3NjTGJEQUU5RC1vcG9NclZjS0dqM1VBM0hxRWJyanRBMVFBbEY1WmJpZEF5LTM0MEhvM213ZkE?oc=5",
       "date": "2026-03-25",
@@ -20796,6 +22156,26 @@
       "reviewed": false
     },
     {
+      "title": "UI Luncurkan Platform RISE Berbasis Teknologi eRISPRO LPDP",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQTTBXRnYxa2J6Zm9WUE82dTlaWU1McFBrZW5aVmJQcU5BdkhLeTVuS0Rhd1N4SWl5SkRHSnU3Z1dYRV9vUnhVN2s3VnhfbnVNUHBsUGJhY1Z6el9ldG5VNVJqblNYNmlPYjUtU2lXTnJkdE5MdTJrd3ZwYktNbHJ4X2hhczhTRFc2bVNtS3JaSk1mTHVtaXpRNXpzTWhNeWh0QkFjRmdoeDgxNW8?oc=5",
+      "date": "2026-03-15",
+      "month": 3,
+      "source": "Kementerian Keuangan",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Transformasi Digital",
+      "reviewed": false
+    },
+    {
+      "title": "Survei LPEM UI: Ekonom Nilai Kondisi Ekonomi RI Memburuk",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPbVRXTTZCamFXX29CeUFNZFd3THZkXzhjNlZieWVmNENxVjlLd2hHMjRVMnN5a0dWbnVfZUpDemJnMkFNV25vUjVyNWFRWkdhdXZvSUg3R2E2ZUQ5cFBZTGJ3OGthOGdzM3FiYXBzdDczcTBFelFjREJ0RGw2Y0RSS3ZXenZVOE5ONUg1UzJkNmdOTjd5Uko4?oc=5",
+      "date": "2026-03-15",
+      "month": 3,
+      "source": "Tempo.co",
+      "media_type": "Media Berita Utama",
+      "category": "Riset Berdampak Tinggi",
+      "reviewed": false
+    },
+    {
       "title": "Mahasiswa vokasi UI raih penghargaan foto 'Ojek Payung' yang artistik",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWUFuUnpud2ltYmVUSmFHcWpQOGpCcnh5eHlqUmROazV3Z01wZHhORGd5UDdYdUlZQ3ppc3JkMVlfMlllR3Fac1RnY0NGWlg4M01LQjN6SUtWc3lBN0hOU2x0Zmdqa3JvTXZNV0JTSVp5ZE9adHRrM0VtV1ZodXBQcU5iZVZEUDh0dlg4dkczZWdrR3F4NjVOeThrRmQ2d05fZEJETUxHTmNZb3dqdWZvYlN5M1E3NjTSAbwBQVVfeXFMTjVoeTN6WTRGZGZRcTJsSm1iNnBLZGk0bDNiUnR3RkdaYkgxcGdUYjNyeTI5aENJTERZR0lhR3R2U2o4aHc3NWtSMjNQd2t1a21oWnk2WE41ZjFUM1Bvam1fbjV5WEc0LWtkMk1UNVNIdG5iZElLdmhralE3MFZULWhuLUN3bDdkY2dnSVRpYjNKVVp3V2paT0doUnh5Q0hFMFVlbmw0TTBTdDVfbzFaT2tHd3BSXzg0N2hBV0g?oc=5",
       "date": "2026-03-14",
@@ -20947,6 +22327,16 @@
       "source": "RCTI+",
       "media_type": "Homeless Media / Alternatif",
       "category": "Mahasiswa"
+    },
+    {
+      "title": "Gejala Kanker Ginjal yang Diidap Vidi Aldiano sebelum Meninggal, Ini Penjelasan Pakar UI",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQS3ZnRWNfRV81UVUydTFvRFB5eGZkTUJ3VHNQYjdjUVpGWlFTWG1KYV9QY08yM3RlT3hRbHRVSTJyVDlYWFktMFk2LUwxaWFDME1ib1AxcFY4R1hSM2RqenNVaWxMU1V1VmhLZFphS0pzZnRTUG1lZzFGd2Z5cHV4MGMwQTdFaUNRZ1pmOGxHY1pVWFlnVlMxSGNlR0E0Q2FlRXViTEQxcHpTU0ZMVGR6aUx6d05RdnY3Q0MwWkp5X0ozNXpGVGxBbzlQS0NYSHZ3Y3Fn0gHMAUFVX3lxTE0tNGlIOEZ3M3EyWnQza2FHWGZNdzhSbG03SnJSMFBONENGMS1aYWxoVDFWazBucnRoVmhteUVFUzl0U0plYnBmMkpjYmJOZUpPajRIZVFEV0RNTEVXS29rcXZXUkE1bnFpRUQ0ODRrOHpBMVdpakRTbm00Y002OTQzM0ptYmlhdXRkc2JZU1NLU01aZ3R2ZEpJTzdpcEZZUkdZNU1QWlV1U0hfOXV2Q1Ftc3hmWS00bUY4SV9oTVJ5MHd6VExHMXIzMTZPSg?oc=5",
+      "date": "2026-03-09",
+      "month": 3,
+      "source": "Kompas.tv",
+      "media_type": "Media Berita Utama",
+      "category": "Riset",
+      "reviewed": false
     },
     {
       "title": "Riset UI: MBG Terbuang, Mayoritas Siswa SD di Jakarta Tak Habiskan",
@@ -21144,6 +22534,26 @@
       "reviewed": false
     },
     {
+      "title": "Lewat Kegiatan Sosial Ramadan, IKA Notariat UI Pererat Kepedulian Alumni",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPN0dSTl82UURjMkZxR1lRNFVrY0dmb2ZwQWdRS1JWX1lxZFk0LUdrWDk1Wk4tUkVHb21kcTdtZkYtSVFlWUdjY2RMY1pTT3ZBbTdWaU8yT0RCSWlFeDl4emQ1YTl0cmpNXy05aEN0VEFuR0R5ZTNrYmhnYnZaX2RaTjdjei1Dbm05QngyTUh0WENGUTBaYkJHUlpWS1QwSUlWamh4Mnp5YjZ3NEdHMVVsN3Bodw?oc=5",
+      "date": "2026-03-02",
+      "month": 3,
+      "source": "MetroTVNews.com",
+      "media_type": "Media Berita Utama",
+      "category": "Kehidupan Kampus",
+      "reviewed": false
+    },
+    {
+      "title": "Riset UI Ingatkan Risiko Sisa Makanan Terbuang dari MBG",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQb2JFRjNKRU16cmxnM29HTVVBaHpsTlhtMjFLNllYSE10RmgzYUNEUnJqdGEybUoydkROMEFUSnkwLU14TzR2VTNuNGpEaWFXRFNpd3lnc0E5TzN4S21ZMGVvenlXQy00b1FVSlVrLVh6Wk5UUHZwS2xvRFNPTVVlalo0VFFnS0FONHBzNEVPdHo1WXVRUGZqZHotLUZfWXRYVFgtU2FR?oc=5",
+      "date": "2026-03-02",
+      "month": 3,
+      "source": "republika.co.id",
+      "media_type": "Media Berita Utama",
+      "category": "Riset",
+      "reviewed": false
+    },
+    {
       "title": "UI: Pria Dalam Video Aksi di Mabes Polri Bukan Mahasiswa UI",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQndYaEJyb3BKTUZ6RXRWeGxLc2c4VVhJWFlFLXUxdzh4RU9aY3BIWUE3OHR2X2REZUJVSHExYm5iRDRKVi0tcnF1ZkROcVNmNEtqRTZlT0Y2bElOYzVVSUVLWFUzWlRWQ3RUZHNlZlNCSFU3UUhuQzBwNzNXZnoyaXhNT3pzcmFtTnZzSjB0dzR6RHJWLWpvRlBYVmxELVJDU1o5V3llQUNYOUdmWmFBaTR0c2FoNGgxZmtETmxXVdIBxAFBVV95cUxPX3V5c2xqSTRhUVh4blNHWWkydWpIYURVSm9TcUlJUkhKV3VZT0JJSFBxeTZzV0Q2MmFOaHVKM0YtNmJXODZ1NjF3NWZyMVhUV0lpeHU5aUl3WnRlbEdtT25RUFM5Q1ZyUUlxTkVsN3M4aUlxczRSa3htTjlLcWl3SkI1Sy1MY2lCR3pfYVYzb21NZlZRY0tST040NXhYMGcwWnRxa2ZTSDZOVXhybDUwd21sa0Z2c0hGTFdCSjUzT2lVRDQ2?oc=5",
       "date": "2026-03-01",
@@ -21160,6 +22570,16 @@
       "source": "Liputan6.com",
       "media_type": "Media Berita Utama",
       "category": "Kehidupan Kampus"
+    },
+    {
+      "title": "Rektor UI : Lulusan Universitas Perlu Memiliki Adaptability dan Integrity yang Tinggi - Radar Depok",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZ1ZrNVZaU3R6MVFUbEZKaFVmdUtRTEtfVTR5WEFmVElRcy1RcnFYcnNmb2RHYzFSODRJeElWZHBXTUc1bzc0R1FfYVBZZXVmOFJVXzJKa3FOS05uVzhSekN5RjVBWEpQNHRDLWxhZ0dodzhCMHpOSXpnQi1oVVhid0hVdEpTRmw3ZVRaM3A1TzI2X0sxTExLSGhpTmJNd2lXZy1YNjBFMUpYZjJvc3ROQk1zMFRGVVhBbmpaeUpqVzh5NHlCWlNCVHlrc9IB0AFBVV95cUxQVGwxdmhYbElzNEpTMzhZNGtsN3NDM0dKOFZsYlItMW1yOXJYTTVKOWRyZ2tZYzdMcGhpZmpKUWN0Q2RzSzF6MEhPT3BUU2dxeHpCVmhuQl9KM2xoSk41WVBnd2h1OGhWWHpaZHgwUHdNLU8wMFBPaDZBRUMxM1FPaThUM3Zrbmp2OExNRkFFT3ZmcFNTUkpxMGFxbmE4WnRWV3BlMFpjc2p3bV8yZlZNNjE5NUlEQTIwbU5IRnBJSWdfYjA1and5dEJwVWZpcHdD?oc=5",
+      "date": "2026-02-28",
+      "month": 2,
+      "source": "Radar Depok",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Akademik",
+      "reviewed": false
     },
     {
       "title": "30 Universitas Terbaik di Indonesia Menurut Uniranks 2026: UI Posisi 1, UGM-ITB 5 Besar",
@@ -21711,6 +23131,16 @@
       "source": "Listrik Indonesia",
       "media_type": "Homeless Media / Alternatif",
       "category": "Peneliti"
+    },
+    {
+      "title": "Universitas Indonesia Membangun dan Bandung Independent Living Center Teken Kerja Sama Strategis",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOeC1USXlROGFiZWxGR3ZOWVVBdWJQNmhnODFZenIxY0hRSFZiV0htWEtrVndCeGo2QkJUSnhlLVgtY0t5WEJSbDVMOVJ6NGQ5cEdSSmh5eXkybDZpcUtnUjlScmpWMTFNQWE4ZWdmdGxkQkNYcnFPX3I5VmpmampKaVc2Ym9TQ1ZRd0ZpR0lBSEhtS19vT3VmT3F5OUVLa0RNcHVxZEloMERVLUFuRHRnbHRRcFBFZmJNZHZTUFh6MjFKTkxEQjVuUW9vRFNBUlM5RmVpeUVvVE9XR2tSRnc?oc=5",
+      "date": "2026-02-13",
+      "month": 2,
+      "source": "Tribunjabar.id",
+      "media_type": "Media Berita Utama",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
+      "reviewed": false
     },
     {
       "title": "Rektor UI dan Undip Menemui Seskab Teddy di Jakarta",
@@ -23827,6 +25257,16 @@
       "reviewed": false
     },
     {
+      "title": "Tim Trauma Healing Polri Bersama Relawan Mahasiswa UI Hadir Bersama Warga Pascabanjir di Cilincing",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbzBlUUJVbWFBZ2dCa0lJVlVtaEozOXNxT2toWGw0ZEk4M0tzLWgyX3BtMXgtS2NZRUdlWDNoUEZ0VWN1b2cyMk05VGdWVWowd3E5MVl2Rkxydk5pSDhYYUxMMm8yTXIzOUo5SDlwMFdYODhwNUMyRGhOVlFuY2V3VGRiUGQ2MzdWSUhtdFZ0UnBSWUotRVZGSzVYUFRNaUZqRHU0YjBkbnE3YldEdTM3cTJ4RUtmOUNhaG1ZQ3UyaDRXNkhnWG1aZUxvRDFCRFRybVc1aTFJRy1wU2Jremc?oc=5",
+      "date": "2026-01-14",
+      "month": 1,
+      "source": "Tribratanews",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Pengabdian Masyarakat",
+      "reviewed": false
+    },
+    {
       "title": "UI resmi buka karate \"Dojo\" Inkanas",
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQMXI1cWNBcWVyWjdlSG1Cb2JFdTRLSkhrMGJ4TU9WQ2VNT1E1elBkR3JXR05DdU5NdDJYZDAySzB0M3NnTzlPSWJfU044WmdIQUtUSkJmZXVxX05rckNQaVpuY2hLQVJ2M2hIMFkyaDd4eWxBdkFlNWt6RlpJczByekdvbWZlQ0dUY3fSAY8BQVVfeXFMTk9iWWlydVFuX3VadkozcTBCRzhpOE9UcjBMN1JfVF9zTVJJbng1Z184dkt5Sm5JRGRfZ2ZGaGJZcHJ0ZGtHelBHeEVsUmxCdmRmV2ZhQXhGUXJwZ0xLbFBZSjBOSHRfeGxEMmY0T0lHb09WbFdSaFk4U2hLbFR1V2NDSFMteUhIZ3dHaUZzeWs?oc=5",
       "date": "2026-01-13",
@@ -24257,6 +25697,16 @@
       "reviewed": false
     },
     {
+      "title": "Dirut Bulog Ahmad Rizal Ramdhani Raih Gelar Doktor di Universitas Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNeUpqSHQzS3JhRHIwdWdieGdFSmU1Z1RtaFFia1lUWDRRVFUzeXk4Rzk0MmRFczE4RFlvalo5aWtZZnlyWG9pZ3Z2ZjVaaW1mME1hNTNqRVJFZEJDMkJfWUR4c1pGcVhId0xJclBGbXhWZVJDZTlxQk1pZlJEdjRKWkhxS1UxWlA5SkFJU2ZObko4UGljdVdFYnBaTF82RkxQbFRndmczZ295NDQ?oc=5",
+      "date": "2026-01-05",
+      "month": 1,
+      "source": "Majalah HORTUS Archipelago",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Akademik",
+      "reviewed": false
+    },
+    {
       "title": "15 Artis Wanita Populer Ini Ternyata Lulusan UI, Cantik dan Pintar Sekaligus",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQUFzdGRjRGU2XzVLdE1XSnk5cEFQZVUycno0SGdyN3pxWnZmOTVMMXpBZkJhV3dXNmE5aDhMeXlOZUkxRzZWUWg4VmwzSXM1N1RPR2RFcTlERGI0elAySlVyY2lmazU3WTl6Wk9BYk13Qm82MEpPMUtVcEw2dDNuMm95UDk1X1MxRS1zRUdBNlVIX19Cd21vYnVTUU9RZHNjM21DWUpaQXFBUXpFcFNKS1llVTBIbm14dG8zZVB30gGyAUFVX3lxTE94TkVSN1JpV0t1MENvTGpZSDZqMVZMRUxITWdrdW9sOWNtazRpdXFudURyTEc4a3dKSFN1VjNZZlFrSDZQRFpTd0otVkE0Zk5DcTg1alRGdVNHSVVNYVJ2d2s0Tms3WVdKelEwWUZydmVsTHJqNTRTbTV1ZjNCZmhINkpYMDFQbXI0Nk92TzdSeW1MYy1vNU5haEdETXlyeEpZZ2F2VU9iR05NTU13Q0U3Z3c?oc=5",
       "date": "2026-01-04",
@@ -24309,6 +25759,16 @@
       "source": "Tribunnews.com",
       "media_type": "Media Berita Utama",
       "category": "Akademik",
+      "reviewed": false
+    },
+    {
+      "title": "PT SUCOFINDO (Persero) Jajaki Kerja Sama dengan Universitas Indonesia",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWGk5YWtxV2Qzdi0wVEstb3FseGJuMFR4ZkJaOEZZbE1pRFdweG5ncm9VNVc2enkwNGRweFo5cElKcEJHTEZPMjJQRXdTcTYxU0ZXa0JqQ05uQUdRLVkwcXVZS3o3S2tWVnNqUjNCOFlNaWdabWl6SlZrTURMTEJtYzJPc0t0ZXAxeUNxOHRqVUZCUmR3VFdVUjZYTkY?oc=5",
+      "date": "2026-01-02",
+      "month": 1,
+      "source": "Universitas Indonesia",
+      "media_type": "Homeless Media / Alternatif",
+      "category": "Kerjasama Pemerintah, Swasta dan Stakeholder lainnya",
       "reviewed": false
     }
   ]
